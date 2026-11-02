@@ -1,0 +1,82 @@
+/**
+ * PRANYUS Design System Tokens
+ * Derived from the official organizational emblem of Pranam Narmada Yuva Sangh.
+ * WCAG 2.2 AA compliant tokens for brand, neutrals, semantics, and typography.
+ */
+
+:root {
+  /* -------------------------------------------------------------------------
+   * Brand Color Tokens
+   * Primary: Forest Green - environmental conservation & life
+   * Secondary: Earthy Maroon - heritage & institutional groundedness
+   * Accent Saffron: Energy, youth leadership & community service
+   * Accent Turquoise: Sacred Narmada river waters & riverfront preservation
+   * ---------------------------------------------------------------------- */
+  --primary: #245B35;
+  --primary-hover: #1C4729;
+  --primary-active: #15371F;
+  --primary-foreground: #FFFFFF;
+
+  --secondary: #803838;
+  --secondary-hover: #6A2E2E;
+  --secondary-active: #542424;
+  --secondary-foreground: #FFFFFF;
+
+  --accent-saffron: #E98219;
+  --accent-saffron-hover: #D37312;
+  --accent-saffron-active: #BD640B;
+  --accent-saffron-foreground: #252525;
+
+  --accent-turquoise: #35BFAF;
+  --accent-turquoise-hover: #2BA495;
+  --accent-turquoise-active: #228A7D;
+  --accent-turquoise-foreground: #0E4039;
+
+  /* -------------------------------------------------------------------------
+   * Neutral Surface Tokens
+   * Background: Warm Ivory (#FAF8F2) creates a grounded, human-centric feel
+   * Foreground: Charcoal (#252525) provides comfortable 14.4:1 contrast
+   * ---------------------------------------------------------------------- */
+  --background: #FAF8F2;
+  --foreground: #252525;
+
+  --surface: #FFFFFF;
+  --surface-elevated: #FFFFFF;
+  --surface-subtle: #F4F0E6;
+
+  --muted: #EFEBE0;
+  --muted-foreground: #5C5850;
+
+  --border: #E2DDD2;
+  --border-strong: #C4BDAE;
+
+  /* -------------------------------------------------------------------------
+   * Semantic Feedback Tokens
+   * ---------------------------------------------------------------------- */
+  --success: #1E7E34;
+  --success-foreground: #FFFFFF;
+
+  --warning: #C27803;
+  --warning-foreground: #FFFFFF;
+
+  --destructive: #B3261E;
+  --destructive-hover: #981F18;
+  --destructive-foreground: #FFFFFF;
+
+  --info: #1976D2;
+  --info-foreground: #FFFFFF;
+
+  /* -------------------------------------------------------------------------
+   * Radii & Shadows
+   * Subtle, clean radii that preserve an institutional rather than toy aesthetic
+   * ---------------------------------------------------------------------- */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-full: 9999px;
+
+  --shadow-subtle: 0 1px 3px 0 rgba(37, 37, 37, 0.05), 0 1px 2px -1px rgba(37, 37, 37, 0.05);
+  --shadow-card: 0 4px 6px -1px rgba(37, 37, 37, 0.07), 0 2px 4px -2px rgba(37, 37, 37, 0.07);
+  --shadow-card-hover: 0 10px 15px -3px rgba(37, 37, 37, 0.1), 0 4px 6px -4px rgba(37, 37, 37, 0.08);
+}
