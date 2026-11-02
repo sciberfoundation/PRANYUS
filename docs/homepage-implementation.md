@@ -21,7 +21,7 @@ The homepage follows the exact 10-section sequence requested:
    - **Headline**: "Nurturing Communities, Protecting Nature"
    - **Hindi Subtitle**: "प्रकृति और समुदाय का समग्र विकास"
    - **Narrative**: Rooted in the sacred Maikal range of Amarkantak, empowering rural and tribal communities across Central India.
-   - **CTAs**: Primary CTA *"Explore Our Work"* (`#programs`), Secondary CTA *"Get Involved"* (`#donate-now`).
+   - **CTAs**: Primary CTA *"Explore Our Work"* (`#programs`), Secondary CTA *"Get Involved"* (`/get-involved`).
    - **Visuals**: River wave background SVG pattern, official PRANYUS emblem badge, radial ambient glow, and quick pillar indicators.
    - **Video status**: Configurable architecture; currently defaults to authentic visual presentation as no approved video file is present in project assets.
 
@@ -48,7 +48,7 @@ The homepage follows the exact 10-section sequence requested:
    - **Content**: Affordable residential facility for economically disadvantaged and tribal students pursuing higher education at IGNTU.
    - **Infrastructure Status**: Phase 1 (Completed ground floor: 4 rooms, dining, kitchen, toilets, borewell); Phase 2 (First-floor expansion underway).
    - **Student Spotlight**: Mentorship and selection of student Shyam Masram in the MP Police Special Support Unit.
-   - **CTAs**: *"Explore Vidyarthi Bhavan"* (`/institutions/swami-vivekanand-vidyarthi-bhavan`) and *"Support Bhavan Expansion"* (`#donate-now`).
+   - **CTAs**: *"Explore Vidyarthi Bhavan"* (`/institutions/swami-vivekanand-vidyarthi-bhavan`) and *"Support Bhavan Expansion"* (`/donate`).
 
 5. **Section 5: Our Impact (`<ImpactSection />`)**
    - **Source**: 100% verified numbers from `Website Main.pdf`:

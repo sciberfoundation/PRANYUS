@@ -26,8 +26,8 @@ All navigation items and subsections are defined in [`src/components/navigation/
 | **Impact** | प्रभाव | `/impact` | Success Stories (`/impact/success-stories`), SDG Alignment (`/impact/sdg-alignment`) | Implemented (Phase 8) |
 | **Events** | कार्यक्रम | `/events` | Plantation Drives, Youth Festivals, Workshops | Implemented (Phase 7) |
 | **Resources** | संसाधन | `/resources` | Overview, News, Blogs, Annual/Audit/Project Reports, Research Papers, Brochures, Media Kit, Newsletters, Photo/Video Galleries, Documentaries | Implemented (Phase 9) |
-| **Get Involved** | सहयोग करें | `/get-involved` | Volunteer With Us, Internship Program, CSR & Partnerships | Planned (Phase 10) |
-| **Donate** | दान करें | `/donate` | *Direct CTA (Header button & menu item)* | Planned (Phase 10) |
+| **Get Involved** | सहयोग करें | `/get-involved` | Overview, Volunteer, Internship, Partner With Us, CSR Collaboration | Implemented (Phase 10) |
+| **Donate** | दान करें | `/donate` | *Direct CTA (Header button & menu item)* | Implemented (Phase 10; payment destination not yet supplied) |
 
 ---
 
@@ -69,7 +69,7 @@ Implemented in `<Footer />` (`src/components/layout/footer.tsx`):
 - **Column 3: Our Work**:
   - Health (Nirog Naari), Education (Swami Vivekanand Coaching), Environment (Narmada Swachhata), Livelihood (Mushroom Farming & Gond Art), Vidyarthi Bhavan.
 - **Column 4: Get Involved**:
-  - Volunteer, Internships, CSR Collaboration, Donate, Annual Reports, Audit Reports.
+  - Get Involved, Volunteer, Internships, Partner With Us, CSR Collaboration, Donate, Annual Reports, Audit Reports.
 - **Bottom Bar**:
   - Copyright statement (dynamic static year: 2026).
   - Privacy Policy, Terms of Service, POSH & ICC Policy.

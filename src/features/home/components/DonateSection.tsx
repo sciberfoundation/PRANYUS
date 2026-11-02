@@ -1,6 +1,6 @@
 import React from "react";
 import Link from "next/link";
-import { Heart, ArrowRight, ShieldCheck, CheckCircle2 } from "lucide-react";
+import { Heart, ArrowRight, CheckCircle2 } from "lucide-react";
 import { Container } from "@/components/ui/container";
 import { Section } from "@/components/ui/section";
 import { Button } from "@/components/ui/button";
@@ -36,7 +36,7 @@ export const DonateSection: React.FC = () => {
           {donateSectionData.description}
         </p>
 
-        {/* 4 Giving Pillars Grid */}
+        {/* Four documented areas of work */}
         <div className="mt-10 sm:mt-12 grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 text-left max-w-3xl mx-auto">
           {donateSectionData.givingPillars.map((pillar, idx) => (
             <div
@@ -80,17 +80,7 @@ export const DonateSection: React.FC = () => {
           </Link>
         </div>
 
-        {/* Statutory Transparency Notice */}
-        <div className="mt-10 sm:mt-12 pt-6 border-t border-white/15 flex flex-wrap items-center justify-center gap-4 sm:gap-6 text-[11px] sm:text-xs text-white/70">
-          <span className="inline-flex items-center gap-1.5">
-            <ShieldCheck className="h-4 w-4 text-accent" />
-            Statutory Internal Complaints Committee (POSH Act 2013)
-          </span>
-          <span className="hidden sm:inline">&bull;</span>
-          <span>Transparent Fiscal Accountability</span>
-          <span className="hidden sm:inline">&bull;</span>
-          <span>Community-Audited Initiatives</span>
-        </div>
+        <p className="mx-auto mt-8 max-w-2xl border-t border-white/15 pt-5 text-xs leading-relaxed text-white/75">The areas above describe PRANYUS’s work; they are not earmarked giving options. No verified online payment details have been supplied.</p>
       </Container>
     </Section>
   );

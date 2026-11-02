@@ -23,7 +23,7 @@ export const heroData: HeroData = {
   },
   secondaryCta: {
     label: "Get Involved",
-    href: "#donate-now",
+    href: "/get-involved",
   },
   posterImage: "/images/logo/pranyus-logo.jpg",
   videoSrc: "/videos/hero-background.mp4",
@@ -361,35 +361,35 @@ export const verifiedPartners: PartnerItem[] = [
 export const verifiedNewsAndUpdates: NewsItem[] = [];
 
 export const donateSectionData: DonateSectionData = {
-  eyebrow: "Support Our Grassroots Work",
-  title: "Every Contribution Strengthens a Village and Protects a Forest",
+  eyebrow: "Explore Ways to Support",
+  title: "Be Part of PRANYUS’s Community Work",
   hindiMessage: "नर सेवा ही नारायण सेवा है — आपका सहयोग हमारा संबल",
   description:
-    "PRANYUS operates with grassroots transparency, community leadership, and strict statutory compliance. Your support directly funds tribal student residences, emergency snakebite kits, menstrual health Kendras, and Narmada conservation.",
+    "PRANYUS works with communities across Health, Education, Environment, and Livelihood. Visit the donation information page to see which contribution details are currently verified. This website does not process payments.",
   givingPillars: [
     {
-      title: "Vidyarthi Bhavan Expansion",
-      description: "Support first-floor construction to provide safe lodging for tribal scholars pursuing degrees at IGNTU.",
+      title: "Health",
+      description: "Community awareness and health initiatives, including menstrual health and voluntary blood donation activities.",
     },
     {
-      title: "Mission Nirog Naari",
-      description: "Help establish village Kendras and provide year-round hygienic supplies to tribal women and adolescent girls.",
+      title: "Education",
+      description: "Education support, coaching, counselling, and guidance for learners.",
     },
     {
-      title: "Snakebite First-Aid & Rescue",
-      description: "Equip rural Kotwars and ASHA workers with life-saving rescue kits and emergency transport assistance.",
+      title: "Environment",
+      description: "Narmada cleanliness, environmental awareness, and forest-fire response activities.",
     },
     {
-      title: "Riverfront & Forestry Vigilance",
-      description: "Sponsor community plantation drives and equipment for the forest-fire Quick Action Team in the Maikal range.",
+      title: "Livelihood",
+      description: "Community livelihood work involving mushroom cultivation, vermicompost, and Gond art.",
     },
   ],
   primaryCta: {
-    label: "Contribute to PRANYUS",
+    label: "View Donation Information",
     href: "/donate",
   },
   secondaryCta: {
-    label: "Explore Volunteer Opportunities",
-    href: "/get-involved/volunteer",
+    label: "Explore Ways to Get Involved",
+    href: "/get-involved",
   },
 };

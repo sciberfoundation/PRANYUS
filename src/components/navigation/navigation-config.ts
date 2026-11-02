@@ -235,29 +235,14 @@ export const navigationItems: NavItem[] = [
     title: "Get Involved",
     hindiTitle: "सहयोग करें",
     href: "/get-involved",
-    description: "Join the grassroots movement as a volunteer, intern, or institutional partner.",
+    description: "Explore participation and collaboration options with PRANYUS.",
+    isImplemented: true,
     children: [
-      {
-        title: "Volunteer With Us",
-        hindiTitle: "स्वयंसेवक बनें",
-        href: "/get-involved/volunteer",
-        description: "Contribute time and skills on the ground in rural Madhya Pradesh.",
-        isImplemented: false,
-      },
-      {
-        title: "Internship Program",
-        hindiTitle: "इंटर्नशिप कार्यक्रम",
-        href: "/get-involved/internship",
-        description: "Field placements and research internships for university scholars.",
-        isImplemented: false,
-      },
-      {
-        title: "CSR & Institutional Partnerships",
-        hindiTitle: "सीएसआर एवं साझेदारी",
-        href: "/get-involved/partner",
-        description: "Collaborative social responsibility projects and corporate partnerships.",
-        isImplemented: false,
-      },
+      { title: "Overview", href: "/get-involved", description: "Review participation and collaboration options.", isImplemented: true },
+      { title: "Volunteer With Us", href: "/get-involved/volunteer", description: "Share interest in possible community-based volunteer activities.", isImplemented: true },
+      { title: "Internship Interest", href: "/get-involved/internship", description: "Express interest; current vacancies and terms are not confirmed.", isImplemented: true },
+      { title: "Partner With Us", href: "/get-involved/partner", description: "Explore possible academic, knowledge, and institutional collaboration.", isImplemented: true },
+      { title: "CSR Collaboration", href: "/get-involved/csr", description: "Discuss potential collaboration; eligibility is not confirmed.", isImplemented: true },
     ],
   },
 ];
@@ -268,7 +253,7 @@ export const navigationItems: NavItem[] = [
 export const donateNavItem: NavItem = {
   title: "Donate",
   hindiTitle: "दान करें",
-  href: "/#donate-now",
+  href: "/donate",
   isPrimaryCta: true,
   isImplemented: true,
 };
@@ -303,12 +288,14 @@ export const footerSections: FooterSection[] = [
   {
     title: "Get Involved",
     links: [
-      { label: "Volunteer", href: "/get-involved/volunteer", isImplemented: false },
-      { label: "Internships", href: "/get-involved/internship", isImplemented: false },
-      { label: "CSR Collaboration", href: "/get-involved/partner", isImplemented: false },
-      { label: "Donate", href: "/#donate-now", isImplemented: true },
-      { label: "Annual Reports", href: "/resources/annual-reports", isImplemented: false },
-      { label: "Audit Reports", href: "/resources/audit-reports", isImplemented: false },
+      { label: "Get Involved", href: "/get-involved", isImplemented: true },
+      { label: "Volunteer", href: "/get-involved/volunteer", isImplemented: true },
+      { label: "Internships", href: "/get-involved/internship", isImplemented: true },
+      { label: "Partner With Us", href: "/get-involved/partner", isImplemented: true },
+      { label: "CSR Collaboration", href: "/get-involved/csr", isImplemented: true },
+      { label: "Donate", href: "/donate", isImplemented: true },
+      { label: "Annual Reports", href: "/resources/annual-reports", isImplemented: true },
+      { label: "Audit Reports", href: "/resources/audit-reports", isImplemented: true },
     ],
   },
 ];

@@ -19,7 +19,7 @@ The roadmap is aligned with the primary requirements document (`Website Main.pdf
 | **Phase 7** | Events (Plantation Drives, Youth Festivals, Workshops) | Completed; Pending Review |
 | **Phase 8** | Impact (Metrics, Success Stories, SDG Alignment, Evidence) | Implemented; Pending Review |
 | **Phase 9** | Resources and Galleries (Reports, Research, Photo & Video) | Implemented; Pending Review |
-| **Phase 10** | Get Involved and Donations (Volunteer, Internship, CSR, 80G/12A) | Pending |
+| **Phase 10** | Get Involved and Donations (Volunteer, Internship, CSR, 80G/12A) | Implemented; Pending Review |
 | **Phase 11** | SEO, Accessibility (WCAG 2.1 AA) and Performance Optimization | Pending |
 | **Phase 12** | Final Testing, Hardening and Production Deployment | Pending |
 
@@ -158,15 +158,12 @@ The official PRANYUS emblem reflects human service, river conservation, biodiver
 ---
 
 ### Phase 10: Get Involved & Donations
-- **Status**: Pending
+- **Status**: Implemented; **Pending Review**
 - **Scope**:
-  - Interactive forms powered by React Hook Form & Zod:
-    - Volunteer application form.
-    - Internship application form.
-    - Partnership & CSR collaboration inquiry form.
-  - Transparent Donation interface:
-    - Statutory compliance notices (80G tax exemption, 12A registration).
-    - Transparent bank transfer information and purpose-tagged contributions.
+  - Get Involved, Volunteer, Internship, Partner, CSR, and Donate routes with page-specific metadata.
+  - Reusable React Hook Form and Zod inquiry forms; local validation only because no secure submission backend/contact destination is configured.
+  - Donation information page states that no verified payment destination or tax/receipt details were supplied; no payment methods are fabricated.
+  - Implementation report: `docs/get-involved-implementation.md`.
 
 ---
 

@@ -46,7 +46,7 @@ export function AboutCTA() {
         <div><p className="text-sm font-bold uppercase tracking-widest text-white/75">Continue exploring</p><h2 className="mt-2 text-2xl font-bold text-white sm:text-3xl">Join the work with communities</h2></div>
         <div className="flex flex-wrap gap-3">
           <Link className="rounded-lg bg-white px-5 py-3 font-semibold text-primary hover:bg-white/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" href="/#programs">Explore Our Programs</Link>
-          <Link className="rounded-lg border border-white/70 px-5 py-3 font-semibold text-white hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" href="/#young-changemakers">Get Involved</Link>
+          <Link className="rounded-lg border border-white/70 px-5 py-3 font-semibold text-white hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" href="/get-involved">Get Involved</Link>
         </div>
       </Container>
     </Section>

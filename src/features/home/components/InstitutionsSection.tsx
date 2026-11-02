@@ -61,7 +61,7 @@ export const InstitutionsSection: React.FC = () => {
                     {institutionData.cta.label}
                   </Button>
                 </Link>
-                <Link href="#donate-now">
+                <Link href="/donate">
                   <Button
                     variant="accent"
                     size="md"
