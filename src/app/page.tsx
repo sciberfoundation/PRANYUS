@@ -1,44 +1,55 @@
 import React from "react";
-import Link from "next/link";
-import { Container } from "@/components/ui/container";
-import { Section } from "@/components/ui/section";
-import { SectionHeading } from "@/components/ui/section-heading";
-import { Button } from "@/components/ui/button";
-import { ArrowRight, Sparkles } from "lucide-react";
+import {
+  HeroSection,
+  WhoWeAreSection,
+  ProgramsSection,
+  InstitutionsSection,
+  ImpactSection,
+  StoriesSection,
+  YoungChangemakersSection,
+  PartnersSection,
+  LatestNewsSection,
+  DonateSection,
+} from "@/features/home/components";
 
-export default function Home() {
+export const metadata = {
+  title: "PRANYUS | Pranam Narmada Yuva Sangh — Official Website",
+  description:
+    "Official website of Pranam Narmada Yuva Sangh (PRANYUS). Empowering rural and tribal communities in Madhya Pradesh across Health, Education, Environment, and Livelihood since 2014.",
+};
+
+export default function HomePage() {
   return (
-    <Section spacing="generous" className="flex-1 flex items-center justify-center">
-      <Container size="default" className="text-center">
-        <SectionHeading
-          align="center"
-          eyebrow="Foundation Active"
-          title="PRANYUS — Pranam Narmada Yuva Sangh"
-          description="Phase 1 (Engineering Foundation), Phase 2 (Brand Identity & Design System), and Phase 3 (Global Header, Navigation & Footer) are active. The full editorial homepage will be implemented in Phase 4."
-        />
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 mt-8 w-full max-w-md mx-auto">
-          <Link href="/design-system-preview" className="w-full sm:w-auto">
-            <Button
-              variant="primary"
-              size="lg"
-              fullWidth
-              leftIcon={<Sparkles className="h-4 w-4 shrink-0" />}
-            >
-              Design System Preview
-            </Button>
-          </Link>
-          <Link href="/about" className="w-full sm:w-auto">
-            <Button
-              variant="outline"
-              size="lg"
-              fullWidth
-              rightIcon={<ArrowRight className="h-4 w-4 shrink-0" />}
-            >
-              Navigation Structure
-            </Button>
-          </Link>
-        </div>
-      </Container>
-    </Section>
+    <div className="flex flex-col w-full">
+      {/* 1. Hero Video / Presentation */}
+      <HeroSection />
+
+      {/* 2. Who We Are */}
+      <WhoWeAreSection />
+
+      {/* 3. Our Programs (Health, Education, Environment, Livelihood) */}
+      <ProgramsSection />
+
+      {/* 4. Our Institutions (Swami Vivekanand Vidyarthi Bhavan) */}
+      <InstitutionsSection />
+
+      {/* 5. Our Impact (100% Verified Metrics) */}
+      <ImpactSection />
+
+      {/* 6. Stories of Change (Documented Case Stories) */}
+      <StoriesSection />
+
+      {/* 7. Young Changemakers (Youth Wings & Leadership) */}
+      <YoungChangemakersSection />
+
+      {/* 8. Partners & Supporters (Verified Institutional Alliances) */}
+      <PartnersSection />
+
+      {/* 9. Latest News (Verified Milestones & Campaigns) */}
+      <LatestNewsSection />
+
+      {/* 10. Donate Now (Prominent Giving Banner) */}
+      <DonateSection />
+    </div>
   );
 }
