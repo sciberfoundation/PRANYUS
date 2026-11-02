@@ -16,7 +16,7 @@ export const ImpactSection: React.FC = () => {
           <SectionHeading
             eyebrow="Our Impact"
             title="Grassroots Change Measured by Real Lives Touched"
-            description="All metrics are documented and verified from organizational field logs and annual activity disclosures across Health, Education, Environment, and Livelihood in Central India."
+            description="Figures transcribed from PRANYUS’s Website Main.pdf source document. Reporting end dates are not stated, so these should be read as source snapshots rather than current totals."
             className="mb-0"
           />
           <Link href="/impact" className="shrink-0">
@@ -74,7 +74,7 @@ export const ImpactSection: React.FC = () => {
 
         {/* Verification Transparency Note */}
         <div className="mt-8 p-4 rounded-xl bg-surface border border-border text-center text-xs text-muted-foreground max-w-2xl mx-auto">
-          <strong className="text-foreground">Commitment to Truth in Reporting:</strong> Impact metrics reflect audited organizational records compiled in <em>Website Main.pdf</em>. PRANYUS does not estimate or inflate beneficiary counts.
+          <strong className="text-foreground">Source note:</strong> Figures are reproduced as stated in <em>Website Main.pdf</em>; the document does not provide reporting cutoffs. Conflicting patient-support totals are omitted.
         </div>
       </Container>
     </Section>

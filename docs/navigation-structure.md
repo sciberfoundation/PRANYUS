@@ -23,8 +23,8 @@ All navigation items and subsections are defined in [`src/components/navigation/
 | **About Us** | हमारे बारे में | `/about` | Overview, Our Story, Founder, Governing Body, Advisory Board, Policies & Committees (POSH ICC) | Planned (Phase 5) |
 | **Our Work** | हमारे कार्य | `/projects` | Health, Education, Environment, Livelihood | Implemented (Phase 6) |
 | **Institutions** | संस्थान | `/institutions` | Swami Vivekanand Vidyarthi Bhavan | Planned (Phase 7) |
-| **Impact** | प्रभाव | `/impact` | Success Stories, SDG Alignment | Planned (Phase 8) |
-| **Events** | कार्यक्रम | `/events` | Plantation Drives, Youth Festivals, Workshops | Planned (Phase 8) |
+| **Impact** | प्रभाव | `/impact` | Success Stories (`/impact/success-stories`), SDG Alignment (`/impact/sdg-alignment`) | Implemented (Phase 8) |
+| **Events** | कार्यक्रम | `/events` | Plantation Drives, Youth Festivals, Workshops | Implemented (Phase 7) |
 | **Resources** | संसाधन | `/resources` | Annual Reports, Audit Reports, Media & Galleries | Planned (Phase 9) |
 | **Get Involved** | सहयोग करें | `/get-involved` | Volunteer With Us, Internship Program, CSR & Partnerships | Planned (Phase 10) |
 | **Donate** | दान करें | `/donate` | *Direct CTA (Header button & menu item)* | Planned (Phase 10) |

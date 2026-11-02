@@ -16,8 +16,8 @@ The roadmap is aligned with the primary requirements document (`Website Main.pdf
 | **Phase 4** | **Homepage Development** | **Completed** |
 | **Phase 5** | About Us (Overview, Founder, Governance, Advisory, POSH) | Pending Approval |
 | **Phase 6** | Projects, Programs & Institution (Health, Education, Environment, Livelihood, Vidyarthi Bhavan) | Pending Approval |
-| **Phase 7** | Institution Extensions (scope review after Phase 6) | Pending |
-| **Phase 8** | Events and Impact (Stories of Change, SDG Alignment) | Pending |
+| **Phase 7** | Events (Plantation Drives, Youth Festivals, Workshops) | Completed; Pending Review |
+| **Phase 8** | Impact (Metrics, Success Stories, SDG Alignment, Evidence) | Implemented; Pending Review |
 | **Phase 9** | Resources and Galleries (Reports, Research, Photo & Video) | Pending |
 | **Phase 10** | Get Involved and Donations (Volunteer, Internship, CSR, 80G/12A) | Pending |
 | **Phase 11** | SEO, Accessibility (WCAG 2.1 AA) and Performance Optimization | Pending |
@@ -127,20 +127,23 @@ The official PRANYUS emblem reflects human service, river conservation, biodiver
 
 ---
 
-### Phase 7: Institutions
-- **Status**: Pending; scope review after Phase 6 approval
+### Phase 7: Events
+- **Status**: Implemented; Pending Review
 - **Scope**:
-  - The Swami Vivekanand Vidyarthi Bhavan overview, journey, source-described admission guidance, activities, documented achievement, and expansion CTA were delivered in Phase 6 per its explicit scope.
-  - Reassess whether any additional institution modules are needed after Phase 6 review; do not duplicate the route already delivered.
-  - Authentic photographs, alumni information, testimonials, and current admissions details remain subject to organizational content and assets.
+  - Events landing page and the Plantation Drives, Youth Festivals, and Workshops category pages.
+  - Event record and detail infrastructure; no event records are published until PRANYUS provides verified event facts and assets.
+  - Implementation report: `docs/events-implementation.md`.
 
 ---
 
-### Phase 8: Events & Impact
-- **Status**: Pending
+### Phase 8: Impact
+- **Status**: Implemented; Pending Review
 - **Scope**:
-  - Events hub: Plantation drives, youth festivals, community workshops.
-  - Impact center: Documented case studies (e.g. *Rajeshnandani Kritarth*, *Sukanya*, *Ghanshyam Kewat*), SDG Alignment matrix (SDGs 1, 3, 4, 10, 13, 15).
+  - Source-documented metrics across Health, Education, Environment, and Livelihood.
+  - A public, non-personal Narmada Swachhata community case; additional individual stories await publication verification and consent.
+  - Qualitative SDG mappings for supported goals, without claims of UN endorsement or measured target progress.
+  - Reports, photographs, reporting periods, and official SDG visual assets remain pending source material.
+  - Implementation and asset gap reports: `docs/impact-implementation.md` and `docs/impact-missing-assets.md`.
 
 ---
 
