@@ -357,38 +357,8 @@ export const verifiedPartners: PartnerItem[] = [
   },
 ];
 
-export const verifiedNewsAndUpdates: NewsItem[] = [
-  {
-    id: "world-menstrual-hygiene-day",
-    title: "World Menstrual Hygiene Day & 'Bleed with Dignity' Campaign",
-    category: "Health",
-    date: "Annual — 28 May",
-    summary:
-      "Community workshops and adolescent hygiene sessions conducted across tribal schools to dismantle taboos and distribute eco-friendly sanitary pads.",
-    link: "/events/workshops",
-    isVerified: true,
-  },
-  {
-    id: "narmada-janmotsav",
-    title: "Narmada Janmotsav Community Cleanliness & Riverfront Dialogue",
-    category: "Environment",
-    date: "Annual — 6 February",
-    summary:
-      "Commemorating the founding day of PRANYUS with widespread river ghat sanitation drives and Maa Narmada Vimarsh discussions in Amarkantak.",
-    link: "/events/plantation-drives",
-    isVerified: true,
-  },
-  {
-    id: "bhavan-expansion",
-    title: "Swami Vivekanand Vidyarthi Bhavan First-Floor Expansion Initiative",
-    category: "Institution",
-    date: "Upcoming Academic Session",
-    summary:
-      "Preparation underway to expand residential capacity for deserving tribal students joining IGNTU for higher education.",
-    link: "/institutions/swami-vivekanand-vidyarthi-bhavan",
-    isVerified: true,
-  },
-];
+// No dated, event-specific news records are present in the verified source material.
+export const verifiedNewsAndUpdates: NewsItem[] = [];
 
 export const donateSectionData: DonateSectionData = {
   eyebrow: "Support Our Grassroots Work",
