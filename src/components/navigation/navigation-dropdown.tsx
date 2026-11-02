@@ -113,9 +113,9 @@ export const NavigationDropdown: React.FC<NavigationDropdownProps> = ({
           id={dropdownId}
           role="region"
           aria-labelledby={`${dropdownId}-trigger`}
-          className="absolute left-0 top-full pt-2 z-50 w-72 sm:w-80 animate-in fade-in-0 zoom-in-95 duration-150"
+          className="absolute left-0 top-full z-50 w-72 pt-2 sm:w-80 animate-in fade-in-0 zoom-in-95 duration-150"
         >
-          <div className="rounded-xl border border-border bg-surface p-2 shadow-card-hover backdrop-blur-md">
+          <div className="max-h-[calc(100dvh-6rem)] overflow-y-auto rounded-xl border border-border bg-surface p-2 shadow-card-hover backdrop-blur-md">
             {item.children?.map((subItem) => {
               const isSubActive = pathname === subItem.href;
               return (

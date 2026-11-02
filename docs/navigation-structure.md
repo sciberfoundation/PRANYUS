@@ -25,7 +25,7 @@ All navigation items and subsections are defined in [`src/components/navigation/
 | **Institutions** | संस्थान | `/institutions` | Swami Vivekanand Vidyarthi Bhavan | Planned (Phase 7) |
 | **Impact** | प्रभाव | `/impact` | Success Stories (`/impact/success-stories`), SDG Alignment (`/impact/sdg-alignment`) | Implemented (Phase 8) |
 | **Events** | कार्यक्रम | `/events` | Plantation Drives, Youth Festivals, Workshops | Implemented (Phase 7) |
-| **Resources** | संसाधन | `/resources` | Annual Reports, Audit Reports, Media & Galleries | Planned (Phase 9) |
+| **Resources** | संसाधन | `/resources` | Overview, News, Blogs, Annual/Audit/Project Reports, Research Papers, Brochures, Media Kit, Newsletters, Photo/Video Galleries, Documentaries | Implemented (Phase 9) |
 | **Get Involved** | सहयोग करें | `/get-involved` | Volunteer With Us, Internship Program, CSR & Partnerships | Planned (Phase 10) |
 | **Donate** | दान करें | `/donate` | *Direct CTA (Header button & menu item)* | Planned (Phase 10) |
 

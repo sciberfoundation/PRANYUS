@@ -18,7 +18,7 @@ The roadmap is aligned with the primary requirements document (`Website Main.pdf
 | **Phase 6** | Projects, Programs & Institution (Health, Education, Environment, Livelihood, Vidyarthi Bhavan) | Pending Approval |
 | **Phase 7** | Events (Plantation Drives, Youth Festivals, Workshops) | Completed; Pending Review |
 | **Phase 8** | Impact (Metrics, Success Stories, SDG Alignment, Evidence) | Implemented; Pending Review |
-| **Phase 9** | Resources and Galleries (Reports, Research, Photo & Video) | Pending |
+| **Phase 9** | Resources and Galleries (Reports, Research, Photo & Video) | Implemented; Pending Review |
 | **Phase 10** | Get Involved and Donations (Volunteer, Internship, CSR, 80G/12A) | Pending |
 | **Phase 11** | SEO, Accessibility (WCAG 2.1 AA) and Performance Optimization | Pending |
 | **Phase 12** | Final Testing, Hardening and Production Deployment | Pending |
@@ -148,10 +148,12 @@ The official PRANYUS emblem reflects human service, river conservation, biodiver
 ---
 
 ### Phase 9: Resources & Galleries
-- **Status**: Pending
+- **Status**: Implemented; **Pending Review**
 - **Scope**:
-  - Document repository: Annual reports, audit reports, project reports, research papers, brochures, media kit, newsletter archive.
-  - High-performance photo gallery, video gallery, and documentary showcases with modal lightboxes.
+  - Resource landing page and 12 linked category routes with category-specific metadata and honest empty states.
+  - Typed publication and media collections; only the existing official emblem is currently available for download.
+  - News/blog detail route infrastructure publishes only records marked published; no articles/reports/media are supplied yet.
+  - Implementation and missing-asset reports: `docs/resources-implementation.md` and `docs/resources-missing-assets.md`.
 
 ---
 
