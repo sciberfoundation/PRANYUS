@@ -318,10 +318,10 @@ export const siteContactConfig = {
   email: null as string | null,
   registrationNumber: null as string | null,
   socialLinks: [
-    { platform: "Facebook", href: "https://www.facebook.com/", isVerified: false, ariaLabel: "PRANYUS on Facebook" },
-    { platform: "Instagram", href: "https://www.instagram.com/", isVerified: false, ariaLabel: "PRANYUS on Instagram" },
-    { platform: "YouTube", href: "https://www.youtube.com/", isVerified: false, ariaLabel: "PRANYUS on YouTube" },
-    { platform: "LinkedIn", href: "https://www.linkedin.com/", isVerified: false, ariaLabel: "PRANYUS on LinkedIn" },
+    { platform: "Facebook", href: "https://www.facebook.com/pranyus/", isVerified: true, ariaLabel: "PRANYUS on Facebook" },
+    { platform: "Instagram", href: "https://www.instagram.com/pranyus/", isVerified: true, ariaLabel: "PRANYUS on Instagram" },
+    { platform: "YouTube", href: "https://www.youtube.com/@pranyusorganisation2079", isVerified: true, ariaLabel: "PRANYUS on YouTube" },
+    { platform: "LinkedIn", href: "https://www.linkedin.com/company/pranyus/home/", isVerified: true, ariaLabel: "PRANYUS on LinkedIn" },
   ] as SocialLink[],
   legalLinks: [
     { label: "Privacy Policy", href: "/privacy", isImplemented: false },

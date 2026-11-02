@@ -132,3 +132,4 @@ src/features/home/
 - `public/images/logo/pranyus-logo.jpg`: Official PRANYUS emblem (used across Header, Hero, Who We Are, and Footer).
 - `public/images/programs/blood-donation-infographic.png`: Extracted from Page 15 of `Website Main.pdf`.
 - `public/images/programs/share-education-infographic.png`: Extracted from Page 18 of `Website Main.pdf`.
+

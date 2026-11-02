@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState, useEffect, useRef } from "react";
+import React, { useState, useEffect, useRef, useSyncExternalStore } from "react";
+import { createPortal } from "react-dom";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
@@ -10,6 +11,11 @@ import { Button } from "@/components/ui/button";
 
 export const MobileNavigation: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const portalRoot = useSyncExternalStore(
+    () => () => {},
+    () => document.body,
+    () => null,
+  );
   const [expandedSections, setExpandedSections] = useState<Record<string, boolean>>({});
   const pathname = usePathname() || "";
   const drawerRef = useRef<HTMLDivElement>(null);
@@ -51,42 +57,40 @@ export const MobileNavigation: React.FC = () => {
   };
 
   return (
-    <div className="xl:hidden">
+    <>
       {/* Hamburger Trigger Button */}
-      <button
-        ref={triggerRef}
-        type="button"
-        onClick={() => setIsOpen(true)}
-        aria-expanded={isOpen}
-        aria-controls="mobile-navigation-drawer"
-        aria-label="Open main menu"
-        className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-border text-foreground hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-      >
-        <Menu className="h-6 w-6" aria-hidden="true" />
-      </button>
+      <div className="xl:hidden">
+        <button
+          ref={triggerRef}
+          type="button"
+          onClick={() => setIsOpen((open) => !open)}
+          aria-expanded={isOpen}
+          aria-controls="mobile-navigation-drawer"
+          aria-haspopup="dialog"
+          aria-label={isOpen ? "Close main menu" : "Open main menu"}
+          className="inline-flex h-12 w-12 shrink-0 touch-manipulation items-center justify-center rounded-lg border-2 border-primary/20 bg-surface text-primary shadow-xs transition-colors hover:bg-primary/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+        >
+          <Menu className="h-6 w-6" strokeWidth={2.5} aria-hidden="true" />
+        </button>
+      </div>
 
-      {/* Backdrop Overlay */}
-      {isOpen && (
-        <div
-          className="fixed inset-0 z-50 bg-black/50 backdrop-blur-xs transition-opacity duration-200"
-          onClick={() => setIsOpen(false)}
-          aria-hidden="true"
-        />
-      )}
+      {/* Keep fixed layers outside the sticky, blurred header so they use the viewport as their containing block. */}
+      {portalRoot && isOpen && createPortal(
+        <div className="xl:hidden">
+          <div
+            className="fixed inset-0 z-50 bg-black/50 backdrop-blur-xs transition-opacity duration-200"
+            onClick={() => setIsOpen(false)}
+            aria-hidden="true"
+          />
 
-      {/* Slide-in Drawer Panel */}
-      <div
-        id="mobile-navigation-drawer"
-        ref={drawerRef}
-        role="dialog"
-        aria-modal="true"
-        aria-label="Site Navigation"
-        className={`fixed inset-y-0 right-0 z-50 flex w-full max-w-sm flex-col bg-background shadow-2xl transition-all duration-300 ease-in-out border-l border-border ${
-          isOpen
-            ? "translate-x-0 opacity-100 visible"
-            : "translate-x-full opacity-0 invisible pointer-events-none"
-        }`}
-      >
+          <div
+            id="mobile-navigation-drawer"
+            ref={drawerRef}
+            role="dialog"
+            aria-modal="true"
+            aria-label="Site Navigation"
+            className="fixed inset-y-0 right-0 z-50 flex w-full max-w-sm flex-col border-l border-border bg-background shadow-2xl transition-transform duration-300 ease-in-out"
+          >
         {/* Drawer Header */}
         <div className="flex h-18 items-center justify-between border-b border-border px-5">
           <div className="flex items-center gap-3">
@@ -229,7 +233,10 @@ export const MobileNavigation: React.FC = () => {
             </p>
           </div>
         </div>
-      </div>
-    </div>
+          </div>
+        </div>,
+        portalRoot,
+      )}
+    </>
   );
 };

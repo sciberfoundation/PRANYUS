@@ -128,3 +128,4 @@ export const InstitutionsSection: React.FC = () => {
     </Section>
   );
 };
+

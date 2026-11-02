@@ -126,3 +126,4 @@ export const WhoWeAreSection: React.FC = () => {
     </Section>
   );
 };
+

@@ -57,6 +57,26 @@ export const Footer: React.FC = () => {
               <MapPin className="h-4 w-4 shrink-0 text-primary mt-0.5" aria-hidden="true" />
               <span>{siteContactConfig.headquarters}</span>
             </div>
+
+            <nav aria-label="PRANYUS social media" className="pt-2">
+              <h3 className="text-xs font-bold uppercase tracking-wider text-foreground">Follow PRANYUS</h3>
+              <ul className="mt-2 flex flex-wrap gap-x-4 gap-y-1">
+                {siteContactConfig.socialLinks.map((socialLink) => (
+                  <li key={socialLink.platform}>
+                    <a
+                      href={socialLink.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={socialLink.ariaLabel}
+                      className="inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-primary underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary"
+                    >
+                      {socialLink.platform}
+                      <ExternalLink aria-hidden="true" className="h-3.5 w-3.5" />
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
           </div>
 
           {/* Columns 2, 3, 4: Navigation Section Links */}
@@ -106,6 +126,11 @@ export const Footer: React.FC = () => {
             </span>
           </div>
         </div>
+
+        <p className="pt-5 text-center text-xs text-muted-foreground">
+          Developed and Maintained by{" "}
+          <span className="font-semibold text-foreground">Sciber Foundation</span>
+        </p>
       </Container>
     </footer>
   );

@@ -119,3 +119,4 @@ export interface DonateSectionData {
   primaryCta: { label: string; href: string };
   secondaryCta: { label: string; href: string };
 }
+

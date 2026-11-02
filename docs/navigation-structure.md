@@ -88,5 +88,6 @@ Implemented in `<Footer />` (`src/components/layout/footer.tsx`):
 | **Operational Districts** | Anuppur, Dindori, Shahdol | `Website Main.pdf` (Page 6, 12, 14) | Verified |
 | **Phone Number** | `null` | *Not in source document* | Documented as unverified |
 | **Email Address** | `null` | *Not in source document* | Documented as unverified |
-| **Social Links** | Facebook, Instagram, YouTube, LinkedIn | `Website Main.pdf` (Page 3) | Platform names verified; specific URLs pending |
+| **Social Links** | [Facebook](https://www.facebook.com/pranyus/), [Instagram](https://www.instagram.com/pranyus/), [YouTube](https://www.youtube.com/@pranyusorganisation2079), [LinkedIn](https://www.linkedin.com/company/pranyus/home/) | URLs supplied by PRANYUS | Verified by organization |
 | **Bank / 80G Details** | `null` | *Not in source document* | Documented as unverified |
+

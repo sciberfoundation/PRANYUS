@@ -85,3 +85,4 @@ export const YoungChangemakersSection: React.FC = () => {
     </Section>
   );
 };
+

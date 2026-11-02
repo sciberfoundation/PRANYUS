@@ -80,3 +80,4 @@ export const ImpactSection: React.FC = () => {
     </Section>
   );
 };
+
