@@ -81,7 +81,7 @@ export const programsData: ProgramItem[] = [
     ],
     cta: {
       label: "Explore Health Initiatives",
-      href: "/programs/health",
+      href: "/projects/health",
     },
     statsHighlight: "24,750+ sanitary pads & 1,423 blood units mobilized",
     accentColor: "primary",
@@ -103,7 +103,7 @@ export const programsData: ProgramItem[] = [
     ],
     cta: {
       label: "Explore Education Programs",
-      href: "/programs/education",
+      href: "/projects/education",
     },
     statsHighlight: "4,986 total student beneficiaries supported",
     accentColor: "secondary",
@@ -125,9 +125,9 @@ export const programsData: ProgramItem[] = [
     ],
     cta: {
       label: "Explore Environmental Action",
-      href: "/programs/environment",
+      href: "/projects/environment",
     },
-    statsHighlight: "4,700 snake rescues & Ram Ghat municipal adoption",
+    statsHighlight: "Municipal administration now undertakes ghat cleaning",
     accentColor: "turquoise",
   },
   {
@@ -146,7 +146,7 @@ export const programsData: ProgramItem[] = [
     ],
     cta: {
       label: "Explore Livelihood Initiatives",
-      href: "/programs/livelihood",
+      href: "/projects/livelihood",
     },
     statsHighlight: "800-bed mushroom production & Tribal Affairs recognition",
     accentColor: "accent",
@@ -179,12 +179,12 @@ export const institutionData: InstitutionData = {
   ],
   cta: {
     label: "Explore Vidyarthi Bhavan",
-    href: "/institutions/vidyarthi-bhavan",
+    href: "/institutions/swami-vivekanand-vidyarthi-bhavan",
   },
   achievementHighlight: {
     studentName: "Shyam Masram",
     achievement: "Selected in MP Police Special Support Unit",
-    quote: "Timely guidance, residential support, and mentorship at the Bhavan helped turn my aspirations into reality.",
+    detail: "The source says PRANYUS guidance and encouragement supported his MP Police recruitment preparation.",
   },
 };
 
@@ -385,7 +385,7 @@ export const verifiedNewsAndUpdates: NewsItem[] = [
     date: "Upcoming Academic Session",
     summary:
       "Preparation underway to expand residential capacity for deserving tribal students joining IGNTU for higher education.",
-    link: "/institutions/vidyarthi-bhavan",
+    link: "/institutions/swami-vivekanand-vidyarthi-bhavan",
     isVerified: true,
   },
 ];

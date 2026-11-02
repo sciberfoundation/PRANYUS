@@ -40,7 +40,7 @@ The homepage follows the exact 10-section sequence requested:
      - **Environment**: Narmada Swachhata, Plantation Drives, Forest Fire Quick Action, Maa Narmada Vimarsh.
      - **Livelihood**: Maikal Organic Mushroom (Village Bijauri), Vermicompost, Gond Art Empowerment.
    - **Authentic Graphics**: Displays the two extracted official graphics (`blood-donation-infographic.png` and `share-education-infographic.png`).
-   - **CTAs**: Pillar-specific links (`/programs/health`, `/programs/education`, etc.) and global *"Explore All Programs"* link.
+   - **CTAs**: Pillar-specific links (`/projects/health`, `/projects/education`, etc.) and global *"Explore All Programs"* link to `/projects`.
 
 4. **Section 4: Our Institutions (`<InstitutionsSection />`)**
    - **Source**: `Website Main.pdf` (Page 26–29).
@@ -48,7 +48,7 @@ The homepage follows the exact 10-section sequence requested:
    - **Content**: Affordable residential facility for economically disadvantaged and tribal students pursuing higher education at IGNTU.
    - **Infrastructure Status**: Phase 1 (Completed ground floor: 4 rooms, dining, kitchen, toilets, borewell); Phase 2 (First-floor expansion underway).
    - **Student Spotlight**: Mentorship and selection of student Shyam Masram in the MP Police Special Support Unit.
-   - **CTAs**: *"Explore Vidyarthi Bhavan"* (`/institutions/vidyarthi-bhavan`) and *"Support Bhavan Expansion"* (`#donate-now`).
+   - **CTAs**: *"Explore Vidyarthi Bhavan"* (`/institutions/swami-vivekanand-vidyarthi-bhavan`) and *"Support Bhavan Expansion"* (`#donate-now`).
 
 5. **Section 5: Our Impact (`<ImpactSection />`)**
    - **Source**: 100% verified numbers from `Website Main.pdf`:

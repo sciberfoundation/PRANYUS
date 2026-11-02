@@ -45,7 +45,5 @@ export const poshCommittee = [
 ];
 
 export const futureRoutes = [
-  { label: "Program pages", href: "/programs", phase: "Phase 6" },
-  { label: "Institution detail page", href: "/institutions/vidyarthi-bhavan", phase: "Phase 7" },
   { label: "Get Involved", href: "/get-involved", phase: "Phase 10" },
 ];

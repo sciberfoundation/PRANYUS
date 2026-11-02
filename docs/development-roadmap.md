@@ -15,8 +15,8 @@ The roadmap is aligned with the primary requirements document (`Website Main.pdf
 | **Phase 3** | **Header, Navigation and Footer** | **Completed** |
 | **Phase 4** | **Homepage Development** | **Completed** |
 | **Phase 5** | About Us (Overview, Founder, Governance, Advisory, POSH) | Pending Approval |
-| **Phase 6** | Projects and Programs (Health, Education, Environment, Livelihood) | Pending |
-| **Phase 7** | Institutions (Swami Vivekanand Vidyarthi Bhavan) | Pending |
+| **Phase 6** | Projects, Programs & Institution (Health, Education, Environment, Livelihood, Vidyarthi Bhavan) | Pending Approval |
+| **Phase 7** | Institution Extensions (scope review after Phase 6) | Pending |
 | **Phase 8** | Events and Impact (Stories of Change, SDG Alignment) | Pending |
 | **Phase 9** | Resources and Galleries (Reports, Research, Photo & Video) | Pending |
 | **Phase 10** | Get Involved and Donations (Volunteer, Internship, CSR, 80G/12A) | Pending |
@@ -115,20 +115,24 @@ The official PRANYUS emblem reflects human service, river conservation, biodiver
 ---
 
 ### Phase 6: Projects & Programs
-- **Status**: Pending
+- **Status**: Implemented; **Pending Approval**
 - **Scope**:
   - Health: Mission Nirog Naari, Sickle Cell Anaemia awareness, Snakebite mitigation & emergency response, Blood donation drive (Rakt Prerak).
   - Education: Share Education Program (Swami Vivekananda Coaching Classes, Career Counselling, JNV/EMRS admissions).
   - Environment: Narmada Swachhata, Plantation drives, Forest Fire Awareness (Quick Action Team), Narmada Samvaad.
   - Livelihood: Maikal Organic Mushroom farming (Bijauri), Vermicompost production, Gond Art promotion & tribal artist empowerment.
+  - Projects landing page, four category pages, all 15 requested program routes, and Swami Vivekanand Vidyarthi Bhavan overview route.
+  - Verification report: `docs/programs-institutions-implementation.md`.
+  - Three program pages are marked needs-review where the source lacks standalone detail (Mentorship, Plantation, Sustainable Agriculture).
 
 ---
 
 ### Phase 7: Institutions
-- **Status**: Pending
+- **Status**: Pending; scope review after Phase 6 approval
 - **Scope**:
-  - Dedicated module for **Swami Vivekanand Vidyarthi Bhavan** (Lalpur near Amarkantak).
-  - Journey, admission rules, residential facilities, student life, social service activities, student achievements, expansion appeal, and visual photo gallery.
+  - The Swami Vivekanand Vidyarthi Bhavan overview, journey, source-described admission guidance, activities, documented achievement, and expansion CTA were delivered in Phase 6 per its explicit scope.
+  - Reassess whether any additional institution modules are needed after Phase 6 review; do not duplicate the route already delivered.
+  - Authentic photographs, alumni information, testimonials, and current admissions details remain subject to organizational content and assets.
 
 ---
 

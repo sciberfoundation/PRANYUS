@@ -27,7 +27,7 @@ No authentic About, founder, member, or institution photographs were available i
 - The governing-body list spells Nidhi Singh’s surname “Rathour,” while the POSH committee list spells it “Rathore.” Both spellings are preserved in their respective source contexts.
 - The advisory-board entry “Dr. Ramesh B” appears incomplete in the source. “Smt. Neha Bharade” is listed with “Social Worker, Jabalpur” as designation text and Seoni, Madhya Pradesh as address. These details need confirmation.
 - No verified founder/member photographs or downloadable organizational policies were present.
-- Dedicated program, institution, and Get Involved routes remain future phases. Program areas are shown without dead links and labeled as coming in Phase 6; the institution detail is labeled as planned for Phase 7.
+- Dedicated program and institution routes were added in Phase 6. The Get Involved route remains planned for a later phase.
 - There is no verified contact route in the current site, so the About pages do not include a Contact CTA.
 
 ## Verification

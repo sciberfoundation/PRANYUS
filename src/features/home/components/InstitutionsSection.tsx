@@ -117,8 +117,8 @@ export const InstitutionsSection: React.FC = () => {
                 <p className="text-xs font-semibold text-primary">
                   {institutionData.achievementHighlight.achievement}
                 </p>
-                <p className="text-xs text-muted-foreground mt-2 italic">
-                  &ldquo;{institutionData.achievementHighlight.quote}&rdquo;
+                <p className="text-xs text-muted-foreground mt-2">
+                  {institutionData.achievementHighlight.detail}
                 </p>
               </Card>
             </div>

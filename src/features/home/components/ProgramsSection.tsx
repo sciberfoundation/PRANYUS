@@ -35,7 +35,7 @@ export const ProgramsSection: React.FC = () => {
             description="Focused community programs addressing education access, preventive healthcare, ecological conservation, and dignified self-reliance in Central India."
             className="mb-0"
           />
-          <Link href="/programs" className="shrink-0">
+          <Link href="/projects" className="shrink-0">
             <Button
               variant="outline"
               size="md"

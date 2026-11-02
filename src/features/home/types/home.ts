@@ -55,7 +55,7 @@ export interface InstitutionData {
   achievementHighlight: {
     studentName: string;
     achievement: string;
-    quote: string;
+    detail: string;
   };
 }
 
