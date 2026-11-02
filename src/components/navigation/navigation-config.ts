@@ -1,0 +1,350 @@
+/**
+ * PRANYUS Navigation Configuration
+ * Centralized, strongly-typed site navigation architecture derived from Website Main.pdf.
+ * Follows WCAG 2.2 AA accessibility and editorial design standards.
+ */
+
+export interface NavSubItem {
+  title: string;
+  hindiTitle?: string;
+  href: string;
+  description: string;
+  badge?: string;
+  isImplemented?: boolean; // Indicates if the destination page is built or planned
+}
+
+export interface NavItem {
+  title: string;
+  hindiTitle?: string;
+  href: string;
+  description?: string;
+  isPrimaryCta?: boolean;
+  children?: NavSubItem[];
+  isImplemented?: boolean;
+}
+
+export interface FooterSection {
+  title: string;
+  links: {
+    label: string;
+    href: string;
+    isExternal?: boolean;
+    isImplemented?: boolean;
+  }[];
+}
+
+export interface SocialLink {
+  platform: "Facebook" | "Instagram" | "YouTube" | "LinkedIn";
+  href: string;
+  isVerified: boolean;
+  ariaLabel: string;
+}
+
+/**
+ * Main Primary Navigation Structure
+ */
+export const navigationItems: NavItem[] = [
+  {
+    title: "Home",
+    hindiTitle: "मुख्य पृष्ठ",
+    href: "/",
+    isImplemented: true,
+  },
+  {
+    title: "About Us",
+    hindiTitle: "हमारे बारे में",
+    href: "/about",
+    description: "Learn about PRANYUS, our journey, leadership, and founding vision.",
+    children: [
+      {
+        title: "Overview",
+        hindiTitle: "अवलोकन",
+        href: "/about",
+        description: "Grassroots organization dedicated to community empowerment in Central India.",
+        isImplemented: false,
+      },
+      {
+        title: "Our Story",
+        hindiTitle: "हमारी कहानी",
+        href: "/about/story",
+        description: "From a 2014 student initiative in Amarkantak to a recognized movement.",
+        isImplemented: false,
+      },
+      {
+        title: "Founder",
+        hindiTitle: "संस्थापक",
+        href: "/about/founder",
+        description: "Dr. Vikas Chandel — 13 years of grassroots service & social work.",
+        isImplemented: false,
+      },
+      {
+        title: "Governing Body",
+        hindiTitle: "कार्यकारिणी समिति",
+        href: "/about/governing-body",
+        description: "Executive committee members and sector leadership.",
+        isImplemented: false,
+      },
+      {
+        title: "Advisory Board",
+        hindiTitle: "सलाहकार मंडल",
+        href: "/about/advisory-board",
+        description: "Eminent academicians, Padma Shri awardees, and public figures.",
+        isImplemented: false,
+      },
+      {
+        title: "Policies & Committees",
+        hindiTitle: "नीतियां एवं समितियां",
+        href: "/about/policies",
+        description: "POSH Act 2013 Internal Complaints Committee (ICC) & safe workplace standards.",
+        badge: "POSH ICC",
+        isImplemented: false,
+      },
+    ],
+  },
+  {
+    title: "Our Work",
+    hindiTitle: "हमारे कार्य",
+    href: "/programs",
+    description: "Four core development domains across rural and tribal communities.",
+    children: [
+      {
+        title: "Health",
+        hindiTitle: "स्वास्थ्य",
+        href: "/programs/health",
+        description: "Mission Nirog Naari, Sickle Cell awareness, Snakebite rescue, and Blood drives.",
+        badge: "Pillar 1",
+        isImplemented: false,
+      },
+      {
+        title: "Education",
+        hindiTitle: "शिक्षा",
+        href: "/programs/education",
+        description: "Swami Vivekananda coaching classes and higher education guidance.",
+        badge: "Pillar 2",
+        isImplemented: false,
+      },
+      {
+        title: "Environment",
+        hindiTitle: "पर्यावरण",
+        href: "/programs/environment",
+        description: "Narmada Swachhata, plantation drives, and forest fire quick-action teams.",
+        badge: "Pillar 3",
+        isImplemented: false,
+      },
+      {
+        title: "Livelihood",
+        hindiTitle: "आजीविका",
+        href: "/programs/livelihood",
+        description: "Maikal organic mushroom farming, vermicompost, and Gond art empowerment.",
+        badge: "Pillar 4",
+        isImplemented: false,
+      },
+    ],
+  },
+  {
+    title: "Institutions",
+    hindiTitle: "संस्थान",
+    href: "/institutions",
+    description: "Flagship institutional development facilities.",
+    children: [
+      {
+        title: "Swami Vivekanand Vidyarthi Bhavan",
+        hindiTitle: "स्वामी विवेकानंद विद्यार्थी भवन",
+        href: "/institutions/vidyarthi-bhavan",
+        description: "Supportive residential facility at Lalpur near Amarkantak for deserving tribal scholars.",
+        badge: "Flagship",
+        isImplemented: false,
+      },
+    ],
+  },
+  {
+    title: "Impact",
+    hindiTitle: "प्रभाव",
+    href: "/impact",
+    description: "Documented change, community case stories, and SDG alignment.",
+    children: [
+      {
+        title: "Success Stories",
+        hindiTitle: "सफलता की कहानियां",
+        href: "/impact/stories",
+        description: "Grassroots narratives of transformation from our community beneficiaries.",
+        isImplemented: false,
+      },
+      {
+        title: "SDG Alignment",
+        hindiTitle: "सतत विकास लक्ष्य",
+        href: "/impact/sdg-alignment",
+        description: "Mapping PRANYUS initiatives to UN Sustainable Development Goals.",
+        isImplemented: false,
+      },
+    ],
+  },
+  {
+    title: "Events",
+    hindiTitle: "कार्यक्रम",
+    href: "/events",
+    description: "Community initiatives, youth festivals, and tree plantation drives.",
+    children: [
+      {
+        title: "Plantation Drives",
+        hindiTitle: "वृक्षारोपण अभियान",
+        href: "/events/plantation-drives",
+        description: "Ecological restoration and afforestation drives across Amarkantak.",
+        isImplemented: false,
+      },
+      {
+        title: "Youth Festivals",
+        hindiTitle: "युवा उत्सव",
+        href: "/events/youth-festivals",
+        description: "Youth empowerment, sports meets, and community mobilization.",
+        isImplemented: false,
+      },
+      {
+        title: "Workshops",
+        hindiTitle: "कार्यशालाएं",
+        href: "/events/workshops",
+        description: "Snakebite emergency training, menstrual hygiene, and Gond painting.",
+        isImplemented: false,
+      },
+    ],
+  },
+  {
+    title: "Resources",
+    hindiTitle: "संसाधन",
+    href: "/resources",
+    description: "Publications, annual reports, audit reports, and media kits.",
+    children: [
+      {
+        title: "Annual Reports",
+        hindiTitle: "वार्षिक प्रतिवेदन",
+        href: "/resources/annual-reports",
+        description: "Official annual progress reports and activity documentation.",
+        isImplemented: false,
+      },
+      {
+        title: "Audit Reports",
+        hindiTitle: "ऑडिट रिपोर्ट",
+        href: "/resources/audit-reports",
+        description: "Financial audits and statutory disclosures ensuring fiscal transparency.",
+        isImplemented: false,
+      },
+      {
+        title: "Media & Galleries",
+        hindiTitle: "मीडिया एवं चित्र वीथिका",
+        href: "/resources/gallery",
+        description: "High-resolution photos, documentaries, and press archives.",
+        isImplemented: false,
+      },
+    ],
+  },
+  {
+    title: "Get Involved",
+    hindiTitle: "सहयोग करें",
+    href: "/get-involved",
+    description: "Join the grassroots movement as a volunteer, intern, or institutional partner.",
+    children: [
+      {
+        title: "Volunteer With Us",
+        hindiTitle: "स्वयंसेवक बनें",
+        href: "/get-involved/volunteer",
+        description: "Contribute time and skills on the ground in rural Madhya Pradesh.",
+        isImplemented: false,
+      },
+      {
+        title: "Internship Program",
+        hindiTitle: "इंटर्नशिप कार्यक्रम",
+        href: "/get-involved/internship",
+        description: "Field placements and research internships for university scholars.",
+        isImplemented: false,
+      },
+      {
+        title: "CSR & Institutional Partnerships",
+        hindiTitle: "सीएसआर एवं साझेदारी",
+        href: "/get-involved/partner",
+        description: "Collaborative social responsibility projects and corporate partnerships.",
+        isImplemented: false,
+      },
+    ],
+  },
+];
+
+/**
+ * Primary Donation Action
+ */
+export const donateNavItem: NavItem = {
+  title: "Donate",
+  hindiTitle: "दान करें",
+  href: "/donate",
+  isPrimaryCta: true,
+  isImplemented: false,
+};
+
+/**
+ * Footer Organization Links
+ */
+export const footerSections: FooterSection[] = [
+  {
+    title: "Quick Links",
+    links: [
+      { label: "Home", href: "/", isImplemented: true },
+      { label: "About Us", href: "/about", isImplemented: false },
+      { label: "Our Story", href: "/about/story", isImplemented: false },
+      { label: "Founder", href: "/about/founder", isImplemented: false },
+      { label: "Governing Body", href: "/about/governing-body", isImplemented: false },
+      { label: "Advisory Board", href: "/about/advisory-board", isImplemented: false },
+      { label: "Design System Preview", href: "/design-system-preview", isImplemented: true },
+    ],
+  },
+  {
+    title: "Our Work",
+    links: [
+      { label: "Health (Nirog Naari)", href: "/programs/health", isImplemented: false },
+      { label: "Education (Swami Vivekanand Coaching)", href: "/programs/education", isImplemented: false },
+      { label: "Environment (Narmada Swachhata)", href: "/programs/environment", isImplemented: false },
+      { label: "Livelihood (Mushroom Farming & Gond Art)", href: "/programs/livelihood", isImplemented: false },
+      { label: "Swami Vivekanand Vidyarthi Bhavan", href: "/institutions/vidyarthi-bhavan", isImplemented: false },
+    ],
+  },
+  {
+    title: "Get Involved",
+    links: [
+      { label: "Volunteer", href: "/get-involved/volunteer", isImplemented: false },
+      { label: "Internships", href: "/get-involved/internship", isImplemented: false },
+      { label: "CSR Collaboration", href: "/get-involved/partner", isImplemented: false },
+      { label: "Donate", href: "/donate", isImplemented: false },
+      { label: "Annual Reports", href: "/resources/annual-reports", isImplemented: false },
+      { label: "Audit Reports", href: "/resources/audit-reports", isImplemented: false },
+    ],
+  },
+];
+
+/**
+ * Verified Organizational Information
+ * Strictly sourced from Website Main.pdf. Unverified details are marked null.
+ */
+export const siteContactConfig = {
+  organizationName: "PRANYUS — Pranam Narmada Yuva Sangh",
+  hindiName: "प्रणाम नर्मदा युवा संघ",
+  tagline: "Nurturing Communities, Protecting Nature",
+  hindiMotto: "प्रणाम नर्मदा सेवा सर्वदा",
+  establishedYear: 2014,
+  headquarters: "Amarkantak, District Anuppur, Madhya Pradesh, India",
+  regionalCenter: "Village Bijauri (Near Amarkantak), Madhya Pradesh",
+  operationalDistricts: ["Anuppur", "Dindori", "Shahdol"],
+  // Explicitly null until leadership provides verified email/phone
+  phone: null as string | null,
+  email: null as string | null,
+  registrationNumber: null as string | null,
+  socialLinks: [
+    { platform: "Facebook", href: "https://www.facebook.com/", isVerified: false, ariaLabel: "PRANYUS on Facebook" },
+    { platform: "Instagram", href: "https://www.instagram.com/", isVerified: false, ariaLabel: "PRANYUS on Instagram" },
+    { platform: "YouTube", href: "https://www.youtube.com/", isVerified: false, ariaLabel: "PRANYUS on YouTube" },
+    { platform: "LinkedIn", href: "https://www.linkedin.com/", isVerified: false, ariaLabel: "PRANYUS on LinkedIn" },
+  ] as SocialLink[],
+  legalLinks: [
+    { label: "Privacy Policy", href: "/privacy", isImplemented: false },
+    { label: "Terms of Service", href: "/terms", isImplemented: false },
+    { label: "POSH & ICC Policy", href: "/about/policies", isImplemented: false },
+  ],
+};
+

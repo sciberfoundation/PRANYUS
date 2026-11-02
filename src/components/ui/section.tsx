@@ -44,3 +44,4 @@ export const Section: React.FC<SectionProps> = ({
     </Component>
   );
 };
+

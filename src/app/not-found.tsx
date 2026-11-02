@@ -1,19 +1,34 @@
+import React from "react";
 import Link from "next/link";
+import { Container } from "@/components/ui/container";
+import { Section } from "@/components/ui/section";
+import { SectionHeading } from "@/components/ui/section-heading";
+import { Button } from "@/components/ui/button";
+import { Home } from "lucide-react";
 
 export default function NotFound() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center p-6 text-center">
-      <h1 className="text-4xl font-bold tracking-tight">404 - Page Not Found</h1>
-      <p className="mt-4 text-base text-zinc-600 dark:text-zinc-400">
-        The requested resource could not be found.
-      </p>
-      <Link
-        href="/"
-        className="mt-6 rounded-md bg-zinc-900 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-zinc-800 dark:bg-zinc-50 dark:text-zinc-900 dark:hover:bg-zinc-200"
-      >
-        Return Home
-      </Link>
-    </main>
+    <Section spacing="generous" className="flex-1 flex items-center justify-center">
+      <Container size="narrow" className="text-center">
+        <SectionHeading
+          align="center"
+          eyebrow="404 — Route Notice"
+          title="Page Under Planned Development"
+          description="The destination you requested is part of our upcoming development phases or does not exist yet. Please use the navigation menu above or return home."
+        />
+        <div className="flex flex-wrap items-center justify-center gap-4 mt-6">
+          <Link href="/">
+            <Button variant="primary" size="md" leftIcon={<Home className="h-4 w-4" />}>
+              Return to Homepage
+            </Button>
+          </Link>
+          <Link href="/design-system-preview">
+            <Button variant="outline" size="md">
+              View Design System Preview
+            </Button>
+          </Link>
+        </div>
+      </Container>
+    </Section>
   );
 }
-

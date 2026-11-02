@@ -39,43 +39,32 @@ export default function DesignSystemPreviewPage() {
   return (
     <main className="min-h-screen bg-background text-foreground pb-24">
       {/* -----------------------------------------------------------------
-       * Header Bar
+       * Internal Review Breadcrumb Banner
        * ----------------------------------------------------------------- */}
-      <header className="sticky top-0 z-30 w-full border-b border-border bg-surface/90 backdrop-blur-md">
-        <Container size="wide" className="flex h-16 items-center justify-between">
-          <div className="flex items-center gap-3">
-            <div className="relative h-10 w-10 overflow-hidden rounded-full border border-border shadow-xs">
-              <Image
-                src="/images/logo/pranyus-logo.jpg"
-                alt="PRANYUS Official Logo"
-                fill
-                sizes="40px"
-                className="object-cover"
-                priority
-              />
-            </div>
-            <div>
-              <span className="font-bold tracking-tight text-foreground">
-                PRANYUS
-              </span>
-              <span className="ml-2 hidden text-xs text-muted-foreground sm:inline">
-                Design System Preview
-              </span>
-            </div>
+      <div className="w-full border-b border-border bg-surface-subtle/80 py-3">
+        <Container size="wide" className="flex items-center justify-between">
+          <div className="flex items-center gap-2">
+            <span className="text-xs font-bold uppercase tracking-wider text-primary">
+              Internal Architecture Preview
+            </span>
+            <span className="text-muted-foreground text-xs">&bull;</span>
+            <span className="text-xs text-muted-foreground">
+              Phase 2 Design System &amp; Tokens
+            </span>
           </div>
           <div className="flex items-center gap-2">
             <Badge variant="primary" size="sm">
-              Phase 2 Architecture
+              Phase 2 Verified
             </Badge>
             <Link
               href="/"
               className="text-xs font-medium text-muted-foreground hover:text-foreground transition-colors"
             >
-              Return to Index
+              &larr; Return to Home
             </Link>
           </div>
         </Container>
-      </header>
+      </div>
 
       {/* -----------------------------------------------------------------
        * Hero Introduction
