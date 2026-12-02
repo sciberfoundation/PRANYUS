@@ -36,16 +36,16 @@ export const PartnersSection: React.FC = () => {
             <Card
               key={idx}
               padding="md"
-              className="bg-surface border border-border shadow-xs flex flex-col justify-between"
+              className="bg-pale-blue border border-border shadow-xs flex flex-col justify-between"
             >
               <div>
-                <div className="p-3 rounded-lg bg-surface-subtle w-fit border border-border/80 mb-3">
+                <div className="p-3 rounded-lg bg-ice-blue w-fit border border-light-blue mb-3">
                   <Building2 className="h-5 w-5 text-primary" />
                 </div>
-                <h3 className="text-base font-bold text-foreground leading-snug">
+                <h3 className="text-base font-bold text-navy leading-snug">
                   {partner.name}
                 </h3>
-                <span className="text-xs font-semibold text-primary block mt-1">
+                <span className="text-xs font-semibold text-dark-blue block mt-1">
                   {partner.type}
                 </span>
                 <p className="text-xs text-muted-foreground mt-3 leading-relaxed">
@@ -53,7 +53,7 @@ export const PartnersSection: React.FC = () => {
                 </p>
               </div>
 
-              <div className="mt-4 pt-3 border-t border-border/60">
+              <div className="mt-4 pt-3 border-t border-border">
                 <span className="text-[10px] font-mono text-muted-foreground">
                   Source: {partner.verifiedSource}
                 </span>
@@ -63,13 +63,13 @@ export const PartnersSection: React.FC = () => {
         </div>
 
         {/* Partnership Intake Callout */}
-        <div className="mt-8 p-6 rounded-2xl bg-surface-subtle border border-border flex flex-col sm:flex-row items-center justify-between gap-6">
+        <div className="mt-8 p-6 rounded-2xl bg-ice-blue border border-light-blue flex flex-col sm:flex-row items-center justify-between gap-6">
           <div className="flex items-center gap-4">
-            <div className="p-3 rounded-full bg-primary/10 text-primary shrink-0">
+            <div className="p-3 rounded-full bg-white text-primary border border-light-blue shrink-0">
               <Handshake className="h-6 w-6" />
             </div>
             <div>
-              <h4 className="text-sm font-bold text-foreground">
+              <h4 className="text-sm font-bold text-navy">
                 Collaborate on Tribal Development &amp; Ecological Initiatives
               </h4>
               <p className="text-xs text-muted-foreground mt-0.5">

@@ -50,7 +50,7 @@ function EventDocuments({ event }: { event: EventRecord }) {
       <h2 className="text-2xl font-bold">Reports &amp; documents</h2>
       <ul className="mt-4 divide-y divide-border rounded-xl border border-border">
         {event.documents.map((document) => <li key={document.href} className="flex flex-col gap-1 p-4 sm:flex-row sm:items-center sm:justify-between">
-          <a href={document.href} className="font-semibold text-primary underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">{document.title}</a>
+          <a href={document.href} className="font-semibold text-dark-blue underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">{document.title}</a>
           <span className="text-sm text-muted-foreground">{[document.type, document.publishedAt].filter(Boolean).join(" · ")}</span>
         </li>)}
       </ul>
@@ -61,7 +61,7 @@ function EventDocuments({ event }: { event: EventRecord }) {
 function EventList({ title, items }: { title: string; items?: string[] }) {
   if (!items?.length) return null;
   return <section>
-    <h2 className="text-2xl font-bold">{title}</h2>
+    <h2 className="text-2xl font-bold text-navy">{title}</h2>
     <ul className="mt-4 space-y-3">{items.map((item) => <li key={item} className="border-l-2 border-primary pl-4 leading-relaxed text-muted-foreground">{item}</li>)}</ul>
   </section>;
 }
@@ -69,7 +69,7 @@ function EventList({ title, items }: { title: string; items?: string[] }) {
 function RelatedEvents({ event }: { event: EventRecord }) {
   const related = getPublicEvents().filter((candidate) => candidate.category === event.category && candidate.slug !== event.slug);
   if (!related.length) return null;
-  return <section><h2 className="text-2xl font-bold">Related events</h2><ul className="mt-4 list-disc space-y-2 pl-5">{related.map((item) => <li key={item.id}><a className="font-semibold text-primary underline-offset-4 hover:underline" href={`/events/${item.slug}`}>{item.title}</a></li>)}</ul></section>;
+  return <section><h2 className="text-2xl font-bold text-navy">Related events</h2><ul className="mt-4 list-disc space-y-2 pl-5">{related.map((item) => <li key={item.id}><a className="font-semibold text-dark-blue underline-offset-4 hover:underline" href={`/events/${item.slug}`}>{item.title}</a></li>)}</ul></section>;
 }
 
 export function EventDetailTemplate({ slug }: { slug: string }) {

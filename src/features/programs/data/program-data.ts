@@ -2,9 +2,9 @@ import type { Program, ProgramCategory } from "../types/program";
 
 export const programCategories: ProgramCategory[] = [
   { slug: "health", name: "Health", kicker: "Care and awareness", description: "Community-led health initiatives focused on awareness, prevention, access to information, and timely support.", accent: "primary" },
-  { slug: "education", name: "Education", kicker: "Learning and opportunity", description: "Education support, coaching, counselling, and guidance for students from rural and tribal communities.", accent: "secondary" },
-  { slug: "environment", name: "Environment", kicker: "River and forest stewardship", description: "Community participation in protecting the Narmada, local forests, biodiversity, and the Maikal region.", accent: "turquoise" },
-  { slug: "livelihood", name: "Livelihood", kicker: "Skills and self-reliance", description: "Documented efforts in sustainable livelihood, agriculture, vermicompost, mushroom cultivation, and tribal art.", accent: "saffron" },
+  { slug: "education", name: "Education", kicker: "Learning and opportunity", description: "Education support, coaching, counselling, and guidance for students from rural and tribal communities.", accent: "navy" },
+  { slug: "environment", name: "Environment", kicker: "River and forest stewardship", description: "Community participation in protecting the Narmada, local forests, biodiversity, and the Maikal region.", accent: "dark" },
+  { slug: "livelihood", name: "Livelihood", kicker: "Skills and self-reliance", description: "Documented efforts in sustainable livelihood, agriculture, vermicompost, mushroom cultivation, and tribal art.", accent: "sky" },
 ];
 
 export const programs: Program[] = [

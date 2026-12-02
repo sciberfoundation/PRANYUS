@@ -25,18 +25,22 @@ The roadmap is aligned with the primary requirements document (`Website Main.pdf
 
 ---
 
-## Visual Identity & Color System (Derived from Official Logo)
+## Visual Identity & Color System (Superseded & Migrated to Official Blue Palette)
 
-The official PRANYUS emblem reflects human service, river conservation, biodiversity, and community solidarity. The proposed digital color system translates these core values:
+> **Authoritative Palette Update:** The original Phase 2 multi-colour emblem palette (`#245B35`, `#E98219`, `#35BFAF`, `#803838`, `#FAF8F2`, `#252525`) was superseded by the official PRANYUS Website Colour Palette (`PRANYUS_Blue_Colour_Palette.pdf`). See `docs/brand-colour-migration.md` and `docs/design-system.md` for full specifications.
 
 | Token / Color | Hex Code | Intended Role |
 | :--- | :--- | :--- |
-| **Forest Green** | `#245B35` | Primary brand color (environmental stewardship, life) |
-| **Saffron Orange** | `#E98219` | Primary accent (energy, social service, sunrise) |
-| **Turquoise** | `#35BFAF` | Secondary accent (sacred Narmada waters, youthfulness) |
-| **Earthy Maroon** | `#803838` | Supporting accent (groundedness, heritage, warmth) |
-| **Warm Ivory** | `#FAF8F2` | Background surface (warmth, institutional readability) |
-| **Charcoal** | `#252525` | Primary typography (high legibility, accessibility) |
+| **Primary Blue** | `#3980C2` | Dominant primary brand colour, CTA buttons, highlights |
+| **Deep Navy Blue** | `#173D5C` | Main headings, global footer, dark banners |
+| **Dark Blue** | `#24649D` | Hover states, navigation accents, accessible small text links |
+| **Medium Sky Blue** | `#72B7DF` | Secondary buttons and icons |
+| **Light Blue** | `#B9DDF2` | Card accents and decorative elements |
+| **Ice Blue** | `#E9F3FA` | Alternating section backgrounds |
+| **Pale Blue** | `#F3F8FC` | Card surfaces and subtle alternate backgrounds |
+| **White / Light Grey** | `#FFFFFF` / `#F5F7FA` | Main background, header, neutral surfaces |
+| **Dark Text / Secondary** | `#263746` / `#526273` | Body copy and secondary metadata |
+| **Borders** | `#DCE8F1` | Standard structural borders |
 
 ---
 
@@ -58,9 +62,9 @@ The official PRANYUS emblem reflects human service, river conservation, biodiver
 ---
 
 ### Phase 2: Brand Identity & Design System
-- **Status**: **COMPLETED**
+- **Status**: **COMPLETED** (Originally emblem-derived; superseded & migrated to approved Blue Palette via `fix(branding)` migration — see `docs/brand-colour-migration.md`)
 - **Key Deliverables**:
-  - Sampled and verified official emblem colors (`#245B35` Forest Green, `#803838` Earthy Maroon, `#E98219` Saffron, `#35BFAF` Turquoise, `#FAF8F2` Warm Ivory, `#252525` Charcoal).
+  - Original Phase 2 baseline sampled the official emblem (`#245B35`, `#803838`, `#E98219`, `#35BFAF`, `#FAF8F2`, `#252525`), which was formally superseded by `PRANYUS_Blue_Colour_Palette.pdf` (`#3980C2` Primary Blue, `#173D5C` Deep Navy, `#24649D` Dark Blue, `#72B7DF` Sky, `#B9DDF2` Light Blue, `#E9F3FA` Ice Blue, `#F3F8FC` Pale Blue, `#FFFFFF` White, `#263746` Dark Text).
   - W3C WCAG 2.2 AA and AAA contrast ratio verification.
   - Bilingual typography integration via `next/font/google`: Manrope (English) and Noto Sans Devanagari (Hindi) with extended line-height clearance.
   - Systematic color, surface, and semantic tokens configured in `src/styles/design-tokens.css` and imported into `src/app/globals.css` with Tailwind CSS v4 `@theme inline`.

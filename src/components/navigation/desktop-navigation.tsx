@@ -33,8 +33,8 @@ export const DesktopNavigation: React.FC = () => {
             href={item.href}
             className={`px-3 py-2 text-sm font-medium rounded-md transition-colors ${
               isActive
-                ? "text-primary font-semibold"
-                : "text-foreground/90 hover:text-primary hover:bg-muted/50"
+                ? "text-dark-blue bg-ice-blue font-semibold"
+                : "text-foreground hover:text-dark-blue hover:bg-ice-blue/70"
             } focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2`}
           >
             {item.title}
@@ -44,4 +44,3 @@ export const DesktopNavigation: React.FC = () => {
     </nav>
   );
 };
-

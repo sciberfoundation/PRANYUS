@@ -12,8 +12,8 @@ export function SuccessStories({ compact = false, sectionId = "success-stories" 
       <Container>
         <SectionHeading eyebrow="Stories of change" title={compact ? "A community story" : "Documented stories of change"} description="Stories are published only when the source supports the account. This section currently features a community case; personal stories await publication and consent verification." />
         <div className="grid gap-5 md:grid-cols-2">{visibleStories.map((story) => <SuccessStoryCard key={story.id} story={story} />)}</div>
-        {!compact && <p className="mt-6 rounded-xl border border-border bg-surface p-5 text-sm leading-relaxed text-muted-foreground">The source lists a success story titled Rajeshnandani Kritarth on its menu page but includes no story details. Personal beneficiary stories and photographs are not published without verification and consent.</p>}
-        {compact && <Link href="/impact/success-stories" className="mt-6 inline-flex min-h-11 items-center font-bold text-primary underline-offset-4 hover:underline">Read the documented story <span aria-hidden="true" className="ml-2">→</span></Link>}
+        {!compact && <p className="mt-6 rounded-xl border border-border bg-white p-5 text-sm leading-relaxed text-muted-foreground">The source lists a success story titled Rajeshnandani Kritarth on its menu page but includes no story details. Personal beneficiary stories and photographs are not published without verification and consent.</p>}
+        {compact && <Link href="/impact/success-stories" className="mt-6 inline-flex min-h-11 items-center font-bold text-dark-blue underline-offset-4 hover:underline">Read the documented story <span aria-hidden="true" className="ml-2">→</span></Link>}
       </Container>
     </Section>
   );

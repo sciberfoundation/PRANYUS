@@ -9,9 +9,9 @@ import { Button } from "@/components/ui/button";
 import { youngChangemakers } from "../data/home-data";
 
 const changemakerIcons = [
-  <Heart key="heart" className="h-5 w-5 text-red-600" />,
-  <Flame key="flame" className="h-5 w-5 text-amber-600" />,
-  <BookOpen key="book" className="h-5 w-5 text-primary" />,
+  <Heart key="heart" className="h-5 w-5 text-primary" />,
+  <Flame key="flame" className="h-5 w-5 text-dark-blue" />,
+  <BookOpen key="book" className="h-5 w-5 text-navy" />,
 ];
 
 export const YoungChangemakersSection: React.FC = () => {
@@ -27,7 +27,7 @@ export const YoungChangemakersSection: React.FC = () => {
           />
           <Link href="/get-involved/volunteer" className="shrink-0">
             <Button
-              variant="accent"
+              variant="primary"
               size="md"
               rightIcon={<ArrowRight className="h-4 w-4" />}
             >
@@ -42,25 +42,25 @@ export const YoungChangemakersSection: React.FC = () => {
             <Card
               key={idx}
               padding="lg"
-              className="bg-surface border border-border shadow-xs hover:shadow-card-hover transition-all flex flex-col justify-between"
+              className="bg-white border border-border shadow-xs hover:shadow-card-hover transition-all flex flex-col justify-between"
             >
               <div>
                 <div className="flex items-center gap-3 mb-4">
-                  <div className="p-3 rounded-xl bg-surface-subtle border border-border">
+                  <div className="p-3 rounded-xl bg-ice-blue border border-light-blue">
                     {changemakerIcons[idx] || <Users className="h-5 w-5 text-primary" />}
                   </div>
                   <div>
-                    <h3 className="text-base font-bold text-foreground">
+                    <h3 className="text-base font-bold text-navy">
                       {initiative.title}
                     </h3>
-                    <p className="text-xs font-hindi text-primary font-semibold">
+                    <p className="text-xs font-hindi text-dark-blue font-semibold">
                       {initiative.hindiTitle}
                     </p>
                   </div>
                 </div>
 
                 <div className="mb-3">
-                  <span className="text-xs font-bold text-secondary uppercase tracking-wider block">
+                  <span className="text-xs font-bold text-dark-blue uppercase tracking-wider block">
                     {initiative.role}
                   </span>
                 </div>
@@ -70,11 +70,11 @@ export const YoungChangemakersSection: React.FC = () => {
                 </p>
               </div>
 
-              <div className="mt-6 pt-4 border-t border-border/60 bg-surface-subtle/50 -mx-6 -mb-6 p-4 rounded-b-xl">
-                <span className="text-[11px] font-bold text-foreground block mb-0.5">
+              <div className="mt-6 pt-4 border-t border-border bg-pale-blue -mx-6 -mb-6 p-4 rounded-b-xl">
+                <span className="text-[11px] font-bold text-navy block mb-0.5">
                   Verified Outcome:
                 </span>
-                <p className="text-xs text-primary font-medium leading-snug">
+                <p className="text-xs text-dark-blue font-medium leading-snug">
                   {initiative.impactNote}
                 </p>
               </div>
@@ -85,4 +85,3 @@ export const YoungChangemakersSection: React.FC = () => {
     </Section>
   );
 };
-

@@ -36,7 +36,7 @@ export interface ProgramItem {
   keyInitiatives: string[];
   cta: { label: string; href: string };
   statsHighlight?: string;
-  accentColor: "primary" | "secondary" | "accent" | "turquoise";
+  accentColor: "primary" | "secondary" | "sky" | "light";
   infographicPath?: string;
 }
 

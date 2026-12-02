@@ -12,10 +12,10 @@ export interface CardProps extends React.HTMLAttributes<HTMLDivElement> {
 }
 
 const variantClasses: Record<CardVariant, string> = {
-  default: "bg-surface text-foreground border border-border shadow-xs",
-  subtle: "bg-surface-subtle text-foreground border border-border/80",
-  outline: "bg-transparent text-foreground border-2 border-border",
-  elevated: "bg-surface text-foreground border border-border/60 shadow-md",
+  default: "bg-surface-card text-foreground border border-border shadow-xs",
+  subtle: "bg-surface-subtle text-foreground border border-border",
+  outline: "bg-white text-foreground border-2 border-border",
+  elevated: "bg-white text-foreground border border-border shadow-md",
 };
 
 const paddingClasses: Record<CardPadding, string> = {
@@ -34,7 +34,7 @@ export const Card: React.FC<CardProps> = ({
   ...props
 }) => {
   const interactiveClasses = interactive
-    ? "transition-all duration-200 hover:-translate-y-1 hover:shadow-lg hover:border-primary/40 cursor-pointer"
+    ? "transition-all duration-200 hover:-translate-y-1 hover:shadow-lg hover:border-primary/50 cursor-pointer"
     : "";
 
   return (
@@ -67,7 +67,7 @@ export const CardTitle: React.FC<React.HTMLAttributes<HTMLHeadingElement> & { as
 }) => {
   return (
     <Component
-      className={`text-xl font-bold tracking-tight text-foreground ${className}`}
+      className={`text-xl font-bold tracking-tight text-navy ${className}`}
       {...props}
     >
       {children}
@@ -110,4 +110,3 @@ export const CardFooter: React.FC<React.HTMLAttributes<HTMLDivElement>> = ({
     </div>
   );
 };
-

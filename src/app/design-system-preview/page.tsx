@@ -32,7 +32,7 @@ import {
 export const metadata = {
   title: "Design System & Brand Identity Preview | PRANYUS",
   description:
-    "Internal preview of the PRANYUS design system, design tokens, typography, and reusable UI primitives.",
+    "Internal preview of the PRANYUS Blue Brand Colour Palette, design tokens, typography, and reusable UI primitives.",
 };
 
 export default function DesignSystemPreviewPage() {
@@ -41,24 +41,24 @@ export default function DesignSystemPreviewPage() {
       {/* -----------------------------------------------------------------
        * Internal Review Breadcrumb Banner
        * ----------------------------------------------------------------- */}
-      <div className="w-full border-b border-border bg-surface-subtle/80 py-3">
-        <Container size="wide" className="flex items-center justify-between">
+      <div className="w-full border-b border-border bg-pale-blue py-3">
+        <Container size="wide" className="flex items-center justify-between gap-4">
           <div className="flex items-center gap-2">
-            <span className="text-xs font-bold uppercase tracking-wider text-primary">
+            <span className="text-xs font-bold uppercase tracking-wider text-dark-blue">
               Internal Architecture Preview
             </span>
             <span className="text-muted-foreground text-xs">&bull;</span>
             <span className="text-xs text-muted-foreground">
-              Phase 2 Design System &amp; Tokens
+              PRANYUS Approved Blue Brand System
             </span>
           </div>
           <div className="flex items-center gap-2">
             <Badge variant="primary" size="sm">
-              Phase 2 Verified
+              Blue Palette Active
             </Badge>
             <Link
               href="/"
-              className="text-xs font-medium text-muted-foreground hover:text-foreground transition-colors"
+              className="text-xs font-medium text-dark-blue hover:underline transition-colors"
             >
               &larr; Return to Home
             </Link>
@@ -73,26 +73,26 @@ export default function DesignSystemPreviewPage() {
         <Container size="default">
           <SectionHeading
             eyebrow="Internal Review"
-            title="PRANYUS Brand Identity & Design System"
-            description="Established for Pranam Narmada Yuva Sangh. A reusable, accessible (WCAG 2.2 AA) design foundation reflecting grassroots community empowerment, riverfront stewardship, and institutional credibility."
+            title="PRANYUS Brand Identity & Blue Design System"
+            description="Built around Primary Blue (#3980C2), Deep Navy (#173D5C), Dark Blue (#24649D), and clean Ice/Pale Blue surfaces for high readability, institutional clarity, and WCAG 2.2 AA accessibility."
           />
         </Container>
       </Section>
 
       {/* -----------------------------------------------------------------
-       * 1. Official Logo & Color Analysis
+       * 1. Official Logo Preservation & Web Colour Direction
        * ----------------------------------------------------------------- */}
       <Section spacing="default">
         <Container size="default">
           <SectionHeading
-            eyebrow="Task 2.1"
-            title="Official Logo & Color Analysis"
-            description="Sampled directly from the official organizational emblem preserved at public/images/logo/pranyus-logo.jpg."
+            eyebrow="Brand Guideline"
+            title="Official Emblem Preservation & Web Colour System"
+            description="The official PRANYUS emblem preserved at public/images/logo/pranyus-logo.jpg retains its original artwork untouched while the website UI implements PRANYUS_Blue_Colour_Palette.pdf."
           />
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-center bg-surface p-6 sm:p-8 rounded-2xl border border-border">
-            <div className="flex flex-col items-center justify-center p-6 bg-surface-subtle rounded-xl border border-border/60">
-              <div className="relative h-44 w-44 rounded-full overflow-hidden border-2 border-accent-turquoise shadow-md">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-center bg-pale-blue p-6 sm:p-8 rounded-2xl border border-border">
+            <div className="flex flex-col items-center justify-center p-6 bg-white rounded-xl border border-border">
+              <div className="relative h-44 w-44 rounded-full overflow-hidden border-2 border-light-blue bg-white shadow-md">
                 <Image
                   src="/images/logo/pranyus-logo.jpg"
                   alt="PRANYUS Official Emblem"
@@ -110,27 +110,27 @@ export default function DesignSystemPreviewPage() {
             </div>
 
             <div className="md:col-span-2 space-y-4 text-sm text-muted-foreground leading-relaxed">
-              <h3 className="text-lg font-bold text-foreground">
-                Emblem Symbolism &amp; Web Color Translation
+              <h3 className="text-lg font-bold text-navy">
+                Authoritative Blue Website Direction
               </h3>
               <p>
-                The official emblem incorporates five core visual components:
+                Per <strong className="text-navy">PRANYUS_Blue_Colour_Palette.pdf</strong>, the website visual identity centres on cohesive blue tones and restrained neutrals while keeping the organizational emblem unchanged:
               </p>
               <ul className="space-y-2 list-disc pl-5">
                 <li>
-                  <strong className="text-foreground">Human Figure &amp; Sun</strong>: Rendered in energetic orange (<code className="text-xs bg-muted px-1.5 py-0.5 rounded">#FB8511</code> sampled), translated to <strong className="text-foreground">Saffron Orange (#E98219)</strong> for primary action accents and youth leadership highlights.
+                  <strong className="text-navy">Primary Blue (#3980C2)</strong>: Dominant brand colour for primary CTA buttons, brand highlights, primary icons, and active interactive controls.
                 </li>
                 <li>
-                  <strong className="text-foreground">Global Biodiversity &amp; Tree</strong>: Symbolized by green leaf/globe elements, translated to institutional <strong className="text-foreground">Forest Green (#245B35)</strong> with an outstanding <strong>8.01:1 contrast ratio</strong> on white.
+                  <strong className="text-navy">Deep Navy Blue (#173D5C)</strong>: Anchors main headings, footer, hero backgrounds, and dark institutional banners (11.30:1 AAA with white).
                 </li>
                 <li>
-                  <strong className="text-foreground">Sacred Narmada River Waters</strong>: Represented in the blue/cyan river gradient and turquoise border (<code className="text-xs bg-muted px-1.5 py-0.5 rounded">#4ED1BD</code> sampled), translated to <strong className="text-foreground">Turquoise (#35BFAF)</strong> for riverfront and environmental accents.
+                  <strong className="text-navy">Dark Blue (#24649D)</strong>: Hover states, navigation accents, and WCAG AA accessible small text links on white and pale-blue surfaces (6.20:1 on white).
                 </li>
                 <li>
-                  <strong className="text-foreground">Inner Ring Heritage</strong>: Rendered in deep maroon (<code className="text-xs bg-muted px-1.5 py-0.5 rounded">#85342F</code> sampled), translated to <strong className="text-foreground">Earthy Maroon (#803838)</strong> for governance and institutional credibility.
+                  <strong className="text-navy">Sky (#72B7DF) &amp; Light Blue (#B9DDF2)</strong>: Secondary accents, icons, pill borders, and subtle decorative elements.
                 </li>
                 <li>
-                  <strong className="text-foreground">Devanagari Inscription</strong>: <em>&ldquo;प्रणाम नर्मदा युवा संघ&rdquo;</em> and <em>&ldquo;प्रणाम नर्मदा सेवा सर्वदा&rdquo;</em> in dark charcoal, translated to <strong className="text-foreground">Charcoal (#252525)</strong> with <strong>14.43:1 contrast</strong> on Warm Ivory.
+                  <strong className="text-navy">Ice Blue (#E9F3FA), Pale Blue (#F3F8FC) &amp; White (#FFFFFF)</strong>: Balanced whitespace, alternating section surfaces, and crisp card containers with <code className="text-xs bg-white border border-border px-1.5 py-0.5 rounded">#DCE8F1</code> borders.
                 </li>
               </ul>
             </div>
@@ -139,109 +139,157 @@ export default function DesignSystemPreviewPage() {
       </Section>
 
       {/* -----------------------------------------------------------------
-       * 2. Color Design Tokens
+       * 2. Official Blue & Neutral Color Tokens
        * ----------------------------------------------------------------- */}
       <Section spacing="default" background="subtle">
         <Container size="default">
           <SectionHeading
-            eyebrow="Task 2.3 & 2.4"
+            eyebrow="Authoritative Palette"
             title="Design Tokens & Contrast Verification"
-            description="Systematic color tokens configured in globals.css via Tailwind CSS v4 @theme inline. Every combination is verified for WCAG 2.2 AA accessibility."
+            description="Centralized semantic tokens defined in src/styles/design-tokens.css and exposed via Tailwind CSS v4 @theme inline."
           />
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {/* Forest Green */}
-            <Card padding="sm" className="bg-surface">
-              <div className="h-20 rounded-lg bg-primary flex items-center justify-center text-primary-foreground font-bold text-sm shadow-inner">
-                Forest Green — #245B35
+            {/* Primary Blue */}
+            <Card padding="sm" className="bg-white">
+              <div className="h-20 rounded-lg bg-primary flex items-center justify-center text-white font-bold text-sm shadow-inner">
+                Primary Blue — #3980C2
               </div>
               <div className="p-3 space-y-1 text-xs">
                 <div className="flex justify-between font-mono font-medium">
                   <span>--primary</span>
-                  <Badge variant="primary" size="sm">WCAG AAA (8.01:1)</Badge>
+                  <Badge variant="primary" size="sm">4.17:1 Large/UI</Badge>
                 </div>
                 <p className="text-muted-foreground">
-                  Primary brand identity color: headers, main CTAs, environmental emphasis.
+                  Dominant brand colour: primary CTA buttons, identity highlights, interactive accents.
                 </p>
               </div>
             </Card>
 
-            {/* Earthy Maroon */}
-            <Card padding="sm" className="bg-surface">
-              <div className="h-20 rounded-lg bg-secondary flex items-center justify-center text-secondary-foreground font-bold text-sm shadow-inner">
-                Earthy Maroon — #803838
+            {/* Deep Navy Blue */}
+            <Card padding="sm" className="bg-white">
+              <div className="h-20 rounded-lg bg-navy flex items-center justify-center text-white font-bold text-sm shadow-inner">
+                Deep Navy Blue — #173D5C
               </div>
               <div className="p-3 space-y-1 text-xs">
                 <div className="flex justify-between font-mono font-medium">
-                  <span>--secondary</span>
-                  <Badge variant="secondary" size="sm">WCAG AAA (8.27:1)</Badge>
+                  <span>--navy / --footer</span>
+                  <Badge variant="secondary" size="sm">AAA (11.30:1)</Badge>
                 </div>
                 <p className="text-muted-foreground">
-                  Supporting brand accent: institutions, governance, policy indicators.
+                  Main headings, footer background, hero banners, strong high-contrast surfaces.
                 </p>
               </div>
             </Card>
 
-            {/* Saffron Orange */}
-            <Card padding="sm" className="bg-surface">
-              <div className="h-20 rounded-lg bg-accent flex items-center justify-center text-accent-foreground font-bold text-sm shadow-inner">
-                Saffron Orange — #E98219
+            {/* Dark Blue */}
+            <Card padding="sm" className="bg-white">
+              <div className="h-20 rounded-lg bg-dark-blue flex items-center justify-center text-white font-bold text-sm shadow-inner">
+                Dark Blue — #24649D
               </div>
               <div className="p-3 space-y-1 text-xs">
                 <div className="flex justify-between font-mono font-medium">
-                  <span>--accent-saffron</span>
-                  <Badge variant="accent" size="sm">WCAG AA (5.60:1)</Badge>
+                  <span>--dark-blue</span>
+                  <Badge variant="primary" size="sm">AA (6.20:1)</Badge>
                 </div>
                 <p className="text-muted-foreground">
-                  Selective highlight: donation banners, event dates, primary callouts.
+                  Button hover states, active navigation accents, accessible links on light surfaces.
                 </p>
               </div>
             </Card>
 
-            {/* Turquoise */}
-            <Card padding="sm" className="bg-surface">
-              <div className="h-20 rounded-lg bg-accent-turquoise flex items-center justify-center text-accent-turquoise-foreground font-bold text-sm shadow-inner">
-                Narmada Turquoise — #35BFAF
+            {/* Medium Sky Blue */}
+            <Card padding="sm" className="bg-white">
+              <div className="h-20 rounded-lg bg-sky flex items-center justify-center text-navy font-bold text-sm shadow-inner">
+                Medium Sky Blue — #72B7DF
               </div>
               <div className="p-3 space-y-1 text-xs">
                 <div className="flex justify-between font-mono font-medium">
-                  <span>--accent-turquoise</span>
-                  <Badge variant="turquoise" size="sm">WCAG AA (6.73:1)</Badge>
+                  <span>--sky</span>
+                  <Badge variant="sky" size="sm">AA (5.14:1 w/ Navy)</Badge>
                 </div>
                 <p className="text-muted-foreground">
-                  Secondary water &amp; youth accent: badges, borders, riverfront indicators.
+                  Secondary accents, footer/dark-surface icons, borders on dark navy cards.
                 </p>
               </div>
             </Card>
 
-            {/* Warm Ivory */}
-            <Card padding="sm" className="bg-surface">
-              <div className="h-20 rounded-lg bg-background border border-border flex items-center justify-center text-foreground font-bold text-sm">
-                Warm Ivory — #FAF8F2
+            {/* Light Blue */}
+            <Card padding="sm" className="bg-white">
+              <div className="h-20 rounded-lg bg-light-blue flex items-center justify-center text-navy font-bold text-sm shadow-inner">
+                Light Blue — #B9DDF2
               </div>
               <div className="p-3 space-y-1 text-xs">
                 <div className="flex justify-between font-mono font-medium">
-                  <span>--background</span>
-                  <Badge variant="outline" size="sm">Surface Base</Badge>
+                  <span>--light-blue</span>
+                  <Badge variant="light" size="sm">AAA (7.90:1 w/ Navy)</Badge>
                 </div>
                 <p className="text-muted-foreground">
-                  Default website background surface: natural, non-glare, organic feel.
+                  Decorative borders, pill outlines, highlights on dark navy hero and footer.
                 </p>
               </div>
             </Card>
 
-            {/* Charcoal */}
-            <Card padding="sm" className="bg-surface">
-              <div className="h-20 rounded-lg bg-foreground flex items-center justify-center text-background font-bold text-sm">
-                Charcoal — #252525
+            {/* Ice Blue */}
+            <Card padding="sm" className="bg-white">
+              <div className="h-20 rounded-lg bg-ice-blue border border-border flex items-center justify-center text-navy font-bold text-sm">
+                Ice Blue — #E9F3FA
+              </div>
+              <div className="p-3 space-y-1 text-xs">
+                <div className="flex justify-between font-mono font-medium">
+                  <span>--section-alt</span>
+                  <Badge variant="outline" size="sm">AAA (10.87:1 Text)</Badge>
+                </div>
+                <p className="text-muted-foreground">
+                  Alternating section backgrounds providing gentle visual rhythm.
+                </p>
+              </div>
+            </Card>
+
+            {/* Pale Blue */}
+            <Card padding="sm" className="bg-white">
+              <div className="h-20 rounded-lg bg-pale-blue border border-border flex items-center justify-center text-navy font-bold text-sm">
+                Pale Blue — #F3F8FC
+              </div>
+              <div className="p-3 space-y-1 text-xs">
+                <div className="flex justify-between font-mono font-medium">
+                  <span>--surface-card</span>
+                  <Badge variant="outline" size="sm">AAA (11.44:1 Text)</Badge>
+                </div>
+                <p className="text-muted-foreground">
+                  Default card backgrounds and subtle callout blocks on white sections.
+                </p>
+              </div>
+            </Card>
+
+            {/* Light Grey */}
+            <Card padding="sm" className="bg-white">
+              <div className="h-20 rounded-lg bg-surface-muted border border-border flex items-center justify-center text-foreground font-bold text-sm">
+                Light Grey — #F5F7FA
+              </div>
+              <div className="p-3 space-y-1 text-xs">
+                <div className="flex justify-between font-mono font-medium">
+                  <span>--surface-muted</span>
+                  <Badge variant="muted" size="sm">AAA (11.39:1 Text)</Badge>
+                </div>
+                <p className="text-muted-foreground">
+                  Restrained neutral surfaces, muted badges, subtle structural blocks.
+                </p>
+              </div>
+            </Card>
+
+            {/* Dark Text */}
+            <Card padding="sm" className="bg-white">
+              <div className="h-20 rounded-lg bg-foreground flex items-center justify-center text-white font-bold text-sm">
+                Dark Text — #263746
               </div>
               <div className="p-3 space-y-1 text-xs">
                 <div className="flex justify-between font-mono font-medium">
                   <span>--foreground</span>
-                  <Badge variant="outline" size="sm">WCAG AAA (14.43:1)</Badge>
+                  <Badge variant="outline" size="sm">AAA (12.23:1 on White)</Badge>
                 </div>
                 <p className="text-muted-foreground">
-                  Primary typography color: provides superior legibility across all screens.
+                  Primary body text paired with Secondary Text (#526273, 6.26:1 AA) and Borders (#DCE8F1).
                 </p>
               </div>
             </Card>
@@ -255,102 +303,62 @@ export default function DesignSystemPreviewPage() {
       <Section spacing="default">
         <Container size="default">
           <SectionHeading
-            eyebrow="Task 2.2"
+            eyebrow="Typography"
             title="Bilingual Typography System"
-            description="Integrated via Next.js Font Optimization. English is set in Manrope, and Hindi is set in Noto Sans Devanagari with tailored line-heights to support Devanagari vowel matras."
+            description="Integrated via Next.js Font Optimization. English is set in Manrope, and Hindi is set in Noto Sans Devanagari with tailored line-heights."
           />
 
-          <div className="space-y-8 bg-surface p-6 sm:p-10 rounded-2xl border border-border">
-            {/* Display */}
+          <div className="space-y-8 bg-pale-blue p-6 sm:p-10 rounded-2xl border border-border">
             <div className="border-b border-border pb-6 space-y-2">
               <div className="flex justify-between items-center text-xs font-mono text-muted-foreground">
                 <span>Display Heading (text-4xl sm:text-5xl lg:text-6xl)</span>
-                <span>Manrope Extrabold</span>
+                <span>Manrope Extrabold · Deep Navy (#173D5C)</span>
               </div>
-              <p className="text-4xl sm:text-5xl font-extrabold tracking-tight text-foreground">
+              <p className="text-4xl sm:text-5xl font-extrabold tracking-tight text-navy">
                 Nurturing Communities, Protecting Nature
               </p>
-              <p className="text-3xl sm:text-4xl font-extrabold tracking-tight text-primary font-hindi">
+              <p className="text-3xl sm:text-4xl font-extrabold tracking-tight text-dark-blue font-hindi">
                 प्रकृति और समुदाय का समग्र विकास
               </p>
             </div>
 
-            {/* H1 */}
             <div className="border-b border-border pb-6 space-y-2">
               <div className="flex justify-between items-center text-xs font-mono text-muted-foreground">
                 <span>Heading 1 (text-3xl sm:text-4xl)</span>
                 <span>Manrope Bold</span>
               </div>
-              <h1 className="text-3xl sm:text-4xl font-bold tracking-tight text-foreground">
+              <h1 className="text-3xl sm:text-4xl font-bold tracking-tight text-navy">
                 Sustainable Grassroots Development in Central India
               </h1>
-              <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-secondary font-hindi">
+              <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-dark-blue font-hindi">
                 प्रणाम नर्मदा युवा संघ — अमरकंटक, मध्य प्रदेश
               </h1>
             </div>
 
-            {/* H2 */}
             <div className="border-b border-border pb-6 space-y-2">
               <div className="flex justify-between items-center text-xs font-mono text-muted-foreground">
                 <span>Heading 2 (text-2xl sm:text-3xl)</span>
                 <span>Manrope Bold</span>
               </div>
-              <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-foreground">
+              <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-navy">
                 Four Development Domains: Health, Education, Environment, Livelihood
               </h2>
-              <h2 className="text-xl sm:text-2xl font-bold tracking-tight text-foreground font-hindi">
+              <h2 className="text-xl sm:text-2xl font-bold tracking-tight text-navy font-hindi">
                 चार प्रमुख कार्यक्षेत्र: स्वास्थ्य, शिक्षा, पर्यावरण एवं आजीविका
               </h2>
             </div>
 
-            {/* H3 & H4 */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 border-b border-border pb-6">
-              <div className="space-y-2">
-                <span className="text-xs font-mono text-muted-foreground">Heading 3 (text-xl font-bold)</span>
-                <h3 className="text-xl font-bold text-foreground">
-                  Swami Vivekanand Vidyarthi Bhavan
-                </h3>
-                <h3 className="text-lg font-bold text-foreground font-hindi">
-                  स्वामी विवेकानंद विद्यार्थी भवन
-                </h3>
-              </div>
-              <div className="space-y-2">
-                <span className="text-xs font-mono text-muted-foreground">Heading 4 (text-lg font-semibold)</span>
-                <h4 className="text-lg font-semibold text-foreground">
-                  Community-Led Menstrual Health &amp; Hygiene
-                </h4>
-                <h4 className="text-base font-semibold text-foreground font-hindi">
-                  मिशन निरोग नारी — जनजातीय समुदाय सशक्तिकरण
-                </h4>
-              </div>
-            </div>
-
-            {/* Body Scales */}
             <div className="space-y-4">
               <div>
-                <span className="text-xs font-mono text-muted-foreground">Body Large (text-lg leading-relaxed)</span>
-                <p className="text-lg leading-relaxed text-foreground mt-1">
-                  Rooted in community leadership and participation, PRANYUS implements programs that improve access to quality education, healthcare services, environmental conservation, livelihood opportunities, and social awareness.
-                </p>
-                <p className="text-base leading-relaxed text-foreground font-hindi mt-1">
-                  स्वामी विवेकानंद के मानव सेवा के सिद्धांत &ldquo;नर सेवा, नारायण सेवा&rdquo; से प्रेरित होकर, प्रणाम नर्मदा युवा संघ वर्ष 2014 से निरंतर समुदाय के उत्थान हेतु समर्पित है।
-                </p>
-              </div>
-
-              <div>
-                <span className="text-xs font-mono text-muted-foreground">Body Regular (text-base leading-relaxed)</span>
+                <span className="text-xs font-mono text-muted-foreground">Body Regular (#263746) &amp; Secondary (#526273)</span>
                 <p className="text-base leading-relaxed text-foreground mt-1">
-                  Our approach combines traditional knowledge with modern innovative solutions to address contemporary development challenges while preserving the cultural and ecological heritage of the region.
+                  Rooted in community leadership and participation, PRANYUS implements programs that improve access to quality education, healthcare services, environmental conservation, and livelihood opportunities.
                 </p>
-              </div>
-
-              <div>
-                <span className="text-xs font-mono text-muted-foreground">Body Small &amp; Caption (text-sm &amp; text-xs uppercase tracking-wider)</span>
-                <p className="text-sm text-muted-foreground mt-1">
+                <p className="text-sm text-muted-foreground mt-2">
                   Registered non-profit organization operating in Shahdol, Anuppur, and Dindori districts of Madhya Pradesh, India.
                 </p>
-                <p className="text-xs uppercase tracking-wider font-bold text-primary mt-1">
-                  STATUTORY COMPLIANCE &bull; POSH ICC COMMITTEE &bull; 80G / 12A REGISTRATION
+                <p className="text-xs uppercase tracking-wider font-bold text-dark-blue mt-2">
+                  STATUTORY COMPLIANCE &bull; POSH ICC COMMITTEE
                 </p>
               </div>
             </div>
@@ -364,13 +372,12 @@ export default function DesignSystemPreviewPage() {
       <Section spacing="default" background="subtle">
         <Container size="default">
           <SectionHeading
-            eyebrow="Task 2.7.A"
+            eyebrow="Interactive Controls"
             title="Reusable Button Primitives"
-            description="Fully typed React components supporting variants, sizes, icon composition, focus rings, loading state, and accessible keyboard navigation."
+            description="Accessible keyboard navigation, focus rings, loading state, and official blue hover transitions (#3980C2 -> #24649D)."
           />
 
-          <Card className="bg-surface p-6 sm:p-8 space-y-8">
-            {/* Variants */}
+          <Card className="bg-white p-6 sm:p-8 space-y-8">
             <div>
               <h4 className="text-sm font-bold uppercase tracking-wider text-muted-foreground mb-4">
                 Button Variants
@@ -378,14 +385,13 @@ export default function DesignSystemPreviewPage() {
               <div className="flex flex-wrap gap-4 items-center">
                 <Button variant="primary">Primary Button</Button>
                 <Button variant="secondary">Secondary Button</Button>
-                <Button variant="accent">Accent CTA</Button>
+                <Button variant="accent">Sky Accent CTA</Button>
                 <Button variant="outline">Outline Button</Button>
                 <Button variant="ghost">Ghost Button</Button>
                 <Button variant="destructive">Destructive</Button>
               </div>
             </div>
 
-            {/* Sizes */}
             <div>
               <h4 className="text-sm font-bold uppercase tracking-wider text-muted-foreground mb-4">
                 Button Sizes
@@ -397,7 +403,6 @@ export default function DesignSystemPreviewPage() {
               </div>
             </div>
 
-            {/* States & Icons */}
             <div>
               <h4 className="text-sm font-bold uppercase tracking-wider text-muted-foreground mb-4">
                 Icons &amp; Interactive States
@@ -427,10 +432,9 @@ export default function DesignSystemPreviewPage() {
               </div>
             </div>
 
-            {/* Semantic Feedback Primitives */}
             <div className="border-t border-border pt-6">
               <h4 className="text-sm font-bold uppercase tracking-wider text-muted-foreground mb-4">
-                Semantic Status Indicators
+                Semantic Status Indicators (Functional Only)
               </h4>
               <div className="flex flex-wrap items-center gap-3">
                 <Badge variant="success" icon={<CheckCircle2 className="h-3.5 w-3.5" />}>
@@ -440,7 +444,7 @@ export default function DesignSystemPreviewPage() {
                   <AlertTriangle className="h-3.5 w-3.5" />
                   Warning / Notice
                 </span>
-                <span className="inline-flex items-center gap-1.5 text-xs font-medium text-info bg-info/10 border border-info/30 px-2.5 py-0.5 rounded-full">
+                <span className="inline-flex items-center gap-1.5 text-xs font-medium text-info bg-ice-blue border border-light-blue px-2.5 py-0.5 rounded-full">
                   <Info className="h-3.5 w-3.5" />
                   Informational Notice
                 </span>
@@ -451,23 +455,22 @@ export default function DesignSystemPreviewPage() {
       </Section>
 
       {/* -----------------------------------------------------------------
-       * 5. Card Primitives & Domain Representation
+       * 5. Card Primitives & Unified Blue Domain Cards
        * ----------------------------------------------------------------- */}
       <Section spacing="default">
         <Container size="default">
           <SectionHeading
-            eyebrow="Task 2.7.D"
-            title="Card Primitives & Surface Hierarchy"
-            description="Modular card containers supporting surface elevation, subtle borders, interactive hover states, and domain tagging."
+            eyebrow="Surfaces & Hierarchy"
+            title="Card Primitives & Unified Blue Domain Cards"
+            description="Consistent Pale Blue (#F3F8FC) and Ice Blue (#E9F3FA) card treatments across all four development areas."
           />
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {/* Domain: Health */}
             <Card interactive padding="md" className="flex flex-col justify-between">
               <div>
                 <CardHeader>
                   <div className="flex justify-between items-start">
-                    <div className="p-2.5 rounded-lg bg-red-50 text-red-700">
+                    <div className="p-2.5 rounded-lg bg-ice-blue text-primary border border-light-blue">
                       <Activity className="h-5 w-5" />
                     </div>
                     <Badge variant="primary">Health</Badge>
@@ -484,16 +487,15 @@ export default function DesignSystemPreviewPage() {
                 </CardContent>
               </div>
               <CardFooter>
-                <span className="text-xs font-semibold text-primary">Explore Domain &rarr;</span>
+                <span className="text-xs font-semibold text-dark-blue">Explore Domain &rarr;</span>
               </CardFooter>
             </Card>
 
-            {/* Domain: Education */}
             <Card interactive padding="md" className="flex flex-col justify-between">
               <div>
                 <CardHeader>
                   <div className="flex justify-between items-start">
-                    <div className="p-2.5 rounded-lg bg-blue-50 text-blue-700">
+                    <div className="p-2.5 rounded-lg bg-ice-blue text-dark-blue border border-light-blue">
                       <BookOpen className="h-5 w-5" />
                     </div>
                     <Badge variant="secondary">Education</Badge>
@@ -510,19 +512,18 @@ export default function DesignSystemPreviewPage() {
                 </CardContent>
               </div>
               <CardFooter>
-                <span className="text-xs font-semibold text-secondary">Explore Domain &rarr;</span>
+                <span className="text-xs font-semibold text-dark-blue">Explore Domain &rarr;</span>
               </CardFooter>
             </Card>
 
-            {/* Domain: Environment */}
             <Card interactive padding="md" className="flex flex-col justify-between">
               <div>
                 <CardHeader>
                   <div className="flex justify-between items-start">
-                    <div className="p-2.5 rounded-lg bg-emerald-50 text-emerald-700">
+                    <div className="p-2.5 rounded-lg bg-ice-blue text-navy border border-light-blue">
                       <Trees className="h-5 w-5" />
                     </div>
-                    <Badge variant="turquoise">Environment</Badge>
+                    <Badge variant="sky">Environment</Badge>
                   </div>
                   <CardTitle as="h3" className="mt-3">Narmada Swachhata</CardTitle>
                   <CardDescription>
@@ -536,19 +537,18 @@ export default function DesignSystemPreviewPage() {
                 </CardContent>
               </div>
               <CardFooter>
-                <span className="text-xs font-semibold text-[#0E5247]">Explore Domain &rarr;</span>
+                <span className="text-xs font-semibold text-dark-blue">Explore Domain &rarr;</span>
               </CardFooter>
             </Card>
 
-            {/* Domain: Livelihood */}
             <Card interactive padding="md" className="flex flex-col justify-between">
               <div>
                 <CardHeader>
                   <div className="flex justify-between items-start">
-                    <div className="p-2.5 rounded-lg bg-amber-50 text-amber-700">
+                    <div className="p-2.5 rounded-lg bg-ice-blue text-primary border border-light-blue">
                       <Sprout className="h-5 w-5" />
                     </div>
-                    <Badge variant="accent">Livelihood</Badge>
+                    <Badge variant="light">Livelihood</Badge>
                   </div>
                   <CardTitle as="h3" className="mt-3">Maikal Mushroom</CardTitle>
                   <CardDescription>
@@ -562,7 +562,7 @@ export default function DesignSystemPreviewPage() {
                 </CardContent>
               </div>
               <CardFooter>
-                <span className="text-xs font-semibold text-[#944600]">Explore Domain &rarr;</span>
+                <span className="text-xs font-semibold text-dark-blue">Explore Domain &rarr;</span>
               </CardFooter>
             </Card>
           </div>
@@ -570,7 +570,7 @@ export default function DesignSystemPreviewPage() {
       </Section>
 
       {/* -----------------------------------------------------------------
-       * 6. Section Heading Alignments & Inverted Styles
+       * 6. Inverted Brand Banner (Deep Navy #173D5C)
        * ----------------------------------------------------------------- */}
       <Section spacing="default" background="brand">
         <Container size="default">
@@ -579,11 +579,11 @@ export default function DesignSystemPreviewPage() {
             invert
             eyebrow="Inverted Heading Variant"
             title="Institutional Credibility & Public Trust"
-            description="This demonstrated heading illustrates the SectionHeading component with center alignment and inverted color tokens for rich brand backgrounds."
+            description="Deep Navy Blue (#173D5C) anchors institutional banners and the global footer, achieving 11.30:1 AAA contrast with white text."
           />
           <div className="flex justify-center gap-4 mt-6">
-            <Button variant="accent">Join As Volunteer</Button>
-            <Button variant="outline" className="text-white border-white hover:bg-white/10">
+            <Button variant="primary" className="border border-light-blue/50">Join As Volunteer</Button>
+            <Button variant="outline" className="text-white border-light-blue/70 hover:bg-white/10">
               Read Governance Report
             </Button>
           </div>
@@ -596,34 +596,34 @@ export default function DesignSystemPreviewPage() {
       <Section spacing="default">
         <Container size="default">
           <SectionHeading
-            eyebrow="Task 2.5 & 2.6"
+            eyebrow="Layout Standards"
             title="Container Width Standards"
             description="Controlled horizontal constraints to ensure optimal typographic measure and reading comfort across desktop, tablet, and mobile screens."
           />
 
           <div className="space-y-4">
-            <div className="p-4 rounded-lg bg-surface border border-border text-xs font-mono">
+            <div className="p-4 rounded-lg bg-pale-blue border border-border text-xs font-mono">
               <div className="flex justify-between items-center mb-1">
-                <strong>Container size=&quot;narrow&quot; (max-w-4xl / 896px)</strong>
+                <strong className="text-navy">Container size=&quot;narrow&quot; (max-w-4xl / 896px)</strong>
                 <span className="text-muted-foreground">Reading flow, policy texts, single-column narratives</span>
               </div>
-              <div className="w-full bg-primary/20 h-4 rounded"></div>
+              <div className="w-full bg-primary/30 h-4 rounded"></div>
             </div>
 
-            <div className="p-4 rounded-lg bg-surface border border-border text-xs font-mono">
+            <div className="p-4 rounded-lg bg-pale-blue border border-border text-xs font-mono">
               <div className="flex justify-between items-center mb-1">
-                <strong>Container size=&quot;default&quot; (max-w-6xl / 1152px)</strong>
+                <strong className="text-navy">Container size=&quot;default&quot; (max-w-6xl / 1152px)</strong>
                 <span className="text-muted-foreground">Standard content sections, feature grids, cards</span>
               </div>
-              <div className="w-full bg-secondary/20 h-4 rounded"></div>
+              <div className="w-full bg-dark-blue/30 h-4 rounded"></div>
             </div>
 
-            <div className="p-4 rounded-lg bg-surface border border-border text-xs font-mono">
+            <div className="p-4 rounded-lg bg-pale-blue border border-border text-xs font-mono">
               <div className="flex justify-between items-center mb-1">
-                <strong>Container size=&quot;wide&quot; (max-w-7xl / 1280px)</strong>
+                <strong className="text-navy">Container size=&quot;wide&quot; (max-w-7xl / 1280px)</strong>
                 <span className="text-muted-foreground">Header navigation, multi-column footers, full image galleries</span>
               </div>
-              <div className="w-full bg-accent/20 h-4 rounded"></div>
+              <div className="w-full bg-sky/50 h-4 rounded"></div>
             </div>
           </div>
         </Container>

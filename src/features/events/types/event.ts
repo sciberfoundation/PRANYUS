@@ -33,7 +33,7 @@ export interface EventCategory {
   shortDescription: string;
   introduction: string;
   sourceNote: string;
-  accent: "primary" | "secondary" | "turquoise";
+  accent: "primary" | "navy" | "sky";
 }
 
 export interface EventRecord {

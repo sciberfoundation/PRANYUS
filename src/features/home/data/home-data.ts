@@ -128,7 +128,7 @@ export const programsData: ProgramItem[] = [
       href: "/projects/environment",
     },
     statsHighlight: "Municipal administration now undertakes ghat cleaning",
-    accentColor: "turquoise",
+    accentColor: "sky",
   },
   {
     id: "livelihood",
@@ -149,7 +149,7 @@ export const programsData: ProgramItem[] = [
       href: "/projects/livelihood",
     },
     statsHighlight: "800-bed mushroom production & Tribal Affairs recognition",
-    accentColor: "accent",
+    accentColor: "light",
   },
 ];
 

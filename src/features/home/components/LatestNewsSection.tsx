@@ -28,7 +28,7 @@ export const LatestNewsSection: React.FC = () => {
           </Link>
         </div>
 
-        <p className="rounded-xl border border-border bg-surface p-6 text-muted-foreground">
+        <p className="rounded-xl border border-border bg-white p-6 text-muted-foreground">
           Specific event records have not been published yet. The Events page lists the categories currently named in the source material.
         </p>
       </Container>

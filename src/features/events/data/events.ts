@@ -15,7 +15,7 @@ export const eventCategories: EventCategory[] = [
     shortDescription: "A category named in PRANYUS’s Events outline.",
     introduction: "Youth Festivals is listed as an event category in the project document. No specific festival record is included in the available material.",
     sourceNote: "The Events page of Website Main.pdf lists Youth Festivals but does not provide festival names, dates, venues, or event reports.",
-    accent: "secondary",
+    accent: "navy",
   },
   {
     slug: "workshops",
@@ -23,7 +23,7 @@ export const eventCategories: EventCategory[] = [
     shortDescription: "A category named in PRANYUS’s Events outline.",
     introduction: "Workshops is listed as an event category in the project document. Program descriptions elsewhere refer to workshops as an activity format, but do not identify specific workshop events with dates and locations.",
     sourceNote: "The Events page of Website Main.pdf lists Workshops but does not provide named event records, dates, venues, or event reports.",
-    accent: "turquoise",
+    accent: "sky",
   },
 ];
 

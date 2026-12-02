@@ -17,13 +17,13 @@ const variantStyles: Record<ButtonVariant, string> = {
   primary:
     "bg-primary text-primary-foreground hover:bg-primary-hover active:bg-primary-active shadow-sm focus-visible:ring-primary",
   secondary:
-    "bg-secondary text-secondary-foreground hover:bg-secondary-hover active:bg-secondary-active shadow-sm focus-visible:ring-secondary",
+    "bg-pale-blue text-navy border border-sky hover:bg-ice-blue hover:border-dark-blue active:bg-light-blue/70 shadow-xs focus-visible:ring-primary",
   accent:
-    "bg-accent text-accent-foreground hover:bg-accent-hover active:bg-accent-active shadow-sm font-semibold focus-visible:ring-accent",
+    "bg-sky text-sky-foreground hover:bg-light-blue active:bg-primary active:text-white shadow-sm font-semibold focus-visible:ring-primary",
   outline:
-    "border border-primary text-primary bg-transparent hover:bg-primary/10 active:bg-primary/15 focus-visible:ring-primary",
+    "border border-primary text-dark-blue bg-transparent hover:bg-ice-blue active:bg-light-blue/50 focus-visible:ring-primary",
   ghost:
-    "text-foreground bg-transparent hover:bg-muted active:bg-muted/80 focus-visible:ring-primary",
+    "text-navy bg-transparent hover:bg-ice-blue active:bg-light-blue/60 focus-visible:ring-primary",
   destructive:
     "bg-destructive text-destructive-foreground hover:bg-destructive-hover shadow-sm focus-visible:ring-destructive",
 };
@@ -88,4 +88,3 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
 );
 
 Button.displayName = "Button";
-

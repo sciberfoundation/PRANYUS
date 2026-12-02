@@ -36,11 +36,11 @@ export const ImpactSection: React.FC = () => {
             <Card
               key={metric.id}
               padding="md"
-              className="bg-surface border border-border shadow-xs hover:shadow-card-hover transition-shadow flex flex-col justify-between"
+              className="bg-white border border-border shadow-xs hover:shadow-card-hover transition-shadow flex flex-col justify-between"
             >
               <div>
                 <div className="flex items-center justify-between mb-2">
-                  <span className="text-xs font-bold uppercase tracking-wider text-primary">
+                  <span className="text-xs font-bold uppercase tracking-wider text-dark-blue">
                     {metric.category}
                   </span>
                   <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-muted-foreground">
@@ -49,11 +49,11 @@ export const ImpactSection: React.FC = () => {
                 </div>
 
                 {/* Metric Display */}
-                <div className="text-3xl sm:text-4xl font-extrabold text-foreground tracking-tight my-2">
+                <div className="text-3xl sm:text-4xl font-extrabold text-navy tracking-tight my-2">
                   {metric.metricNumber}
                 </div>
 
-                <h3 className="text-sm sm:text-base font-bold text-foreground">
+                <h3 className="text-sm sm:text-base font-bold text-navy">
                   {metric.label}
                 </h3>
                 {metric.hindiLabel && (
@@ -63,7 +63,7 @@ export const ImpactSection: React.FC = () => {
                 )}
               </div>
 
-              <div className="mt-4 pt-3 border-t border-border/60">
+              <div className="mt-4 pt-3 border-t border-border">
                 <p className="text-xs text-muted-foreground leading-snug">
                   {metric.detail}
                 </p>
@@ -73,11 +73,10 @@ export const ImpactSection: React.FC = () => {
         </div>
 
         {/* Verification Transparency Note */}
-        <div className="mt-8 p-4 rounded-xl bg-surface border border-border text-center text-xs text-muted-foreground max-w-2xl mx-auto">
-          <strong className="text-foreground">Source note:</strong> Figures are reproduced as stated in <em>Website Main.pdf</em>; the document does not provide reporting cutoffs. Conflicting patient-support totals are omitted.
+        <div className="mt-8 p-4 rounded-xl bg-white border border-border text-center text-xs text-muted-foreground max-w-2xl mx-auto">
+          <strong className="text-navy">Source note:</strong> Figures are reproduced as stated in <em>Website Main.pdf</em>; the document does not provide reporting cutoffs. Conflicting patient-support totals are omitted.
         </div>
       </Container>
     </Section>
   );
 };
-

@@ -19,12 +19,12 @@ const spacingClasses: Record<SectionSpacing, string> = {
 };
 
 const backgroundClasses: Record<SectionBackground, string> = {
-  default: "bg-background text-foreground",
-  surface: "bg-surface text-foreground",
-  subtle: "bg-surface-subtle text-foreground border-y border-border",
-  brand: "bg-primary text-primary-foreground",
-  secondary: "bg-secondary text-secondary-foreground",
-  dark: "bg-[#1A261E] text-white",
+  default: "bg-section text-foreground",
+  surface: "bg-surface-muted text-foreground",
+  subtle: "bg-section-alt text-foreground border-y border-border",
+  brand: "bg-navy text-white",
+  secondary: "bg-dark-blue text-white",
+  dark: "bg-navy text-white",
 };
 
 export const Section: React.FC<SectionProps> = ({
@@ -44,4 +44,3 @@ export const Section: React.FC<SectionProps> = ({
     </Component>
   );
 };
-

@@ -7,33 +7,44 @@
   --color-primary-active: var(--primary-active);
   --color-primary-foreground: var(--primary-foreground);
 
+  --color-navy: var(--navy);
+  --color-navy-foreground: var(--navy-foreground);
+  --color-dark-blue: var(--dark-blue);
+  --color-navigation-accent: var(--navigation-accent);
+
   --color-secondary: var(--secondary);
   --color-secondary-hover: var(--secondary-hover);
   --color-secondary-active: var(--secondary-active);
   --color-secondary-foreground: var(--secondary-foreground);
 
-  --color-accent: var(--accent-saffron);
-  --color-accent-hover: var(--accent-saffron-hover);
-  --color-accent-active: var(--accent-saffron-active);
-  --color-accent-foreground: var(--accent-saffron-foreground);
+  --color-sky: var(--sky);
+  --color-sky-foreground: var(--sky-foreground);
+  --color-light-blue: var(--light-blue);
+  --color-ice-blue: var(--ice-blue);
+  --color-pale-blue: var(--pale-blue);
 
-  --color-accent-turquoise: var(--accent-turquoise);
-  --color-accent-turquoise-hover: var(--accent-turquoise-hover);
-  --color-accent-turquoise-active: var(--accent-turquoise-active);
-  --color-accent-turquoise-foreground: var(--accent-turquoise-foreground);
+  --color-section: var(--section);
+  --color-section-alt: var(--section-alt);
 
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-text: var(--text);
+  --color-text-secondary: var(--text-secondary);
 
   --color-surface: var(--surface);
   --color-surface-elevated: var(--surface-elevated);
+  --color-surface-card: var(--surface-card);
   --color-surface-subtle: var(--surface-subtle);
+  --color-surface-muted: var(--surface-muted);
 
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
 
   --color-border: var(--border);
   --color-border-strong: var(--border-strong);
+
+  --color-footer: var(--footer);
+  --color-footer-foreground: var(--footer-foreground);
 
   --color-success: var(--success);
   --color-success-foreground: var(--success-foreground);
@@ -49,13 +60,22 @@
   --font-hindi: var(--font-hindi), "Noto Sans Devanagari", sans-serif;
 }
 
-body {
-  background-color: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+@layer base {
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    color: var(--navy);
+  }
 }
 
 /* Specialized class for Devanagari text to ensure adequate ascender/descender clearance */

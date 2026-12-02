@@ -94,14 +94,14 @@ export const NavigationDropdown: React.FC<NavigationDropdownProps> = ({
         onClick={toggleMenu}
         className={`inline-flex items-center gap-1.5 px-3 py-2 text-sm font-medium rounded-md transition-colors select-none ${
           isActive
-            ? "text-primary font-semibold"
-            : "text-foreground/90 hover:text-primary hover:bg-muted/50"
+            ? "text-dark-blue bg-ice-blue font-semibold"
+            : "text-foreground hover:text-dark-blue hover:bg-ice-blue/70"
         } focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2`}
       >
         <span>{item.title}</span>
         <ChevronDown
-          className={`h-4 w-4 transition-transform duration-200 text-muted-foreground ${
-            isOpen ? "rotate-180 text-primary" : ""
+          className={`h-4 w-4 transition-transform duration-200 ${
+            isOpen ? "rotate-180 text-dark-blue" : "text-muted-foreground"
           }`}
           aria-hidden="true"
         />
@@ -115,7 +115,7 @@ export const NavigationDropdown: React.FC<NavigationDropdownProps> = ({
           aria-labelledby={`${dropdownId}-trigger`}
           className="absolute left-0 top-full z-50 w-72 pt-2 sm:w-80 animate-in fade-in-0 zoom-in-95 duration-150"
         >
-          <div className="max-h-[calc(100dvh-6rem)] overflow-y-auto rounded-xl border border-border bg-surface p-2 shadow-card-hover backdrop-blur-md">
+          <div className="max-h-[calc(100dvh-6rem)] overflow-y-auto rounded-xl border border-border bg-white p-2 shadow-card-hover backdrop-blur-md">
             {item.children?.map((subItem) => {
               const isSubActive = pathname === subItem.href;
               return (
@@ -125,16 +125,16 @@ export const NavigationDropdown: React.FC<NavigationDropdownProps> = ({
                   onClick={() => closeMenu(true)}
                   className={`group flex flex-col p-3 rounded-lg transition-colors ${
                     isSubActive
-                      ? "bg-primary/10 text-primary"
-                      : "hover:bg-muted/70 text-foreground"
+                      ? "bg-ice-blue text-dark-blue"
+                      : "hover:bg-pale-blue text-foreground"
                   } focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary`}
                 >
                   <div className="flex items-center justify-between gap-2">
-                    <span className="text-sm font-semibold group-hover:text-primary transition-colors">
+                    <span className="text-sm font-semibold group-hover:text-dark-blue transition-colors">
                       {subItem.title}
                     </span>
                     {subItem.badge && (
-                      <span className="text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-primary/10 text-primary border border-primary/20">
+                      <span className="text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-ice-blue text-dark-blue border border-light-blue">
                         {subItem.badge}
                       </span>
                     )}

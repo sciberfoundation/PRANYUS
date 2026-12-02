@@ -8,7 +8,7 @@ import { heroData } from "../data/home-data";
 
 export const HeroSection: React.FC = () => {
   return (
-    <section className="relative w-full overflow-hidden bg-gradient-to-b from-[#1C4729] via-[#245B35] to-[#15371F] text-white py-14 sm:py-24 lg:py-32 min-h-[560px] flex items-center">
+    <section className="relative w-full overflow-hidden bg-gradient-to-b from-[#173D5C] via-[#173D5C] to-[#24649D] text-white py-14 sm:py-24 lg:py-32 min-h-[560px] flex items-center">
       {/* Background Video (Muted, Loop, PlaysInline) with Poster Fallback */}
       {heroData.videoSrc ? (
         <div className="absolute inset-0 w-full h-full overflow-hidden">
@@ -23,8 +23,8 @@ export const HeroSection: React.FC = () => {
           >
             <source src={heroData.videoSrc} type="video/mp4" />
           </video>
-          {/* Subtle Dark / Forest Green Overlay for Maximum Contrast */}
-          <div className="absolute inset-0 bg-gradient-to-b from-[#1C4729]/80 via-[#245B35]/85 to-[#15371F]/95 backdrop-blur-[1px]" />
+          {/* Deep Navy to Dark Blue Overlay for WCAG AAA Text Contrast */}
+          <div className="absolute inset-0 bg-gradient-to-b from-[#173D5C]/85 via-[#173D5C]/85 to-[#24649D]/95 backdrop-blur-[1px]" />
         </div>
       ) : (
         /* River Wave SVG Pattern Fallback */
@@ -48,13 +48,13 @@ export const HeroSection: React.FC = () => {
         </div>
       )}
 
-      {/* Ambient Radial Gradient Accent */}
-      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-72 sm:w-96 h-72 sm:h-96 bg-accent-turquoise/20 rounded-full blur-3xl pointer-events-none" />
+      {/* Ambient Sky Blue Radial Accent */}
+      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-72 sm:w-96 h-72 sm:h-96 bg-sky/20 rounded-full blur-3xl pointer-events-none" />
 
       <Container size="default" className="relative z-10 text-center px-4 sm:px-6">
         {/* Emblem & Founding Tagline */}
-        <div className="inline-flex items-center gap-2 px-3 py-1 sm:px-4 sm:py-1.5 rounded-full bg-white/10 border border-white/20 backdrop-blur-md mb-6 sm:mb-8 max-w-full">
-          <div className="relative h-5 w-5 sm:h-6 sm:w-6 rounded-full overflow-hidden shrink-0 border border-white/40">
+        <div className="inline-flex items-center gap-2 px-3 py-1 sm:px-4 sm:py-1.5 rounded-full bg-white/10 border border-light-blue/30 backdrop-blur-md mb-6 sm:mb-8 max-w-full">
+          <div className="relative h-5 w-5 sm:h-6 sm:w-6 rounded-full overflow-hidden shrink-0 border border-light-blue/60 bg-white">
             <Image
               src="/images/logo/pranyus-logo.jpg"
               alt="PRANYUS Emblem"
@@ -74,12 +74,12 @@ export const HeroSection: React.FC = () => {
         </h1>
 
         {/* Hindi Subtitle */}
-        <p className="mt-2.5 sm:mt-3 text-lg sm:text-2xl font-bold text-accent font-hindi">
+        <p className="mt-2.5 sm:mt-3 text-lg sm:text-2xl font-bold text-light-blue font-hindi">
           {heroData.hindiTitle}
         </p>
 
         {/* Supporting Narrative */}
-        <p className="mt-4 sm:mt-6 text-sm sm:text-lg lg:text-xl text-white/85 leading-relaxed max-w-2xl mx-auto">
+        <p className="mt-4 sm:mt-6 text-sm sm:text-lg lg:text-xl text-ice-blue/90 leading-relaxed max-w-2xl mx-auto">
           {heroData.description}
         </p>
 
@@ -87,11 +87,11 @@ export const HeroSection: React.FC = () => {
         <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 max-w-md mx-auto w-full">
           <Link href={heroData.primaryCta.href} className="w-full sm:w-auto">
             <Button
-              variant="accent"
+              variant="primary"
               size="lg"
               fullWidth
               rightIcon={<ArrowRight className="h-4 w-4 shrink-0" />}
-              className="font-bold text-foreground shadow-lg hover:shadow-xl text-sm sm:text-base py-3 sm:py-3.5"
+              className="font-bold border border-light-blue/50 shadow-lg hover:shadow-xl text-sm sm:text-base py-3 sm:py-3.5"
             >
               {heroData.primaryCta.label}
             </Button>
@@ -102,7 +102,7 @@ export const HeroSection: React.FC = () => {
               size="lg"
               fullWidth
               leftIcon={<Heart className="h-4 w-4 shrink-0 fill-current" />}
-              className="border-white/40 text-white hover:bg-white/10 active:bg-white/20 font-semibold text-sm sm:text-base py-3 sm:py-3.5"
+              className="border-light-blue/70 text-white hover:bg-white/10 active:bg-white/20 font-semibold text-sm sm:text-base py-3 sm:py-3.5"
             >
               {heroData.secondaryCta.label}
             </Button>
@@ -112,20 +112,20 @@ export const HeroSection: React.FC = () => {
         {/* Four Pillars Quick Bar */}
         <div className="mt-12 sm:mt-16 pt-6 sm:pt-8 border-t border-white/15 grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 text-center">
           <div className="space-y-0.5 sm:space-y-1">
-            <span className="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-accent">01. Health</span>
-            <p className="text-[11px] sm:text-xs text-white/80">Nirog Naari &amp; Blood Care</p>
+            <span className="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-light-blue">01. Health</span>
+            <p className="text-[11px] sm:text-xs text-ice-blue/85">Nirog Naari &amp; Blood Care</p>
           </div>
           <div className="space-y-0.5 sm:space-y-1">
-            <span className="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-accent">02. Education</span>
-            <p className="text-[11px] sm:text-xs text-white/80">Vivekananda Coaching</p>
+            <span className="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-light-blue">02. Education</span>
+            <p className="text-[11px] sm:text-xs text-ice-blue/85">Vivekananda Coaching</p>
           </div>
           <div className="space-y-0.5 sm:space-y-1">
-            <span className="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-accent">03. Environment</span>
-            <p className="text-[11px] sm:text-xs text-white/80">Narmada Swachhata</p>
+            <span className="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-light-blue">03. Environment</span>
+            <p className="text-[11px] sm:text-xs text-ice-blue/85">Narmada Swachhata</p>
           </div>
           <div className="space-y-0.5 sm:space-y-1">
-            <span className="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-accent">04. Livelihood</span>
-            <p className="text-[11px] sm:text-xs text-white/80">Mushroom &amp; Gond Art</p>
+            <span className="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-light-blue">04. Livelihood</span>
+            <p className="text-[11px] sm:text-xs text-ice-blue/85">Mushroom &amp; Gond Art</p>
           </div>
         </div>
       </Container>

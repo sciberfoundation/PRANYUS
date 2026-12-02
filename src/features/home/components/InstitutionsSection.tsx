@@ -21,18 +21,18 @@ export const InstitutionsSection: React.FC = () => {
         />
 
         {/* Feature Banner Layout */}
-        <div className="rounded-2xl border border-border bg-gradient-to-br from-surface via-surface to-surface-subtle p-6 sm:p-10 lg:p-12 shadow-sm">
+        <div className="rounded-2xl border border-border bg-pale-blue p-6 sm:p-10 lg:p-12 shadow-sm">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             {/* Left Content Column */}
             <div className="lg:col-span-7 space-y-6">
               <div className="flex flex-wrap items-center gap-2.5">
-                <Badge variant="secondary">Flagship Institution</Badge>
+                <Badge variant="primary">Flagship Institution</Badge>
                 <span className="text-xs text-muted-foreground font-medium">
                   {institutionData.location}
                 </span>
               </div>
 
-              <h3 className="text-2xl sm:text-3xl font-extrabold text-foreground tracking-tight">
+              <h3 className="text-2xl sm:text-3xl font-extrabold text-navy tracking-tight">
                 Empowering Tribal Scholars Through Supportive Accommodation &amp; Character Building
               </h3>
 
@@ -43,7 +43,7 @@ export const InstitutionsSection: React.FC = () => {
               {/* Core Institutional Highlights */}
               <div className="space-y-2.5 pt-2">
                 {institutionData.highlights.map((highlight, idx) => (
-                  <div key={idx} className="flex items-start gap-2.5 text-sm text-foreground/90">
+                  <div key={idx} className="flex items-start gap-2.5 text-sm text-foreground">
                     <CheckCircle2 className="h-4 w-4 text-primary shrink-0 mt-0.5" />
                     <span>{highlight}</span>
                   </div>
@@ -63,7 +63,7 @@ export const InstitutionsSection: React.FC = () => {
                 </Link>
                 <Link href="/donate">
                   <Button
-                    variant="accent"
+                    variant="secondary"
                     size="md"
                     leftIcon={<HeartHandshake className="h-4 w-4" />}
                   >
@@ -76,22 +76,22 @@ export const InstitutionsSection: React.FC = () => {
             {/* Right Column: Facility Status & Student Achievement Spotlight */}
             <div className="lg:col-span-5 space-y-6">
               {/* Facility Construction Progress Card */}
-              <Card padding="md" className="bg-surface border border-border shadow-xs">
-                <div className="flex items-center gap-2 mb-3 text-secondary font-bold text-sm">
-                  <Building2 className="h-4 w-4" />
+              <Card padding="md" className="bg-white border border-border shadow-xs">
+                <div className="flex items-center gap-2 mb-3 text-dark-blue font-bold text-sm">
+                  <Building2 className="h-4 w-4 text-primary" />
                   <span>Facility Infrastructure Status</span>
                 </div>
 
                 <div className="space-y-4">
                   {institutionData.facilityPhases.map((phase, idx) => (
-                    <div key={idx} className="border-l-2 border-primary/40 pl-3 py-1">
-                      <div className="flex items-center justify-between">
-                        <span className="text-xs font-bold text-foreground">{phase.phase}</span>
+                    <div key={idx} className="border-l-2 border-primary/50 pl-3 py-1">
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="text-xs font-bold text-navy">{phase.phase}</span>
                         <span
                           className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${
                             phase.status === "Active"
-                              ? "bg-primary/10 text-primary border border-primary/20"
-                              : "bg-accent/15 text-[#944600] border border-accent/30"
+                              ? "bg-ice-blue text-dark-blue border border-light-blue"
+                              : "bg-sky/25 text-navy border border-sky/60"
                           }`}
                         >
                           {phase.status}
@@ -106,15 +106,15 @@ export const InstitutionsSection: React.FC = () => {
               </Card>
 
               {/* Verified Student Achievement Spotlight */}
-              <Card padding="md" className="bg-primary/5 border border-primary/20 shadow-xs">
-                <div className="flex items-center gap-2 mb-2 text-primary font-bold text-xs uppercase tracking-wider">
-                  <Award className="h-4 w-4" />
+              <Card padding="md" className="bg-ice-blue border border-light-blue shadow-xs">
+                <div className="flex items-center gap-2 mb-2 text-dark-blue font-bold text-xs uppercase tracking-wider">
+                  <Award className="h-4 w-4 text-primary" />
                   <span>Verified Student Achievement</span>
                 </div>
-                <h4 className="text-sm font-bold text-foreground">
+                <h4 className="text-sm font-bold text-navy">
                   {institutionData.achievementHighlight.studentName}
                 </h4>
-                <p className="text-xs font-semibold text-primary">
+                <p className="text-xs font-semibold text-dark-blue">
                   {institutionData.achievementHighlight.achievement}
                 </p>
                 <p className="text-xs text-muted-foreground mt-2">
@@ -128,4 +128,3 @@ export const InstitutionsSection: React.FC = () => {
     </Section>
   );
 };
-

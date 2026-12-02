@@ -1,57 +1,78 @@
 /**
  * PRANYUS Design System Tokens
- * Derived from the official organizational emblem of Pranam Narmada Yuva Sangh.
- * WCAG 2.2 AA compliant tokens for brand, neutrals, semantics, and typography.
+ * Authoritative Palette: PRANYUS Website Colour Palette (PRANYUS_Blue_Colour_Palette.pdf)
+ * Dominant Primary Brand Colour: Primary Blue (#3980C2)
+ * WCAG 2.2 AA verified tokens for brand, surfaces, typography, and semantic feedback.
  */
 
 :root {
   /* -------------------------------------------------------------------------
-   * Brand Color Tokens
-   * Primary: Forest Green - environmental conservation & life
-   * Secondary: Earthy Maroon - heritage & institutional groundedness
-   * Accent Saffron: Energy, youth leadership & community service
-   * Accent Turquoise: Sacred Narmada river waters & riverfront preservation
+   * Approved Blue Brand Family
+   * Primary Blue (#3980C2): Main brand identity, primary CTAs, highlights
+   * Dark Blue (#24649D): Hover states, navigation accents, accessible text links
+   * Deep Navy Blue (#173D5C): Main headings, footer, strong dark backgrounds
+   * Medium Sky Blue (#72B7DF): Secondary buttons and icons
+   * Light Blue (#B9DDF2): Cards and decorative elements
+   * Ice Blue (#E9F3FA): Alternate section backgrounds
+   * Pale Blue (#F3F8FC): Card surfaces and subtle alternate backgrounds
    * ---------------------------------------------------------------------- */
-  --primary: #245B35;
-  --primary-hover: #1C4729;
-  --primary-active: #15371F;
+  --primary: #3980C2;
+  --primary-hover: #24649D;
+  --primary-active: #173D5C;
   --primary-foreground: #FFFFFF;
 
-  --secondary: #803838;
-  --secondary-hover: #6A2E2E;
-  --secondary-active: #542424;
+  --navy: #173D5C;
+  --navy-foreground: #FFFFFF;
+
+  --dark-blue: #24649D;
+  --navigation-accent: #24649D;
+
+  --secondary: #24649D;
+  --secondary-hover: #173D5C;
+  --secondary-active: #173D5C;
   --secondary-foreground: #FFFFFF;
 
-  --accent-saffron: #E98219;
-  --accent-saffron-hover: #D37312;
-  --accent-saffron-active: #BD640B;
-  --accent-saffron-foreground: #252525;
+  --sky: #72B7DF;
+  --sky-foreground: #173D5C;
 
-  --accent-turquoise: #35BFAF;
-  --accent-turquoise-hover: #2BA495;
-  --accent-turquoise-active: #228A7D;
-  --accent-turquoise-foreground: #0E4039;
+  --light-blue: #B9DDF2;
+  --ice-blue: #E9F3FA;
+  --pale-blue: #F3F8FC;
 
   /* -------------------------------------------------------------------------
-   * Neutral Surface Tokens
-   * Background: Warm Ivory (#FAF8F2) creates a grounded, human-centric feel
-   * Foreground: Charcoal (#252525) provides comfortable 14.4:1 contrast
+   * Approved Neutral & Surface Tokens
+   * White (#FFFFFF): Main background, header, navigation
+   * Light Grey (#F5F7FA): Neutral muted surfaces
+   * Dark Text (#263746): Body typography (12.23:1 contrast on White)
+   * Secondary Text (#526273): Descriptions, captions, metadata (6.26:1 on White)
+   * Borders (#DCE8F1): Subtle container and divider borders
    * ---------------------------------------------------------------------- */
-  --background: #FAF8F2;
-  --foreground: #252525;
+  --background: #FFFFFF;
+  --foreground: #263746;
+
+  --section: #FFFFFF;
+  --section-alt: #E9F3FA;
 
   --surface: #FFFFFF;
   --surface-elevated: #FFFFFF;
-  --surface-subtle: #F4F0E6;
+  --surface-card: #F3F8FC;
+  --surface-subtle: #E9F3FA;
+  --surface-muted: #F5F7FA;
 
-  --muted: #EFEBE0;
-  --muted-foreground: #5C5850;
+  --text: #263746;
+  --text-secondary: #526273;
 
-  --border: #E2DDD2;
-  --border-strong: #C4BDAE;
+  --muted: #F5F7FA;
+  --muted-foreground: #526273;
+
+  --border: #DCE8F1;
+  --border-strong: #B9DDF2;
+
+  --footer: #173D5C;
+  --footer-foreground: #FFFFFF;
 
   /* -------------------------------------------------------------------------
-   * Semantic Feedback Tokens
+   * Semantic Feedback Tokens (Functional status only, not brand decoration)
    * ---------------------------------------------------------------------- */
   --success: #1E7E34;
   --success-foreground: #FFFFFF;
@@ -63,12 +84,11 @@
   --destructive-hover: #981F18;
   --destructive-foreground: #FFFFFF;
 
-  --info: #1976D2;
+  --info: #24649D;
   --info-foreground: #FFFFFF;
 
   /* -------------------------------------------------------------------------
-   * Radii & Shadows
-   * Subtle, clean radii that preserve an institutional rather than toy aesthetic
+   * Radii & Shadows (Navy-tinted elevation)
    * ---------------------------------------------------------------------- */
   --radius-sm: 0.25rem;
   --radius-md: 0.5rem;
@@ -76,8 +96,7 @@
   --radius-xl: 1rem;
   --radius-full: 9999px;
 
-  --shadow-subtle: 0 1px 3px 0 rgba(37, 37, 37, 0.05), 0 1px 2px -1px rgba(37, 37, 37, 0.05);
-  --shadow-card: 0 4px 6px -1px rgba(37, 37, 37, 0.07), 0 2px 4px -2px rgba(37, 37, 37, 0.07);
-  --shadow-card-hover: 0 10px 15px -3px rgba(37, 37, 37, 0.1), 0 4px 6px -4px rgba(37, 37, 37, 0.08);
+  --shadow-subtle: 0 1px 3px 0 rgba(23, 61, 92, 0.06), 0 1px 2px -1px rgba(23, 61, 92, 0.05);
+  --shadow-card: 0 4px 6px -1px rgba(23, 61, 92, 0.08), 0 2px 4px -2px rgba(23, 61, 92, 0.06);
+  --shadow-card-hover: 0 10px 15px -3px rgba(23, 61, 92, 0.12), 0 4px 6px -4px rgba(23, 61, 92, 0.08);
 }
-

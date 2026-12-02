@@ -12,8 +12,8 @@ export function ImpactHero({ title = "Our Impact", intro, parent }: { title?: st
             {title === "Our Impact" ? <li aria-current="page">Impact</li> : <><li><Link href="/impact" className="underline-offset-4 hover:underline">Impact</Link></li><li aria-hidden="true">/</li>{parent && <><li><Link href={parent.href} className="underline-offset-4 hover:underline">{parent.title}</Link></li><li aria-hidden="true">/</li></>}<li aria-current="page">{title}</li></>}
           </ol>
         </nav>
-        <p className="text-sm font-bold uppercase tracking-[0.16em] text-primary">Pranam Narmada Yuva Sangh</p>
-        <h1 className="mt-3 max-w-4xl text-3xl font-extrabold tracking-tight sm:text-4xl lg:text-5xl">{title}</h1>
+        <p className="text-sm font-bold uppercase tracking-[0.16em] text-dark-blue">Pranam Narmada Yuva Sangh</p>
+        <h1 className="mt-3 max-w-4xl text-3xl font-extrabold tracking-tight text-navy sm:text-4xl lg:text-5xl">{title}</h1>
         <p className="mt-5 max-w-3xl text-lg leading-relaxed text-muted-foreground">{intro}</p>
       </Container>
     </section>

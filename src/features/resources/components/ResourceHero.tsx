@@ -8,8 +8,8 @@ export function ResourceHero({ title, intro, category }: { title: string; intro:
       <li><Link href="/" className="hover:underline">Home</Link></li><li aria-hidden="true">/</li>
       {category ? <><li><Link href="/resources" className="hover:underline">Resources</Link></li><li aria-hidden="true">/</li><li aria-current="page">{category.title}</li></> : <li aria-current="page">Resources</li>}
     </ol></nav>
-    <p className="text-sm font-bold uppercase tracking-[0.16em] text-primary">Pranam Narmada Yuva Sangh</p>
-    <h1 className="mt-3 max-w-4xl text-3xl font-extrabold tracking-tight sm:text-4xl lg:text-5xl">{title}</h1>
+    <p className="text-sm font-bold uppercase tracking-[0.16em] text-dark-blue">Pranam Narmada Yuva Sangh</p>
+    <h1 className="mt-3 max-w-4xl text-3xl font-extrabold tracking-tight text-navy sm:text-4xl lg:text-5xl">{title}</h1>
     <p className="mt-5 max-w-3xl text-lg leading-relaxed text-muted-foreground">{intro}</p>
   </Container></section>;
 }

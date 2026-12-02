@@ -6,7 +6,7 @@ export interface ProgramCategory {
   name: string;
   kicker: string;
   description: string;
-  accent: "primary" | "secondary" | "turquoise" | "saffron";
+  accent: "primary" | "navy" | "dark" | "sky";
 }
 
 export interface Program {

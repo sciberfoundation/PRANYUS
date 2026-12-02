@@ -7,7 +7,7 @@ export interface SectionHeadingProps extends React.HTMLAttributes<HTMLDivElement
   title: string;
   description?: string;
   align?: HeadingAlignment;
-  invert?: boolean; // For dark or brand-colored sections
+  invert?: boolean; // For Deep Navy / Dark Blue brand sections
   className?: string;
   headingTag?: "h1" | "h2" | "h3";
 }
@@ -51,8 +51,8 @@ export const SectionHeading: React.FC<SectionHeadingProps> = ({
         <span
           className={`text-xs font-bold tracking-widest uppercase px-3 py-1 rounded-full w-fit ${
             invert
-              ? "bg-white/15 text-white border border-white/20"
-              : "bg-primary/10 text-primary border border-primary/20"
+              ? "bg-white/15 text-white border border-light-blue/40"
+              : "bg-ice-blue text-dark-blue border border-light-blue"
           }`}
         >
           {eyebrow}
@@ -61,7 +61,7 @@ export const SectionHeading: React.FC<SectionHeadingProps> = ({
 
       <HeadingComponent
         className={`text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight ${
-          invert ? "text-white" : "text-foreground"
+          invert ? "text-white" : "text-navy"
         }`}
       >
         {title}
@@ -70,7 +70,7 @@ export const SectionHeading: React.FC<SectionHeadingProps> = ({
       {description && (
         <p
           className={`text-base sm:text-lg leading-relaxed ${currentAlign.maxW} ${
-            invert ? "text-white/80" : "text-muted-foreground"
+            invert ? "text-ice-blue/90" : "text-muted-foreground"
           }`}
         >
           {description}
@@ -79,4 +79,3 @@ export const SectionHeading: React.FC<SectionHeadingProps> = ({
     </div>
   );
 };
-
