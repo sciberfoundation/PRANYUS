@@ -32,7 +32,7 @@ export function ProgramImpact() {
 function programLabel(slug: string) {
   const labels: Record<string, string> = {
     "nirog-nari": "Nirog Naari", "sickle-cell-awareness": "Sickle Cell Awareness", "snake-bite-awareness": "Snakebite Awareness", "blood-donation": "Blood Donation",
-    "swami-vivekanand-coaching": "Coaching", "career-counselling": "Career Counselling", mentorship: "Mentorship",
+    "swami-vivekanand-coaching": "Coaching", "career-counselling": "Career Counselling",
     "narmada-swacchata": "Narmada Swachhata", plantation: "Plantation", "forest-fire-awareness": "Forest Fire Awareness", "narmada-samvaad": "Narmada Samvaad",
     "sustainable-agriculture": "Sustainable Agriculture", "mushroom-farming": "Mushroom Farming", vermicompost: "Vermicompost", "tribal-art-promotion": "Tribal Art Promotion",
   };

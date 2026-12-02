@@ -1,13 +1,15 @@
 import type React from "react";
 import Link from "next/link";
+import { Award, Building2, CheckCircle2, GraduationCap, MapPin } from "lucide-react";
 import { Container, Section } from "@/components/ui";
 import { institutionData } from "../data/institution-data";
 
-function InstitutionSection({ title, children, id }: { title: string; children: React.ReactNode; id?: string }) {
+function InstitutionSection({ title, subtitle, children, id }: { title: string; subtitle?: string; children: React.ReactNode; id?: string }) {
   return (
     <section id={id} className="scroll-mt-24">
+      {subtitle && <p className="text-xs font-bold uppercase tracking-widest text-dark-blue mb-1.5">{subtitle}</p>}
       <h2 className="text-2xl font-bold tracking-tight text-navy sm:text-3xl">{title}</h2>
-      <div className="mt-5 space-y-4 leading-relaxed text-muted-foreground">{children}</div>
+      <div className="mt-5 space-y-4 leading-relaxed text-foreground">{children}</div>
     </section>
   );
 }
@@ -30,81 +32,161 @@ export function InstitutionPage() {
           <h1 className="mt-3 max-w-4xl text-3xl font-extrabold tracking-tight text-navy sm:text-4xl lg:text-5xl">
             {institutionData.title}
           </h1>
-          <p className="mt-4 text-sm font-semibold text-dark-blue">{institutionData.location}</p>
-          <p className="mt-5 max-w-3xl text-lg leading-relaxed text-muted-foreground">{institutionData.introduction}</p>
+          <p className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-dark-blue">
+            <MapPin className="h-4 w-4 text-primary shrink-0" aria-hidden="true" />
+            {institutionData.location}
+          </p>
+          <p className="mt-4 max-w-3xl text-lg leading-relaxed text-muted-foreground">{institutionData.introduction}</p>
           <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-muted-foreground">
             Source: Website Main.pdf, pages {institutionData.sourcePages.join(", ")}
           </p>
         </Container>
       </section>
+
       <Section>
         <Container size="narrow" className="space-y-14">
-          <InstitutionSection title="About the Institution" id="institution-overview">
-            <p>{institutionData.introduction}</p>
-            <ul className="list-disc space-y-2 pl-6">
-              {["Education", "Self-reliance", "Social responsibility", "Service to society"].map((item) => (
-                <li key={item}>{item}</li>
+          {/* 1.1 About & Key Objectives */}
+          <InstitutionSection title="About the Institution" subtitle="1.1 Overview" id="institution-overview">
+            <div className="space-y-4">
+              {institutionData.aboutParagraphs.map((paragraph) => (
+                <p key={paragraph}>{paragraph}</p>
               ))}
-            </ul>
+            </div>
+
+            <div className="mt-6 rounded-2xl border border-border bg-pale-blue p-6">
+              <h3 className="text-lg font-bold text-navy">Key Objectives</h3>
+              <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+                {institutionData.keyObjectives.map((objective) => (
+                  <li key={objective} className="flex items-start gap-2.5 text-sm leading-relaxed text-foreground">
+                    <CheckCircle2 className="h-4 w-4 shrink-0 text-primary mt-1" aria-hidden="true" />
+                    <span>{objective}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </InstitutionSection>
-          <InstitutionSection title="Journey and Development">
+
+          {/* 1.2 Journey */}
+          <InstitutionSection title="Journey &amp; Phased Development" subtitle="1.2 Journey" id="journey">
             <div className="space-y-7">
               {institutionData.journey.map((item) => (
                 <article key={item.title} className="border-l-2 border-primary pl-5">
-                  <h3 className="text-lg font-bold text-navy">{item.title}</h3>
+                  <div className="flex items-center gap-2">
+                    <Building2 className="h-4 w-4 text-primary shrink-0" aria-hidden="true" />
+                    <h3 className="text-lg font-bold text-navy">{item.title}</h3>
+                  </div>
                   {item.paragraphs.map((paragraph) => (
-                    <p key={paragraph} className="mt-3">{paragraph}</p>
+                    <p key={paragraph} className="mt-3 text-muted-foreground">{paragraph}</p>
                   ))}
+                  {item.items?.length ? (
+                    <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+                      {item.items.map((facility) => (
+                        <li key={facility} className="flex items-center gap-2 rounded-lg border border-border bg-pale-blue px-3 py-2 text-sm text-navy font-medium">
+                          <span className="h-1.5 w-1.5 rounded-full bg-primary shrink-0" aria-hidden="true" />
+                          {facility}
+                        </li>
+                      ))}
+                    </ul>
+                  ) : null}
                 </article>
               ))}
             </div>
           </InstitutionSection>
-          <InstitutionSection title="Admissions">
-            <p>
-              The source document describes the following intended priorities and selection considerations. It does not provide current application dates, a submission process, a contact, or confirmation of present vacancies. Please confirm current admission information with PRANYUS before relying on this guidance.
-            </p>
+
+          {/* 1.3 Admissions */}
+          <InstitutionSection title="Admissions &amp; Selection Rules" subtitle="1.3 Admissions" id="admissions">
+            <p className="text-muted-foreground">{institutionData.admissionsSummary}</p>
             <div className="grid gap-6 md:grid-cols-2">
               <div className="rounded-2xl border border-border bg-pale-blue p-5">
-                <h3 className="font-bold text-navy">Intended priorities</h3>
-                <ul className="mt-4 list-disc space-y-2 pl-5">
+                <h3 className="font-bold text-navy">Priority Given To</h3>
+                <ul className="mt-4 list-disc space-y-2 pl-5 text-sm text-foreground">
                   {institutionData.admissionPriorities.map((item) => (
                     <li key={item}>{item}</li>
                   ))}
                 </ul>
               </div>
               <div className="rounded-2xl border border-border bg-pale-blue p-5">
-                <h3 className="font-bold text-navy">Selection considerations in the source</h3>
-                <ul className="mt-4 list-disc space-y-2 pl-5">
+                <h3 className="font-bold text-navy">Admission Rule (Selection Criteria)</h3>
+                <ul className="mt-4 list-disc space-y-2 pl-5 text-sm text-foreground">
                   {institutionData.admissionConsiderations.map((item) => (
                     <li key={item}>{item}</li>
                   ))}
                 </ul>
               </div>
             </div>
+            <p className="text-xs text-muted-foreground">
+              Note: The admission process aims to ensure the facility reaches students who genuinely require financial and residential support. Please confirm current dates and availability with PRANYUS directly.
+            </p>
           </InstitutionSection>
-          <InstitutionSection title="Activities">
+
+          {/* 1.4 Activities */}
+          <InstitutionSection title="Activities &amp; Student Life" subtitle="1.4 Activities" id="activities">
             <div className="grid gap-4 md:grid-cols-2">
               {institutionData.activities.map((item) => (
                 <article key={item.title} className="rounded-2xl bg-ice-blue border border-border p-5">
-                  <h3 className="font-bold text-navy">{item.title}</h3>
+                  <div className="flex items-center gap-2">
+                    <GraduationCap className="h-4 w-4 text-primary shrink-0" aria-hidden="true" />
+                    <h3 className="font-bold text-navy">{item.title}</h3>
+                  </div>
                   {item.paragraphs.map((paragraph) => (
-                    <p key={paragraph} className="mt-3">{paragraph}</p>
+                    <p key={paragraph} className="mt-3 text-sm text-muted-foreground">{paragraph}</p>
                   ))}
+                  {item.items?.length ? (
+                    <ul className="mt-3 list-disc space-y-1.5 pl-5 text-sm text-foreground">
+                      {item.items.map((point) => (
+                        <li key={point}>{point}</li>
+                      ))}
+                    </ul>
+                  ) : null}
                 </article>
               ))}
             </div>
-            <p className="text-sm">
-              Several activities in the source are described as planned, expected, or encouraged, and should not be read as confirmation that each is currently operating.
-            </p>
           </InstitutionSection>
-          <InstitutionSection title="Documented Achievement">
-            <article className="rounded-2xl border border-light-blue bg-ice-blue p-6">
-              <h3 className="font-bold text-navy">{institutionData.achievement.name}</h3>
-              <p className="mt-3">{institutionData.achievement.description}</p>
+
+          {/* 1.5 Achievements */}
+          <InstitutionSection title="Documented Achievements" subtitle="1.5 Achievements" id="achievements">
+            <article className="rounded-2xl border border-light-blue bg-ice-blue p-6 sm:p-7">
+              <div className="flex items-center gap-2 text-dark-blue font-bold text-xs uppercase tracking-wider mb-2">
+                <Award className="h-4 w-4 text-primary" aria-hidden="true" />
+                <span>Student Success Story</span>
+              </div>
+              <h3 className="text-lg font-bold text-navy">{institutionData.achievement.name}</h3>
+              <p className="mt-3 text-foreground leading-relaxed">{institutionData.achievement.description}</p>
             </article>
+          </InstitutionSection>
+
+          {/* 1.6 Testimonials, 1.7 Alumni & 1.8 Gallery */}
+          <InstitutionSection title="Testimonials, Alumni &amp; Gallery Plan" subtitle="1.6 – 1.8 Documentation" id="gallery">
+            <div className="grid gap-4 sm:grid-cols-2">
+              <div className="rounded-xl border border-dashed border-border bg-pale-blue p-5">
+                <h3 className="font-bold text-navy">1.6 Testimonials &amp; 1.7 Alumni</h3>
+                <p className="mt-2 text-sm text-muted-foreground">
+                  Dedicated sections for resident testimonials and alumni records are part of the Bhavan’s documentation framework and will be published once verified profiles are supplied.
+                </p>
+              </div>
+              <div className="rounded-xl border border-dashed border-border bg-pale-blue p-5">
+                <h3 className="font-bold text-navy">1.8 Gallery Documentation</h3>
+                <p className="mt-2 text-sm text-muted-foreground">
+                  Planned photographic documentation covers infrastructure, student life, community service, training, and milestones, with appropriate captions and student consent.
+                </p>
+              </div>
+            </div>
+            <div className="grid gap-4 sm:grid-cols-2">
+              {institutionData.galleryCategories.map((cat) => (
+                <div key={cat.title} className="rounded-xl border border-border bg-white p-5">
+                  <h4 className="font-bold text-navy text-sm">{cat.title}</h4>
+                  <ul className="mt-2.5 list-disc space-y-1 pl-5 text-xs text-muted-foreground">
+                    {cat.items.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
           </InstitutionSection>
         </Container>
       </Section>
+
       <Section background="brand">
         <Container className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
           <div>

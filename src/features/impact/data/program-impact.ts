@@ -11,7 +11,7 @@ export const programImpact: ProgramImpact[] = [
     category: "education", title: "Education", status: "published", metricIds: ["education-beneficiaries"],
     introduction: "Share Education combines coaching, career counselling, and higher education guidance for rural and tribal students.",
     outcomes: ["The source reports a total of 4,986 beneficiaries across the combined Share Education Program. It does not assign this aggregate to each individual education initiative."],
-    programSlugs: ["swami-vivekanand-coaching", "career-counselling", "mentorship"], source: "Website Main.pdf, pp. 16–18",
+    programSlugs: ["swami-vivekanand-coaching", "career-counselling"], source: "Website Main.pdf, pp. 16–18",
   },
   {
     category: "environment", title: "Environment", status: "published", metricIds: [],
