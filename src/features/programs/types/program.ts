@@ -17,6 +17,14 @@ export interface Program {
   status: ContentStatus;
   sourcePages: number[];
   overview?: string;
+  overviewParagraphs?: string[];
+  messageQuote?: { title: string; lines: string[] };
+  whatWeDoTitle?: string;
+  whatWeDo?: { title: string; description: string }[];
+  approachParagraphs?: string[];
+  impactIntro?: string;
+  visionParagraphs?: string[];
+  storySection?: { title: string; stories: { label: string; narrative: string }[] };
   objectives?: string[];
   activities?: string[];
   outcomes?: string[];

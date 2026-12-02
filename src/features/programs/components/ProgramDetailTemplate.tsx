@@ -27,7 +27,10 @@ function ProgramImpact({ program }: { program: Program }) {
   if (!program.metrics?.length && !program.outcomes?.length) return null;
   return (
     <section>
-      <h2 className="text-2xl font-bold text-navy">Impact and outcomes</h2>
+      <h2 className="text-2xl font-bold text-navy">Our Reach &amp; Impact</h2>
+      {program.impactIntro && (
+        <p className="mt-3 text-base leading-relaxed text-foreground">{program.impactIntro}</p>
+      )}
       {program.metrics?.length ? (
         <dl className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {program.metrics.map((metric) => (
@@ -167,18 +170,86 @@ export function ProgramDetailTemplate({ categorySlug, programSlug }: { categoryS
             </section>
           ) : (
             <>
-              {program.overview && (
+              {(program.overviewParagraphs?.length || program.overview) && (
                 <section>
                   <p className="text-sm font-bold uppercase tracking-widest text-dark-blue">About the program</p>
-                  <p className="mt-3 text-lg leading-relaxed text-muted-foreground">{program.overview}</p>
+                  {program.overviewParagraphs?.length ? (
+                    <div className="mt-3 space-y-4 text-lg leading-relaxed text-foreground">
+                      {program.overviewParagraphs.map((paragraph) => (
+                        <p key={paragraph}>{paragraph}</p>
+                      ))}
+                    </div>
+                  ) : (
+                    <p className="mt-3 text-lg leading-relaxed text-muted-foreground">{program.overview}</p>
+                  )}
                   <p className="mt-4 text-xs font-semibold uppercase tracking-wide text-muted-foreground">
                     Source: Website Main.pdf, pages {program.sourcePages.join(", ")}
                   </p>
                 </section>
               )}
+              {program.messageQuote && (
+                <section className="rounded-2xl border-l-4 border-primary bg-ice-blue p-6 sm:p-8">
+                  <p className="text-xs font-bold uppercase tracking-widest text-dark-blue">
+                    {program.messageQuote.title}
+                  </p>
+                  <blockquote className="mt-3 text-xl sm:text-2xl font-extrabold text-navy leading-snug">
+                    {program.messageQuote.lines.map((line) => (
+                      <span key={line} className="block">
+                        {line}
+                      </span>
+                    ))}
+                  </blockquote>
+                </section>
+              )}
+              {program.whatWeDo?.length ? (
+                <section>
+                  <h2 className="text-2xl font-bold text-navy">{program.whatWeDoTitle ?? "What We Do"}</h2>
+                  <ul className="mt-5 grid gap-4 sm:grid-cols-2">
+                    {program.whatWeDo.map((item) => (
+                      <li key={item.title} className="rounded-xl border border-border bg-pale-blue p-5">
+                        <h3 className="text-base font-bold text-navy">{item.title}</h3>
+                        <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{item.description}</p>
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              ) : null}
+              {program.approachParagraphs?.length ? (
+                <section className="rounded-2xl border border-border bg-pale-blue p-6 sm:p-8">
+                  <h2 className="text-2xl font-bold text-navy">Our Approach</h2>
+                  <div className="mt-4 space-y-4 text-base leading-relaxed text-foreground">
+                    {program.approachParagraphs.map((paragraph) => (
+                      <p key={paragraph}>{paragraph}</p>
+                    ))}
+                  </div>
+                </section>
+              ) : null}
               <ContentList title="Objectives" items={program.objectives} />
               <ContentList title="Key activities" items={program.activities} />
               <ProgramImpact program={program} />
+              {program.storySection?.stories.length ? (
+                <section className="space-y-5">
+                  <h2 className="text-2xl font-bold text-navy">{program.storySection.title}</h2>
+                  <div className="space-y-4">
+                    {program.storySection.stories.map((story) => (
+                      <article key={story.label} className="rounded-2xl border border-border bg-pale-blue p-6">
+                        <h3 className="text-lg font-bold text-navy">{story.label}</h3>
+                        <p className="mt-2.5 text-base leading-relaxed text-foreground">{story.narrative}</p>
+                      </article>
+                    ))}
+                  </div>
+                </section>
+              ) : null}
+              {program.visionParagraphs?.length ? (
+                <section className="rounded-2xl border border-light-blue bg-ice-blue p-6 sm:p-8">
+                  <h2 className="text-2xl font-bold text-navy">Our Vision Forward</h2>
+                  <div className="mt-4 space-y-4 text-base leading-relaxed text-foreground">
+                    {program.visionParagraphs.map((paragraph) => (
+                      <p key={paragraph}>{paragraph}</p>
+                    ))}
+                  </div>
+                </section>
+              ) : null}
               <ProgramPhotoGallery program={program} />
               <ProgramVideoGallery program={program} />
               <ProgramReports program={program} />
