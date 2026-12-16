@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Container, Section } from "@/components/ui";
 import { ProgramHero, ProgramStatus } from "./ProgramHero";
+import { ProgramVisualGallery } from "./ProgramVisualGallery";
 import { getCategory, getProgram, getProgramsByCategory } from "../data/program-data";
 import type { Program } from "../types/program";
 
@@ -157,6 +158,55 @@ export function ProgramDetailTemplate({ categorySlug, programSlug }: { categoryS
   return (
     <main>
       <ProgramHero title={program.title} intro={program.shortDescription} category={category} label={program.title} />
+      {program.featuredHeroImage && (
+        <section aria-label={`${program.title} featured photograph`} className="border-b border-border bg-white py-8 sm:py-10">
+          <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
+            <div className="overflow-hidden rounded-2xl border border-border bg-pale-blue shadow-sm">
+              <div className="grid items-center lg:grid-cols-12">
+                <div className="relative aspect-[3/2] w-full overflow-hidden lg:col-span-8">
+                  <img
+                    src={program.featuredHeroImage.fullSrc}
+                    srcSet={`${program.featuredHeroImage.mediumSrc} 800w, ${program.featuredHeroImage.fullSrc} ${program.featuredHeroImage.width}w`}
+                    sizes="(max-width: 1024px) 100vw, 760px"
+                    alt={program.featuredHeroImage.alt}
+                    width={program.featuredHeroImage.width}
+                    height={program.featuredHeroImage.height}
+                    loading="eager"
+                    decoding="sync"
+                    fetchPriority="high"
+                    style={
+                      program.featuredHeroImage.blurDataURL
+                        ? {
+                            backgroundImage: `url("${program.featuredHeroImage.blurDataURL}")`,
+                            backgroundSize: "cover",
+                            backgroundPosition: "center",
+                          }
+                        : undefined
+                    }
+                    className="h-full w-full object-cover"
+                  />
+                </div>
+                <div className="space-y-3 p-6 sm:p-8 lg:col-span-4">
+                  <p className="text-xs font-bold uppercase tracking-widest text-dark-blue">
+                    {program.featuredHeroMeta?.eyebrow ?? "On the Ground"}
+                  </p>
+                  <h2 className="text-2xl font-bold leading-snug text-navy">
+                    {program.featuredHeroMeta?.heading ?? program.title}
+                  </h2>
+                  <p className="text-sm leading-relaxed text-muted-foreground">
+                    {program.featuredHeroMeta?.description ?? program.shortDescription}
+                  </p>
+                  {program.featuredHeroImage.caption && (
+                    <p className="border-t border-border pt-3 text-xs leading-relaxed text-muted-foreground">
+                      {program.featuredHeroImage.caption}
+                    </p>
+                  )}
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
       <Section>
         <Container size="narrow" className="space-y-12">
           {program.status === "needs-review" ? (
@@ -249,6 +299,9 @@ export function ProgramDetailTemplate({ categorySlug, programSlug }: { categoryS
                     ))}
                   </div>
                 </section>
+              ) : null}
+              {program.galleryPhotos?.length ? (
+                <ProgramVisualGallery photos={program.galleryPhotos} programTitle={program.title} />
               ) : null}
               <ProgramPhotoGallery program={program} />
               <ProgramVideoGallery program={program} />

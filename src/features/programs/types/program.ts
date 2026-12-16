@@ -9,6 +9,21 @@ export interface ProgramCategory {
   accent: "primary" | "navy" | "dark" | "sky";
 }
 
+export interface ProgramGalleryPhoto {
+  id: string;
+  alt: string;
+  caption?: string;
+  category?: string;
+  categoryLabel?: string;
+  width: number;
+  height: number;
+  thumbSrc: string;
+  mediumSrc: string;
+  fullSrc: string;
+  blurDataURL?: string;
+  featured?: boolean;
+}
+
 export interface Program {
   slug: string;
   category: ProgramCategorySlug;
@@ -29,6 +44,9 @@ export interface Program {
   activities?: string[];
   outcomes?: string[];
   metrics?: { value: string; label: string }[];
+  featuredHeroImage?: ProgramGalleryPhoto;
+  featuredHeroMeta?: { eyebrow: string; heading: string; description: string };
+  galleryPhotos?: ProgramGalleryPhoto[];
   photos?: { src: string; alt: string; caption?: string }[];
   videos?: { title: string; src: string; poster?: string; captions?: { src: string; language: string; label: string } }[];
   reports?: { title: string; href: string; category?: string; date?: string }[];

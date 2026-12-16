@@ -1,4 +1,7 @@
 import type { Program, ProgramCategory } from "../types/program";
+import { bloodDonationGalleryPhotos, bloodDonationHeroImage } from "./blood-donation-gallery";
+import { nirogNariGalleryPhotos, nirogNariHeroImage } from "./nirog-nari-gallery";
+import { narmadaSwacchataGalleryPhotos, narmadaSwacchataHeroImage } from "./narmada-swacchata-gallery";
 
 export const programCategories: ProgramCategory[] = [
   { slug: "health", name: "Health", kicker: "Care and awareness", description: "Community-led health initiatives focused on awareness, prevention, access to information, and timely support.", accent: "primary" },
@@ -47,6 +50,13 @@ export const programs: Program[] = [
       "Nirog Naari envisions expanding its community-based centres across remote tribal villages, ensuring that every woman and girl has access to menstrual health information, hygiene resources, consultation, and care.",
       "Our goal is simple: Every woman and girl should be able to menstruate with knowledge, hygiene, freedom, and dignity without fear, shame, or discrimination.",
     ],
+    featuredHeroImage: nirogNariHeroImage,
+    featuredHeroMeta: {
+      eyebrow: "Menstrual Health & Dignity",
+      heading: "NIROG NARI – Awareness, Health & Empowerment",
+      description: "Creating awareness, encouraging conversations, and promoting better menstrual hygiene practices through education and community engagement.",
+    },
+    galleryPhotos: nirogNariGalleryPhotos,
   },
   {
     slug: "sickle-cell-awareness", category: "health", title: "Genetic Counselling and Awareness on Sickle Cell Anaemia", status: "published", sourcePages: [11, 12],
@@ -148,6 +158,13 @@ export const programs: Program[] = [
         },
       ],
     },
+    featuredHeroImage: bloodDonationHeroImage,
+    featuredHeroMeta: {
+      eyebrow: "On the Ground",
+      heading: "Every Drop Saves a Life",
+      description: "Through voluntary individual donations and community blood donation camps across Shahdol, Anuppur, and Dindori, PRANYUS and the Rakt Prerak team stand beside patients in critical need.",
+    },
+    galleryPhotos: bloodDonationGalleryPhotos,
     image: { src: "/images/programs/blood-donation-infographic.png", alt: "Blood donation programme infographic from the PRANYUS source document", kind: "infographic" },
   },
   {
@@ -244,6 +261,13 @@ export const programs: Program[] = [
         },
       ],
     },
+    featuredHeroImage: narmadaSwacchataHeroImage,
+    featuredHeroMeta: {
+      eyebrow: "River Conservation",
+      heading: "Clean Narmada, Healthy Future",
+      description: "Bringing communities together to promote river cleanliness, environmental responsibility, and sustainable practices.",
+    },
+    galleryPhotos: narmadaSwacchataGalleryPhotos,
   },
   {
     slug: "plantation", category: "environment", title: "Plantation", status: "published", sourcePages: [20, 21],
