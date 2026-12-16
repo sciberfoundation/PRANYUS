@@ -187,3 +187,12 @@ The roadmap is aligned with the primary requirements document (`Website Main.pdf
   - End-to-end user journey testing and cross-browser responsive audits.
   - Production build optimization and deployment.
   - DNS, custom domain configuration, and operations handover.
+
+---
+
+### Media & Photo Gallery Integration Update
+- Integrated responsive WebP photo galleries (`480w`, `800w`, and `full` variants with LQIP blur placeholders, featured hero banners, interactive carousels, category filters, and keyboard-accessible lightboxes) for:
+  - **Blood Donation Drive** (`/projects/health/blood-donation`) — 8 photographs
+  - **Internship Program** (`/get-involved/internship`) — 10 photographs
+  - **Mission Nirog Naari** (`/projects/health/nirog-nari`) — 18 photographs
+  - **Narmada Safai / Swachhata** (`/projects/environment/narmada-swacchata`) — 11 photographs
