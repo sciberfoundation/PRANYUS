@@ -2,6 +2,7 @@ import type { Program, ProgramCategory } from "../types/program";
 import { bloodDonationGalleryPhotos, bloodDonationHeroImage } from "./blood-donation-gallery";
 import { nirogNariGalleryPhotos, nirogNariHeroImage } from "./nirog-nari-gallery";
 import { narmadaSwacchataGalleryPhotos, narmadaSwacchataHeroImage } from "./narmada-swacchata-gallery";
+import { forestFireGalleryPhotos, forestFireHeroImage, plantationGalleryPhotos, plantationHeroImage } from "./plantation-forest-gallery";
 
 export const programCategories: ProgramCategory[] = [
   { slug: "health", name: "Health", kicker: "Care and awareness", description: "Community-led health initiatives focused on awareness, prevention, access to information, and timely support.", accent: "primary" },
@@ -311,6 +312,13 @@ export const programs: Program[] = [
       "PRANYUS envisions a clean and pollution-free Narmada, where communities, visitors, and institutions work together to protect the river and its surroundings.",
       "Because protecting the Narmada is not just an activity; it is a shared responsibility.",
     ],
+    featuredHeroImage: plantationHeroImage,
+    featuredHeroMeta: {
+      eyebrow: "Plantation Campaign",
+      heading: "Growing a Greener Future",
+      description: "Promoting environmental responsibility through plantation initiatives, sapling gifting, and community participation.",
+    },
+    galleryPhotos: plantationGalleryPhotos,
   },
   {
     slug: "forest-fire-awareness", category: "environment", title: "Forest Fire Prevention, Awareness & Quick Action", status: "published", sourcePages: [22, 23],
@@ -319,6 +327,13 @@ export const programs: Program[] = [
     objectives: ["Prevent forest fires through awareness and environmental education.", "Promote forest, wildlife, and biodiversity conservation.", "Identify local risks through traditional knowledge and community participation.", "Strengthen rapid reporting and coordination with the Forest Department."],
     activities: ["School sessions and community discussions.", "Collaboration with local knowledge holders to identify fire risks.", "Quick Action Team response to reported incidents."],
     outcomes: ["The source reports a considerable decline in forest-fire incidents in south-eastern Amarkantak over the past two years, without giving a count or measurement period."],
+    featuredHeroImage: forestFireHeroImage,
+    featuredHeroMeta: {
+      eyebrow: "Forest Conservation",
+      heading: "Protecting Our Forests, Preventing Fire",
+      description: "Community awareness, local knowledge, and coordination with the Forest Department to prevent forest fires in the Maikal region.",
+    },
+    galleryPhotos: forestFireGalleryPhotos,
   },
   {
     slug: "narmada-samvaad", category: "environment", title: "Narmada Samvaad", status: "published", sourcePages: [23, 24],

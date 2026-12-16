@@ -5,53 +5,13 @@ import { ArrowRight, Heart } from "lucide-react";
 import { Container } from "@/components/ui/container";
 import { Button } from "@/components/ui/button";
 import { heroData } from "../data/home-data";
+import { heroCovers } from "../data/hero-covers";
+import { HeroCoverCarousel } from "./HeroCoverCarousel";
 
 export const HeroSection: React.FC = () => {
   return (
-    <section className="relative w-full overflow-hidden bg-gradient-to-b from-[#173D5C] via-[#173D5C] to-[#24649D] text-white py-14 sm:py-24 lg:py-32 min-h-[560px] flex items-center">
-      {/* Background Video (Muted, Loop, PlaysInline) with Poster Fallback */}
-      {heroData.videoSrc ? (
-        <div className="absolute inset-0 w-full h-full overflow-hidden">
-          <video
-            autoPlay
-            muted
-            loop
-            playsInline
-            poster={heroData.posterImage}
-            className="w-full h-full object-cover opacity-30 pointer-events-none"
-            aria-hidden="true"
-          >
-            <source src={heroData.videoSrc} type="video/mp4" />
-          </video>
-          {/* Deep Navy to Dark Blue Overlay for WCAG AAA Text Contrast */}
-          <div className="absolute inset-0 bg-gradient-to-b from-[#173D5C]/85 via-[#173D5C]/85 to-[#24649D]/95 backdrop-blur-[1px]" />
-        </div>
-      ) : (
-        /* River Wave SVG Pattern Fallback */
-        <div className="absolute inset-0 opacity-10 pointer-events-none">
-          <svg
-            className="w-full h-full object-cover"
-            viewBox="0 0 1440 800"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-          >
-            <path
-              d="M-100 600 C 300 450, 600 750, 1000 550 C 1300 400, 1500 650, 1700 500 L 1700 900 L -100 900 Z"
-              fill="currentColor"
-            />
-            <path
-              d="M-50 400 C 400 300, 700 500, 1100 350 C 1400 250, 1600 450, 1800 350 L 1800 900 L -50 900 Z"
-              fill="currentColor"
-              opacity="0.5"
-            />
-          </svg>
-        </div>
-      )}
-
-      {/* Ambient Sky Blue Radial Accent */}
-      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-72 sm:w-96 h-72 sm:h-96 bg-sky/20 rounded-full blur-3xl pointer-events-none" />
-
-      <Container size="default" className="relative z-10 text-center px-4 sm:px-6">
+    <HeroCoverCarousel slides={heroCovers}>
+      <Container size="default" className="relative z-10 text-center px-4 sm:px-6 pb-8 sm:pb-4">
         {/* Emblem & Founding Tagline */}
         <div className="inline-flex items-center gap-2 px-3 py-1 sm:px-4 sm:py-1.5 rounded-full bg-white/10 border border-light-blue/30 backdrop-blur-md mb-6 sm:mb-8 max-w-full">
           <div className="relative h-5 w-5 sm:h-6 sm:w-6 rounded-full overflow-hidden shrink-0 border border-light-blue/60 bg-white">
@@ -129,6 +89,6 @@ export const HeroSection: React.FC = () => {
           </div>
         </div>
       </Container>
-    </section>
+    </HeroCoverCarousel>
   );
 };

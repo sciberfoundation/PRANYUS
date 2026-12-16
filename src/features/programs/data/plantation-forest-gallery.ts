@@ -1,0 +1,95 @@
+import type { ProgramGalleryPhoto } from "../types/program";
+
+export const plantationGalleryPhotos: ProgramGalleryPhoto[] = [
+  {
+    id: "plantation-wedding-couple-sapling-gifting-stage",
+    alt: "PRANYUS volunteers presenting a young sapling to a newlywed couple on stage to encourage tree plantation",
+    caption: "Sapling gifting to a newlywed couple during a community celebration.",
+    width: 1600,
+    height: 1200,
+    thumbSrc: "/images/programs/plantation/plantation-wedding-couple-sapling-gifting-stage-480w.webp",
+    mediumSrc: "/images/programs/plantation/plantation-wedding-couple-sapling-gifting-stage-800w.webp",
+    fullSrc: "/images/programs/plantation/plantation-wedding-couple-sapling-gifting-stage-full.webp",
+    blurDataURL: "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACQBACdASoUAA8APtFUo0uoJKMhsAgBABoJbACdMoLUC7AAKY5omk0Cwm4RkjgA/b6jNXQk7F4mXsMFr0DmSrU6h5eLirIqg9yefAWXH1sKwCT1EItoQectVCe9s29WA/FkR47iowUEkBgWZ2eavYBb8bjzp+sKDgbz0i/gvA2OY+LEo1QrIw+l0B16C+uw8LhtfnhfDnUrGZAWzhHKK5mQcQEkvEAA",
+    featured: true,
+  },
+  {
+    id: "plantation-bride-sapling-gifting-community",
+    alt: "PRANYUS team members handing a potted sapling in a paper bag to a bride during a wedding ceremony",
+    caption: "Promoting tree plantation through sapling gifting at community weddings.",
+    width: 1600,
+    height: 1200,
+    thumbSrc: "/images/programs/plantation/plantation-bride-sapling-gifting-community-480w.webp",
+    mediumSrc: "/images/programs/plantation/plantation-bride-sapling-gifting-community-800w.webp",
+    fullSrc: "/images/programs/plantation/plantation-bride-sapling-gifting-community-full.webp",
+    blurDataURL: "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAwBACdASoUAA8APtFUo0uoJKMhsAgBABoJQBOmUABp8/a59/QVTiJYcoAA/rxzH6mM+6B2qUZYFFJ9t5xEtBwMQjpricxgUsevXoS42xrn01Ac8S1X8+EsplOnDwF8xmvSrrPjjYwi+czrl60R5avNkoMbfZrsV4dJZQLKOAqVOcSjLnt0wTCttQAgAAAA",
+    featured: true,
+  },
+  {
+    id: "plantation-volunteers-planting-sapling-fence",
+    alt: "Two PRANYUS volunteers crouching beside a protective fence while planting a sapling in the soil",
+    caption: "Volunteers planting a sapling in a fenced area.",
+    width: 1600,
+    height: 2133,
+    thumbSrc: "/images/programs/plantation/plantation-volunteers-planting-sapling-fence-480w.webp",
+    mediumSrc: "/images/programs/plantation/plantation-volunteers-planting-sapling-fence-800w.webp",
+    fullSrc: "/images/programs/plantation/plantation-volunteers-planting-sapling-fence-full.webp",
+    blurDataURL: "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAABwBQCdASoUABsAPtFYpk0oJSOiMBgIAQAaCUAWovgQHVQs94ZZk9S9ZRYuUzEIbpoyCuSAAP7rI+zbKz+M8pmRkKtZr+elNQIg+mqFMj6F2Qq0EUtGSAcKm04gG9FWcIz2HZygJ4V8K4q+S6oPkeBFNu6W1dkGWiqoDeq5EbiK/6j8GnwCvEHF+zRz0OC9iENt4rz1K18EfCtmnAj7rj3CL2850U8QSIvzHSVyF4vuGFU2t8MbigAAAAA=",
+    featured: true,
+  },
+];
+
+export const plantationHeroImage = plantationGalleryPhotos[0];
+
+export const forestFireGalleryPhotos: ProgramGalleryPhoto[] = [
+  {
+    id: "forest-fire-awareness-session-forest-dept-tali",
+    alt: "PRANYUS speaker addressing village residents and uniformed Forest Department personnel during an indoor awareness session at Gram Panchayat Tali",
+    caption: "Community awareness session with Forest Department officials at Gram Panchayat Tali, Pushparajgarh, Anuppur.",
+    width: 1600,
+    height: 1200,
+    thumbSrc: "/images/programs/forest-fire-awareness/forest-fire-awareness-session-forest-dept-tali-480w.webp",
+    mediumSrc: "/images/programs/forest-fire-awareness/forest-fire-awareness-session-forest-dept-tali-800w.webp",
+    fullSrc: "/images/programs/forest-fire-awareness/forest-fire-awareness-session-forest-dept-tali-full.webp",
+    blurDataURL: "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAACwBACdASoUAA8APtFUo0uoJKMhsAgBABoJZACdMoR3ACxHeXdmX7a/S/8JEBr4AOHVveTJSHT44bXejbkhKFt7QmAjqKjUeV2qOaBiICDLL4RaKuGSJ2gpelmbnEK97Dc/Icq+byh+5rdvzGLWCe75CRFghYSdAniSgChCpgoNAT3H83ElEzPKLlVgpwAA",
+    featured: true,
+  },
+  {
+    id: "forest-fire-awareness-community-group-panchayat-tali",
+    alt: "Group photograph of village residents, students, and PRANYUS team outside Karyalaya Gram Panchayat Tali, Pushparajgarh",
+    caption: "Community participants outside Karyalaya Gram Panchayat Tali, Janpad Panchayat Pushparajgarh, Anuppur.",
+    width: 1600,
+    height: 1200,
+    thumbSrc: "/images/programs/forest-fire-awareness/forest-fire-awareness-community-group-panchayat-tali-480w.webp",
+    mediumSrc: "/images/programs/forest-fire-awareness/forest-fire-awareness-community-group-panchayat-tali-800w.webp",
+    fullSrc: "/images/programs/forest-fire-awareness/forest-fire-awareness-community-group-panchayat-tali-full.webp",
+    blurDataURL: "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAwBACdASoUAA8APtFUpEuoJKOhsAgBABoJQBOkERg/vTbqMlruqEBSsIAA/rgaGYvnHSGtKYH+IEY2v3175pgevWmeEjf9tVnEzXG2Oty1eCOykWqOhBGQfEEUf3JPAzn4DWhrygsWp7NpHK46QGWTweNLgWAA",
+    featured: true,
+  },
+  {
+    id: "forest-fire-prevention-village-circle-forest-dept",
+    alt: "Outdoor village awareness circle with Forest Department personnel, PRANYUS coordinators, and local residents seated on mats",
+    caption: "Village-level forest conservation and fire prevention discussion with Forest Department personnel.",
+    width: 1600,
+    height: 1200,
+    thumbSrc: "/images/programs/forest-fire-awareness/forest-fire-prevention-village-circle-forest-dept-480w.webp",
+    mediumSrc: "/images/programs/forest-fire-awareness/forest-fire-prevention-village-circle-forest-dept-800w.webp",
+    fullSrc: "/images/programs/forest-fire-awareness/forest-fire-prevention-village-circle-forest-dept-full.webp",
+    blurDataURL: "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADwAwCdASoUAA8APtFUo0uoJKMhsAgBABoJQBOgBEFtWJcZP/ld4RcgAN4Ns+Jpsaic2JG7WoKGSxgmY40nah2qUFTLQiadsjWMeKcqcYBIOQ3wJCvOTEzmMbBG9uQTPBMwyeuZBMr2WPtPFC0LbrOMcweAAA==",
+    featured: true,
+  },
+  {
+    id: "forest-fire-conservation-dialogue-rural-community",
+    alt: "Forest Department officer and community members seated in a circle during a rural forest protection dialogue",
+    caption: "Interactive rural dialogue on forest protection and fire prevention.",
+    width: 1600,
+    height: 1200,
+    thumbSrc: "/images/programs/forest-fire-awareness/forest-fire-conservation-dialogue-rural-community-480w.webp",
+    mediumSrc: "/images/programs/forest-fire-awareness/forest-fire-conservation-dialogue-rural-community-800w.webp",
+    fullSrc: "/images/programs/forest-fire-awareness/forest-fire-conservation-dialogue-rural-community-full.webp",
+    blurDataURL: "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAABwBACdASoUAA8APtFUo0uoJKMhsAgBABoJQBOmUDX/wGSwK6RILC+NeVTVAAD9kD3x4Sd3YA+91d6P1DNiYXEUManTMJ6dLz43Zpeqyzt1QDEzdkyHG64oSdY2KF6qEnxNO4ClFjYkoe4iGl9blhYmzBCBbNAito9zFpZLr8BgJbeYjfE8NqtY/AA0ZMwR7KI9k1rb/nTV8PU0XI7SOHHA9e1Y0AAA",
+    featured: true,
+  },
+];
+
+export const forestFireHeroImage = forestFireGalleryPhotos[0];
