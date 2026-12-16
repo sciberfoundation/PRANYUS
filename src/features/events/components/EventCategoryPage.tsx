@@ -1,48 +1,73 @@
 import { Container, Section, SectionHeading } from "@/components/ui";
 import { ProgramVisualGallery } from "@/features/programs/components/ProgramVisualGallery";
 import { naradaJayantiGalleryPhotos, naradaJayantiHeroImage } from "../data/narada-jayanti-gallery";
+import { workshopsGalleryPhotos, workshopsHeroImage } from "../data/workshops-gallery";
 import { EventCTA } from "./EventCTA";
 import { EventEmptyState } from "./EventEmptyState";
 import { EventHero } from "./EventHero";
 import type { EventCategory } from "../types/event";
 
+const categoryShowcases = {
+  "youth-festivals": {
+    eyebrow: "Cultural Heritage & Celebrations",
+    heading: "Celebrating the Legacy of Devarshi Narada",
+    description:
+      "Honouring the traditions, wisdom, and cultural heritage associated with Devarshi Narada through meaningful celebrations and community participation.",
+    heroAriaLabel: "Narada Jayanti Featured Hero",
+    programTitle: "Narada Jayanti",
+    heroImage: naradaJayantiHeroImage,
+    photos: naradaJayantiGalleryPhotos,
+  },
+  workshops: {
+    eyebrow: "Skill Development & Training",
+    heading: "Learn. Develop. Grow.",
+    description:
+      "Empowering individuals through practical training, interactive workshops, and skill development opportunities.",
+    heroAriaLabel: "Skill Development Featured Hero",
+    programTitle: "Skill Development & Workshops",
+    heroImage: workshopsHeroImage,
+    photos: workshopsGalleryPhotos,
+  },
+} as const;
+
 export function EventCategoryPage({ category }: { category: EventCategory }) {
+  const showcase = categoryShowcases[category.slug as keyof typeof categoryShowcases];
   return (
     <>
       <EventHero title={category.title} intro={category.introduction} category={category} />
       <main>
-        {category.slug === "youth-festivals" ? (
+        {showcase ? (
           <>
-            <section aria-label="Narada Jayanti Featured Hero" className="border-b border-border bg-white py-8 sm:py-12">
+            <section aria-label={showcase.heroAriaLabel} className="border-b border-border bg-white py-8 sm:py-12">
               <Container>
                 <div className="overflow-hidden rounded-2xl border border-border bg-pale-blue shadow-sm">
                   <div className="grid items-center lg:grid-cols-12">
                     <div className="space-y-4 p-6 sm:p-8 lg:col-span-5 lg:p-10">
                       <p className="text-xs font-bold uppercase tracking-widest text-dark-blue">
-                        Cultural Heritage &amp; Celebrations
+                        {showcase.eyebrow}
                       </p>
                       <h2 className="text-2xl font-extrabold leading-tight text-navy sm:text-3xl">
-                        Celebrating the Legacy of Devarshi Narada
+                        {showcase.heading}
                       </h2>
                       <p className="text-sm leading-relaxed text-muted-foreground sm:text-base">
-                        Honouring the traditions, wisdom, and cultural heritage associated with Devarshi Narada through meaningful celebrations and community participation.
+                        {showcase.description}
                       </p>
                     </div>
                     <div className="relative aspect-[16/9] w-full overflow-hidden lg:col-span-7">
                       <img
-                        src={naradaJayantiHeroImage.fullSrc}
-                        srcSet={`${naradaJayantiHeroImage.mediumSrc} 800w, ${naradaJayantiHeroImage.fullSrc} ${naradaJayantiHeroImage.width}w`}
+                        src={showcase.heroImage.fullSrc}
+                        srcSet={`${showcase.heroImage.mediumSrc} 800w, ${showcase.heroImage.fullSrc} ${showcase.heroImage.width}w`}
                         sizes="(max-width: 1024px) 100vw, 720px"
-                        alt={naradaJayantiHeroImage.alt}
-                        width={naradaJayantiHeroImage.width}
-                        height={naradaJayantiHeroImage.height}
+                        alt={showcase.heroImage.alt}
+                        width={showcase.heroImage.width}
+                        height={showcase.heroImage.height}
                         loading="eager"
                         decoding="sync"
                         fetchPriority="high"
                         style={
-                          naradaJayantiHeroImage.blurDataURL
+                          showcase.heroImage.blurDataURL
                             ? {
-                                backgroundImage: `url("${naradaJayantiHeroImage.blurDataURL}")`,
+                                backgroundImage: `url("${showcase.heroImage.blurDataURL}")`,
                                 backgroundSize: "cover",
                                 backgroundPosition: "center",
                               }
@@ -57,7 +82,7 @@ export function EventCategoryPage({ category }: { category: EventCategory }) {
             </section>
             <Section>
               <Container size="narrow">
-                <ProgramVisualGallery photos={naradaJayantiGalleryPhotos} programTitle="Narada Jayanti" />
+                <ProgramVisualGallery photos={showcase.photos} programTitle={showcase.programTitle} />
               </Container>
             </Section>
           </>

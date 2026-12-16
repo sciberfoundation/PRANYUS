@@ -2,7 +2,9 @@ import type React from "react";
 import Link from "next/link";
 import { Award, Building2, CheckCircle2, GraduationCap, MapPin } from "lucide-react";
 import { Container, Section } from "@/components/ui";
+import { ProgramVisualGallery } from "@/features/programs/components/ProgramVisualGallery";
 import { institutionData } from "../data/institution-data";
+import { svvbGalleryPhotos, svvbHeroImage } from "../data/svvb-gallery";
 
 function InstitutionSection({ title, subtitle, children, id }: { title: string; subtitle?: string; children: React.ReactNode; id?: string }) {
   return (
@@ -40,6 +42,47 @@ export function InstitutionPage() {
           <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-muted-foreground">
             Source: Website Main.pdf, pages {institutionData.sourcePages.join(", ")}
           </p>
+        </Container>
+      </section>
+
+      <section aria-label="SVVB Activities Featured Hero" className="border-b border-border bg-white py-8 sm:py-12">
+        <Container>
+          <div className="overflow-hidden rounded-2xl border border-border bg-pale-blue shadow-sm">
+            <div className="grid items-center lg:grid-cols-12">
+              <div className="space-y-4 p-6 sm:p-8 lg:col-span-5 lg:p-10">
+                <p className="text-xs font-bold uppercase tracking-widest text-dark-blue">SVVB Community &amp; Campus Life</p>
+                <h2 className="text-2xl font-extrabold leading-tight text-navy sm:text-3xl">
+                  Moments of Action, Learning &amp; Togetherness
+                </h2>
+                <p className="text-sm leading-relaxed text-muted-foreground sm:text-base">
+                  Discover the activities, initiatives, and meaningful moments that bring the SVVB community together.
+                </p>
+              </div>
+              <div className="relative aspect-[3/2] w-full overflow-hidden lg:col-span-7">
+                <img
+                  src={svvbHeroImage.fullSrc}
+                  srcSet={`${svvbHeroImage.mediumSrc} 800w, ${svvbHeroImage.fullSrc} ${svvbHeroImage.width}w`}
+                  sizes="(max-width: 1024px) 100vw, 720px"
+                  alt={svvbHeroImage.alt}
+                  width={svvbHeroImage.width}
+                  height={svvbHeroImage.height}
+                  loading="eager"
+                  decoding="sync"
+                  fetchPriority="high"
+                  style={
+                    svvbHeroImage.blurDataURL
+                      ? {
+                          backgroundImage: `url("${svvbHeroImage.blurDataURL}")`,
+                          backgroundSize: "cover",
+                          backgroundPosition: "center",
+                        }
+                      : undefined
+                  }
+                  className="h-full w-full object-cover"
+                />
+              </div>
+            </div>
+          </div>
         </Container>
       </section>
 
@@ -156,8 +199,9 @@ export function InstitutionPage() {
           </InstitutionSection>
 
           {/* 1.6 Testimonials, 1.7 Alumni & 1.8 Gallery */}
-          <InstitutionSection title="Testimonials, Alumni &amp; Gallery Plan" subtitle="1.6 – 1.8 Documentation" id="gallery">
-            <div className="grid gap-4 sm:grid-cols-2">
+          <InstitutionSection title="SVVB Activities Photo Gallery" subtitle="1.6 – 1.8 Documentation &amp; Gallery" id="gallery">
+            <ProgramVisualGallery photos={svvbGalleryPhotos} programTitle="SVVB Activities" />
+            <div className="mt-8 grid gap-4 sm:grid-cols-2">
               <div className="rounded-xl border border-dashed border-border bg-pale-blue p-5">
                 <h3 className="font-bold text-navy">1.6 Testimonials &amp; 1.7 Alumni</h3>
                 <p className="mt-2 text-sm text-muted-foreground">
@@ -167,7 +211,7 @@ export function InstitutionPage() {
               <div className="rounded-xl border border-dashed border-border bg-pale-blue p-5">
                 <h3 className="font-bold text-navy">1.8 Gallery Documentation</h3>
                 <p className="mt-2 text-sm text-muted-foreground">
-                  Planned photographic documentation covers infrastructure, student life, community service, training, and milestones, with appropriate captions and student consent.
+                  Photographic documentation covers infrastructure, student life, community service, training, and milestones, with appropriate captions and student consent.
                 </p>
               </div>
             </div>

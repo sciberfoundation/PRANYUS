@@ -4,6 +4,8 @@ import { nirogNariGalleryPhotos, nirogNariHeroImage } from "./nirog-nari-gallery
 import { narmadaSwacchataGalleryPhotos, narmadaSwacchataHeroImage } from "./narmada-swacchata-gallery";
 import { forestFireGalleryPhotos, forestFireHeroImage, plantationGalleryPhotos, plantationHeroImage } from "./plantation-forest-gallery";
 import { shareEducationGalleryPhotos, shareEducationHeroImage } from "./share-education-gallery";
+import { sickleCellGalleryPhotos, sickleCellHeroImage } from "./sickle-cell-gallery";
+import { snakeBiteGalleryPhotos, snakeBiteHeroImage } from "./snake-bite-gallery";
 
 export const programCategories: ProgramCategory[] = [
   { slug: "health", name: "Health", kicker: "Care and awareness", description: "Community-led health initiatives focused on awareness, prevention, access to information, and timely support.", accent: "primary" },
@@ -83,6 +85,13 @@ export const programs: Program[] = [
       "Information encouraging individuals and couples to understand their genetic status through screening.",
     ],
     outcomes: ["The source describes ongoing community-based awareness and screening encouragement. It gives no program-specific beneficiary totals or measured clinical outcomes."],
+    featuredHeroImage: sickleCellHeroImage,
+    featuredHeroMeta: {
+      eyebrow: "Health Awareness & Counselling",
+      heading: "Raising Awareness, Building Healthier Communities",
+      description: "Promoting awareness and education about Sickle Cell through community engagement, healthcare initiatives, and accessible health information.",
+    },
+    galleryPhotos: sickleCellGalleryPhotos,
   },
   {
     slug: "snake-bite-awareness", category: "health", title: "The Snake Bite Mitigation, Prevention & Awareness Programme", status: "published", sourcePages: [12, 13, 14],
@@ -113,6 +122,13 @@ export const programs: Program[] = [
       "By combining scientific awareness, local leadership, and wildlife conservation, the programme aims to build safer communities where both human lives and snakes are protected.",
       "Our mission is to replace fear with knowledge, myths with science, and delayed responses with life-saving action.",
     ],
+    featuredHeroImage: snakeBiteHeroImage,
+    featuredHeroMeta: {
+      eyebrow: "Safety & Prevention",
+      heading: "Stay Aware. Stay Safe. Prevent Snake Bites.",
+      description: "Promoting awareness, prevention, and responsible safety practices through community education and outreach initiatives.",
+    },
+    galleryPhotos: snakeBiteGalleryPhotos,
   },
   {
     slug: "blood-donation", category: "health", title: "Blood Donation Drive & Rakt Prerak", status: "published", sourcePages: [14, 15, 16],
