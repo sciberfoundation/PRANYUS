@@ -3,6 +3,7 @@ import { bloodDonationGalleryPhotos, bloodDonationHeroImage } from "./blood-dona
 import { nirogNariGalleryPhotos, nirogNariHeroImage } from "./nirog-nari-gallery";
 import { narmadaSwacchataGalleryPhotos, narmadaSwacchataHeroImage } from "./narmada-swacchata-gallery";
 import { forestFireGalleryPhotos, forestFireHeroImage, plantationGalleryPhotos, plantationHeroImage } from "./plantation-forest-gallery";
+import { shareEducationGalleryPhotos, shareEducationHeroImage } from "./share-education-gallery";
 
 export const programCategories: ProgramCategory[] = [
   { slug: "health", name: "Health", kicker: "Care and awareness", description: "Community-led health initiatives focused on awareness, prevention, access to information, and timely support.", accent: "primary" },
@@ -175,6 +176,13 @@ export const programs: Program[] = [
     objectives: ["Provide free academic support to tribal and rural students.", "Strengthen foundational learning, particularly English and Mathematics.", "Prepare students for residential school entrance examinations.", "Build confidence, discipline, leadership, and communication skills."],
     activities: ["Academic support and coaching.", "Preparation for Jawahar Navodaya Vidyalayas, Eklavya Model Residential Schools, Kanya Shiksha Parisar, Krida Parisar, and other institutions.", "Foundational learning and personality development."],
     outcomes: ["The PDF reports coaching and admission figures for the Share Education Program as a whole; it does not split the total by individual coaching centre or cohort."],
+    featuredHeroImage: shareEducationHeroImage,
+    featuredHeroMeta: {
+      eyebrow: "Share Education Program",
+      heading: "Sharing Knowledge, Empowering Futures",
+      description: "Creating learning opportunities and spreading knowledge through education, community engagement, and collaborative learning initiatives.",
+    },
+    galleryPhotos: shareEducationGalleryPhotos,
     image: { src: "/images/programs/share-education-infographic.png", alt: "Share Education Program infographic from the PRANYUS source document", kind: "infographic" },
   },
   {
